@@ -6,6 +6,7 @@
      #d-1747                                         un document
      #c-nihil                                        une curiosité
      #arbre-jean-hery-1721   #lieux-gaufetiere       la personne dans l'arbre, le lieu sur la carte
+     #arbre-cercle   #arbre-points   #arbre-arbre   #arbre-liste      une forme de l'arbre
      #lieux-cassini                                  un fond de carte
      #lieux-1782                                     la carte, cette année-là
      #en-1782   #en-1782-gaufetiere                  qui vivait cette année-là, partout ou dans une maison
@@ -124,6 +125,7 @@ export function route() {
     const p = genre === 'arbre' && trouvePersonne(id);
     ferme();
     montre(genre);
+    if (genre === 'arbre' && arbre.forme(id)) return;
     if (p) arbre.va(p);
     if (genre === 'lieux') lieux.va(id);
     return;

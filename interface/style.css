@@ -274,6 +274,10 @@ img { display: block; filter: var(--image); }
 .liste-arbre h3 { margin: 30px 0 10px; font: 500 24px/1.2 var(--livre); }
 
 .segments.modes button { padding: 0 14px; }
+#v-arbre .haut-de-vue { flex-wrap: wrap; }
+.segments.formes a { display: flex; align-items: center; min-height: 38px; padding: 0 14px; border-radius: 10px; font-size: 15px; font-weight: 500; color: var(--encre); text-decoration: none; }
+.segments.formes a[aria-current] { background: var(--creux); }
+.nuage canvas { display: block; width: 100%; height: 100%; }
 @media (max-width: 480px) { .segments.modes button { padding: 0 9px; font-size: 14px; } }
 .pied-arbre { display: grid; gap: 10px; justify-items: start; min-width: 0; }
 .cles-arbre { display: flex; flex-wrap: wrap; gap: 0 4px; padding: 3px 6px; border-radius: 20px; font-size: 14px; }

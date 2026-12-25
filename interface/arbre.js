@@ -6,6 +6,7 @@ import { generation } from './famille.js';
 import { geste } from './geste.js';
 import { fermeGuide, ouvreGuide, guideOuvert } from './guide.js';
 import { extrait, rangPersonne, rangs } from './morceaux.js';
+import { points } from './points.js';
 
 const COEUR = 80, ANNEAU = 47;
 const rayon = g => (g < 1 ? 0 : COEUR + (g - 1) * ANNEAU);
@@ -339,18 +340,36 @@ function liste() {
   return `<div class="page">${[...groupes].map(([g, l]) => `<h3>${g < 1 ? 'Au centre' : g === 1 ? '1<sup>re</sup> génération' : `${g}<sup>e</sup> génération`}</h3>${rangs(l.map(p => rangPersonne(p)))}`).join('')}</div>`;
 }
 
-const enListe = () => mode === 'liste';
+/* Quatre façons de voir les mêmes personnes. Chacune a son adresse : #arbre-points, par exemple. */
+const FORMES = { cercle: 'Cercle', points: 'Points', arbre: 'Arbre', liste: 'Liste' };
+let forme = 'cercle';
+const enListe = () => forme === 'liste', enPoints = () => ['points', 'arbre'].includes(forme);
 
-/** Change ce que disent les couleurs, ou passe à la liste. */
+/** Change de forme. Les couleurs au choix et « Remonter la lignée » n'existent que dans le cercle. */
+function prends(nouvelle) {
+  const vue = $('#v-arbre'), avant = forme;
+  if (guideOuvert()) fermeGuide();
+  forme = nouvelle;
+  $('.liste-arbre', vue).hidden = !enListe();
+  $('.bas-de-vue', vue).hidden = enListe();
+  $('.nuage', vue).hidden = !enPoints();
+  $('.modes', vue).hidden = $('[data-remonte]', vue).hidden = forme !== 'cercle';
+  scene().hidden = enPoints();
+  scene().inert = enListe();
+  $$('[data-forme]', vue).forEach(a => a.dataset.forme === forme ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+  if (avant === forme) return;
+  $('.cles-arbre', vue).innerHTML = enPoints() ? points.cles() : cles();
+  if (enPoints()) points.dispose(forme, avant);
+  else if (forme === 'cercle') { souligne(null); depart(); }
+}
+
+/** Change ce que disent les couleurs du cercle. */
 function passe(nouveau) {
   const vue = $('#v-arbre'), avant = mode;
   if (guideOuvert()) fermeGuide();
   mode = nouveau;
-  $('.liste-arbre', vue).hidden = !enListe();
-  $('.bas-de-vue', vue).hidden = enListe();
-  $('.scene', vue).inert = enListe();
   $$('[data-mode]', vue).forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === mode)));
-  if (enListe() || avant === mode) return;
+  if (avant === mode) return;
   enAvant = null;
   $('.scene > svg', vue).classList.remove('ouverture', 'choix');
   $('.cles-arbre', vue).innerHTML = cles();
@@ -400,9 +419,9 @@ export const arbre = {
     famille = etat.famille;
     enAvant = null;
     communes = grandesCommunes();
-    if (enListe()) mode = 'commune';
     section.innerHTML = `<div class="scene" tabindex="0" role="application" aria-label="Arbre en rosace. Flèches pour se déplacer, plus et moins pour zoomer. La liste donne les mêmes personnes."><svg class="ouverture" aria-hidden="true"></svg></div>
-      <div class="haut-de-vue"><div class="segments verre modes" role="group" aria-label="Couleurs de l'arbre">${[['commune', 'Communes'], ['epoque', 'Époques'], ['lignee', focus().nom], ['preuve', 'Actes lus'], ['liste', 'Liste']].map(([m, nom]) => `<button data-mode="${m}" aria-pressed="${m === mode}">${ecrit(nom)}</button>`).join('')}</div></div>
+      <div class="scene nuage" tabindex="0" role="application" aria-label="Arbre en points. Flèches pour se déplacer, plus et moins pour zoomer. La liste donne les mêmes personnes." hidden></div>
+      <div class="haut-de-vue"><nav class="segments verre formes" aria-label="Forme de l'arbre">${Object.entries(FORMES).map(([f, nom]) => `<a href="#arbre-${f}" data-forme="${f}">${nom}</a>`).join('')}</nav><div class="segments verre modes" role="group" aria-label="Couleurs de l'arbre">${[['commune', 'Communes'], ['epoque', 'Époques'], ['lignee', focus().nom], ['preuve', 'Actes lus']].map(([m, nom]) => `<button data-mode="${m}" aria-pressed="${m === mode}">${ecrit(nom)}</button>`).join('')}</div></div>
       <div class="bas-de-vue"><div class="pied-arbre"><div class="cles-arbre verre" role="group" aria-label="Légende">${cles()}</div><button class="bouton fort" data-remonte>${icone('monte')}Remonter les ${ecrit(focus().nom)}</button></div>
         <div class="zoom verre"><button class="rond" data-zoom="1.6" aria-label="Agrandir">${icone('plus')}</button><button class="rond" data-zoom="0.625" aria-label="Réduire">${icone('moins')}</button><button class="rond tout" data-zoom="tout" aria-label="Voir toute la rosace">${icone('entier')}</button></div></div>
       <div class="liste-arbre defile" hidden></div>`;
@@ -421,24 +440,42 @@ export const arbre = {
       },
     });
     depart();
+    points.prepare($('.nuage', section));
+    const voulue = forme;
+    forme = 'cercle';
+    prends(voulue);
     setTimeout(() => $('.scene > svg', section)?.classList.remove('ouverture'), 1800);
     section.onclick = e => {
       const vers = e.target.closest('[data-mode]'), cle = e.target.closest('[data-cle]'), zoom = e.target.closest('[data-zoom]');
       if (vers) passe(vers.dataset.mode);
+      const branche = e.target.closest('[data-racine]');
+      if (branche) {
+        const allume = branche.getAttribute('aria-pressed') !== 'true';
+        $$('[data-racine]', section).forEach(b => b.setAttribute('aria-pressed', String(allume && b === branche)));
+        points.allume(allume ? +branche.dataset.racine : 0);
+      }
       if (cle) {
         const allume = cle.getAttribute('aria-pressed') !== 'true';
         $$('[data-cle]', section).forEach(b => b.setAttribute('aria-pressed', String(allume && b === cle)));
         souligne(allume ? [1, ...[...famille.cases.keys()].filter(n => cleDe(n) === cle.dataset.cle)] : null);
       }
-      if (zoom) zoom.dataset.zoom === 'tout' ? main.cadre(boite, placeLibre(scene()), 14) : main.zoome(+zoom.dataset.zoom);
+      if (zoom && enPoints()) zoom.dataset.zoom === 'tout' ? points.tout() : points.zoome(+zoom.dataset.zoom);
+      else if (zoom) zoom.dataset.zoom === 'tout' ? main.cadre(boite, placeLibre(scene()), 14) : main.zoome(+zoom.dataset.zoom);
       if (e.target.closest('[data-remonte]')) remonte();
     };
     /* La police arrive parfois après le dessin : on remesure les noms. */
     document.fonts?.load('600 20px "Garamond du livre"').then(() => { if (famille === etat.famille) { ecritNoms(); peint(main.vue); } });
   },
-  montre() { peint(main.vue); },
+  montre() { if (enPoints()) points.montre(); else peint(main.vue); },
+  /** « cercle », « points », « arbre » ou « liste » : une forme, si c'en est une. */
+  forme(nom) {
+    if (!Object.hasOwn(FORMES, nom)) return false;
+    prends(nom);
+    return true;
+  },
   /** Une fiche s'ouvre ou se ferme : on montre la personne dans l'arbre. */
   fiche(p) {
+    if (enPoints()) return points.fiche(p);
     if (guideOuvert() && !p) return;
     const n = p && famille.sosa(p.id);
     choisis(n ?? null);
@@ -449,12 +486,14 @@ export const arbre = {
   },
   /** La fiche d'une branche : toute la branche ressort, et l'arbre se cadre sur elle. */
   branche(b) {
+    if (enPoints()) return points.branche(b);
     if (enListe()) return;
     souligne([...famille.cases.keys()].filter(n => famille.branche(n) === b));
     main.cadre(mesure(n => famille.branche(n) === b, generation(b.sosa) < 1), placeLibre(scene()), 24, true, 1.6);
   },
   /** #f-henry : la famille principale a sa couleur, les autres ressortent. */
   famille(id) {
+    if (!enPoints() || id === focus().id) prends('cercle');
     if (id === focus().id) return passe('lignee');
     const f = famille.simples.find(f => f.id === id), b = f && [...famille.branches.values()].find(b => b.id === id);
     if (b) this.branche(b);
@@ -463,9 +502,10 @@ export const arbre = {
   va(p) {
     const n = famille.sosa(p.id);
     if (n === undefined) return;
-    if (enListe()) passe('commune');
+    if (enPoints()) return points.fiche(p);
+    if (enListe()) prends('cercle');
     choisis(n);
     approche(n, 1.8);
   },
-  redimensionne() { if (!guideOuvert() && !$('#fiche').classList.contains('ouverte')) depart(); },
+  redimensionne() { if (enPoints()) points.redimensionne(); else if (!guideOuvert() && !$('#fiche').classList.contains('ouverte')) depart(); },
 };
