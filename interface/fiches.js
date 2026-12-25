@@ -163,11 +163,13 @@ const panneau = $('#fiche');
 let retourFocus = null;
 export const ficheOuverte = () => panneau.classList.contains('ouverte');
 
-/** Ouvre le panneau. `haute` : sur téléphone, il couvre presque tout l'écran. */
-export function ouvreFiche(contenu, { haute, retour }) {
+/** Ouvre le panneau. `haute` : sur téléphone, il couvre presque tout l'écran. `basse` : il en laisse la moitié à la vue. */
+export function ouvreFiche(contenu, { haute, basse, retour }) {
   if (!ficheOuverte()) {
     retourFocus = document.activeElement;
     panneau.classList.toggle('haute', haute && !grand.matches);
+    panneau.classList.toggle('basse', Boolean(basse) && !grand.matches);
+    void panneau.offsetHeight;   /* la hauteur change avant l'ouverture : la vue peut s'y fier */
   }
   panneau.inert = false;
   panneau.classList.add('ouverte', 'sur-fiche');
@@ -182,7 +184,7 @@ export function ouvreFiche(contenu, { haute, retour }) {
 
 export function fermeFiche() {
   if (!ficheOuverte()) return;
-  panneau.classList.remove('ouverte', 'haute');
+  panneau.classList.remove('ouverte', 'haute', 'basse');
   panneau.style.height = '';
   panneau.inert = true;
   document.body.classList.remove('fiche-ouverte');

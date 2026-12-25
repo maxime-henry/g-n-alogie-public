@@ -1,7 +1,7 @@
 /* La place de chaque vie sur la frise. Le temps va de gauche à droite. De haut en bas, des bandes : une par commune,
    dans un ordre et avec des écarts qui suivent au mieux les distances de la carte. Une vie est une ligne coupée en tronçons :
    un par commune habitée, et un nouveau au mariage, quand le couple se met côte à côte.
-   Autour d'une personne, les bandes se rangent par distance à sa commune : là, l'ordre est exact.
+   Autour d'une personne, il ne reste que les communes où elle a vécu, serrées l'une contre l'autre, de la première à la dernière.
    Ce fichier ne dessine rien : tout est compté en rangs et en années. */
 import { distance } from './presence.js';
 
@@ -9,6 +9,8 @@ const SOUFFLE = 3;    /* années libres entre deux vies sur le même rang */
 const BREF = 2;       /* un passage plus court ne fait pas changer de bande */
 const COUPLE = 0.2;   /* mari et femme se rapprochent d'autant, en rangs */
 const ALENTOUR = 8;   /* années montrées avant et après la vie choisie */
+const AIR = 0.5;      /* entre deux communes d'une même vie, en rangs */
+const ETAGE = 1.6;    /* la bande la plus mince autour d'une personne */
 
 /** Une vie : ses tronçons { cle, de, a, morceaux: [{ de, a, sur }] }. `cle` est la commune, vide quand on ne la connaît pas. */
 function trace(id, presence, noces) {
@@ -100,19 +102,30 @@ export class Lignes {
     return [...ans].sort((a, b) => b[1] - a[1])[0]?.[0] ?? '';
   }
 
-  /** Tout le monde, ou ceux qui ont vécu en même temps que `centre`. Rend { rangs: tronçon → hauteur, bandes, hauteur, de, a }. */
-  range(centre = null) {
-    if (!centre) return this.tout ??= this.#range(null);
-    return this.#range(centre);
+  /** Parents, conjoints et enfants, s'ils sont sur la frise. */
+  directs(id) {
+    const p = this.donnees.personnes.get(id);
+    return [p.pere, p.mere, ...p.conjoints, ...p.enfants].filter(x => this.troncons.has(x));
   }
 
-  #range(centre) {
+  /**
+   * Tout le monde, ou la vie de `centre` : ses communes, ses proches, et derrière eux ceux qui vivaient là en même temps.
+   * `tete` : rangs laissés libres en haut de chaque bande pour écrire la commune, quand elle ne tient pas à côté.
+   * Rend { rangs: tronçon → hauteur, bandes, hauteur, de, a }.
+   */
+  range(centre = null, tete = 0) {
+    if (!centre) return this.tout ??= this.#range(null, 0);
+    return this.#range(centre, tete);
+  }
+
+  #range(centre, tete) {
     const { presence, donnees: { personnes } } = this, vie = centre && presence.vie(centre);
+    const siennes = centre && [...new Set(this.troncons.get(centre).map(t => t.cle))], famille = centre && new Set([centre, ...this.directs(centre)]);
     const de = vie ? vie.de - ALENTOUR : -Infinity, a = vie ? vie.a + ALENTOUR : Infinity;
     const gens = this.ids.filter(id => !vie || (presence.vie(id).de <= vie.a && presence.vie(id).a >= vie.de));
-    const proches = centre ? presence.proches(centre) : new Set();
-    const liste = gens.flatMap(id => this.troncons.get(id)).filter(t => t.a > de && t.de < a)
-      .sort((x, y) => (y.id === centre) - (x.id === centre) || proches.has(y.id) - proches.has(x.id) || x.de - y.de);
+    const visibles = gens.flatMap(id => this.troncons.get(id)).filter(t => t.a > de && t.de < a && (!centre || siennes.includes(t.cle)))
+      .sort((x, y) => (y.id === centre) - (x.id === centre) || x.de - y.de);
+    const liste = centre ? visibles.filter(t => famille.has(t.id)) : visibles;
     const bandes = new Map(), pose = new Map();
     const libre = (l, t) => !l || l.every(o => o.id === t.id ? o.a <= t.de || o.de >= t.a : o.a + SOUFFLE <= t.de || o.de >= t.a + SOUFFLE);
     const place = t => {
@@ -138,27 +151,42 @@ export class Lignes {
     liste.forEach(place);
 
     /* L'ordre des bandes, et l'air entre elles. */
-    const cles = [...bandes.keys()].filter(Boolean), maison = centre && this.chezLui(centre), ici = maison && this.lieux.get(maison);
-    const position = new Map();
-    if (ici) for (const c of cles) position.set(c, distance(ici, this.lieux.get(c)));
-    else { const lieux = [...this.lieux.keys()], x = aplatis([...this.lieux.values()]); lieux.forEach((c, i) => position.set(c, x[i])); }
-    cles.sort((x, y) => position.get(x) - position.get(y));
     const rangs = new Map(), sorties = [];
     let y = 0;
-    [...cles, ...(bandes.has('') ? [''] : [])].forEach((cle, i, l) => {
-      if (i) y += cle ? 0.8 + Math.min(4, (position.get(cle) - position.get(l[i - 1])) * 0.35) : 5;
-      const b = bandes.get(cle);
-      sorties.push({ cle, y0: y, y1: y + b.length, de: Math.min(...b.flat().map(t => t.de)), a: Math.max(...b.flat().map(t => t.a)), n: new Set(b.flat().map(t => t.id)).size, km: ici && cle ? position.get(cle) : null });
-      b.forEach((ts, r) => ts.forEach(t => rangs.set(t, y + r + 0.5)));
-      y += b.length;
-    });
+    const sortie = (cle, haut, ts, km = null) => sorties.push({ cle, y0: y, y1: y + haut, de: Math.min(...ts.map(t => t.de)), a: Math.max(...ts.map(t => t.a)), n: new Set(ts.map(t => t.id)).size, km });
+    if (centre) {
+      const ici = this.lieux.get(this.chezLui(centre));
+      siennes.forEach((cle, i) => {
+        if (i) y += AIR;
+        const b = bandes.get(cle), haut = tete + Math.max(ETAGE, b.length), marge = (haut - tete - b.length) / 2;
+        const foule = visibles.filter(t => t.cle === cle && !famille.has(t.id));
+        sortie(cle, haut, [...b.flat(), ...foule], ici && cle ? distance(ici, this.lieux.get(cle)) : null);
+        b.forEach((ts, r) => ts.forEach(t => rangs.set(t, y + tete + marge + r)));
+        /* Les autres se partagent la hauteur de la bande, sans rien écarter. */
+        const etages = [];
+        const la = foule.map(t => { let r = etages.findIndex(l => libre(l, t)); if (r < 0) r = etages.push([]) - 1; etages[r].push(t); return r; });
+        foule.forEach((t, k) => rangs.set(t, y - 0.5 + (la[k] + 0.5) * haut / etages.length));
+        y += haut;
+      });
+    } else {
+      const cles = [...bandes.keys()].filter(Boolean), lieux = [...this.lieux.keys()], x = aplatis([...this.lieux.values()]);
+      const position = new Map(lieux.map((c, i) => [c, x[i]]));
+      cles.sort((x, y) => position.get(x) - position.get(y));
+      [...cles, ...(bandes.has('') ? [''] : [])].forEach((cle, i, l) => {
+        if (i) y += cle ? 0.8 + Math.min(4, (position.get(cle) - position.get(l[i - 1])) * 0.35) : 5;
+        const b = bandes.get(cle);
+        sortie(cle, b.length, b.flat());
+        b.forEach((ts, r) => ts.forEach(t => rangs.set(t, y + r + 0.5)));
+        y += b.length;
+      });
+    }
     /* Mari et femme sur deux rangs voisins : ils se rapprochent. */
     const serres = [...rangs].map(([t, h]) => {
-      const c = this.couple.get(t.id), autre = c && t.de >= c.annee && this.troncon(c.avec, t.de), k = autre ? rangs.get(autre) : undefined;
+      const c = (!centre || famille.has(t.id)) && this.couple.get(t.id), autre = c && t.de >= c.annee && this.troncon(c.avec, t.de), k = autre ? rangs.get(autre) : undefined;
       return [t, k !== undefined && Math.abs(k - h) === 1 ? h + (k - h) * COUPLE : h];
     });
     serres.forEach(([t, h]) => rangs.set(t, h));
     const vies = gens.map(id => presence.vie(id));
-    return { centre, rangs, bandes: sorties, hauteur: y, de: Math.min(...vies.map(v => v.de)), a: Math.max(...vies.map(v => v.a)), maison };
+    return { centre, rangs, bandes: sorties, hauteur: y, de: Math.min(...vies.map(v => v.de)), a: Math.max(...vies.map(v => v.a)) };
   }
 }

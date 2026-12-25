@@ -1,5 +1,6 @@
 /* La frise des vies : chaque ancêtre est une ligne, de sa naissance à sa mort. Les bandes sont les communes, rangées selon
-   leurs distances : deux lignes proches sont deux vies proches. Toucher une ligne range tout le monde autour d'elle.
+   leurs distances : deux lignes proches sont deux vies proches. Toucher une ligne la détache : ses communes se resserrent pour
+   tenir à l'écran, ses proches restent, les autres s'effacent derrière.
    lignes.js donne les places, ce fichier dessine. */
 import { $, calme, etat, grand, largeur, placeLibre } from './outils.js';
 import { de, ecrit } from './texte.js';
@@ -12,7 +13,10 @@ const AXE = 44;           /* hauteur des années et de l'histoire, au-dessus des
 const MARGE = 178;        /* place des noms de communes, sur un grand écran */
 const LISIBLE = 13;       /* écart entre deux lignes, en pixels, à partir duquel chacune porte son nom */
 const SERRE = 1.7;        /* le plus petit écart entre deux lignes */
+const AMPLE = 44;         /* le plus grand écart entre deux lignes, autour d'une personne */
+const OMBRE = 0.13;       /* ce qui reste de ceux qui ne sont pas de sa famille */
 const PRES = 14;          /* on touche une ligne à tant de pixels près */
+const FORT = 7;           /* épaisseur de la vie choisie */
 const DUREE = 900;
 const LIVRE = '"Garamond du livre", Garamond, Georgia, serif', OUTIL = '-apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, "Segoe UI", Roboto, sans-serif';
 
@@ -31,12 +35,12 @@ function cadre() {
   return { gauche: grand.matches ? MARGE : 0, droite: p.droite, haut: p.haut + 66 + AXE, bas: grand.matches ? p.bas - 14 : p.bas - 10 };
 }
 
-/** Pose le plan dans le cadre. Autour d'une personne, sa vie prend toute la largeur, et les lignes s'écartent assez pour porter un nom. */
+/** Pose le plan dans le cadre. Autour d'une personne, sa vie prend toute la largeur, et ses communes toute la hauteur. */
 function mesure(range) {
   const c = cadre(), large = c.droite - c.gauche, haut = Math.max(120, c.bas - c.haut), v = range.centre && vie(range.centre);
   const etendue = v ? Math.max(24, v.a - v.de) + 10 : range.a - range.de + 6;
   const an = v ? large / etendue : Math.max(large / etendue, grand.matches ? 0 : 3);
-  const rang = Math.max(haut / (range.hauteur + 1), v ? LISIBLE : SERRE);
+  const rang = v ? Math.min(AMPLE, haut / (range.hauteur + 1)) : Math.max(haut / (range.hauteur + 1), SERRE);
   return { ...range, c, an, rang, x0: v ? v.de - 5 : range.de - 3 };
 }
 
@@ -49,7 +53,7 @@ const versY = (r, p = plan, v = main.vue) => v.y + (r + 0.5) * p.rang * v.s;
 function recadre(doux) {
   const c = cadre();
   avant = doux && !calme.matches && plan ? { plan, vue: { ...main.vue }, part: 1 } : null;
-  plan = mesure(lignes.range(choisi));
+  plan = mesure(lignes.range(choisi, grand.matches ? 0 : 1));
   /* Sur un téléphone, on voit d'abord l'époque la mieux connue. */
   const debut = !choisi && c0(plan.a + 3) > c.droite - c.gauche + 1 ? c0(1700) : 0;
   Object.assign(main.vue, { s: 1, x: c.gauche - debut, y: c.haut });
@@ -124,7 +128,7 @@ function dessine(maintenant) {
 
   dessineFond(c, X, avant ? e : 1, W);
 
-  const vif = survol ? fil(survol.id) : choisi ? null : lignee, v = choisi && vie(choisi), eux = choisi ? new Set([choisi, ...directs(choisi)]) : null;
+  const vif = survol ? fil(survol.id) : choisi ? null : lignee, v = choisi && vie(choisi), eux = choisi ? new Set([choisi, ...lignes.directs(choisi)]) : null;
   points = [];
   const epais = Math.min(4, Math.max(1.1, pas * 0.46)), fin = X(plan.de + (plan.a - plan.de) * (1 - (1 - ouverture) ** 3));
   ctx.save();
@@ -135,28 +139,30 @@ function dessine(maintenant) {
 
   const force = id => {
     if (annee && !survol) return etat.donnees.presence.vivant(id, annee) ? 1 : 0.12;
-    if (choisi && survol) return vif.has(id) || id === choisi ? 1 : 0.4;
-    if (vif) return vif.has(id) ? 1 : 0.13;
-    return eux && !eux.has(id) ? 0.8 : 1;
+    if (choisi) return id === choisi || id === survol?.id ? 1 : !eux.has(id) ? avant ? mix(1, OMBRE) : OMBRE : 0.8;
+    return vif && !vif.has(id) ? 0.13 : 1;
   };
   /* Les liens d'abord, puis les vies, et celles qu'on regarde par-dessus. */
-  const rang = id => (survol?.id === id || choisi === id ? 3 : vif?.has(id) ? 2 : eux?.has(id) ? 1 : 0);
+  const rang = id => (choisi === id ? 4 : survol?.id === id ? 3 : eux ? +eux.has(id) : vif?.has(id) ? 2 : 0);
   const ordre = [...lignes.ids].sort((a, b) => rang(a) - rang(b)), noms = [];
-  for (const id of ordre) dessineLien(id, X, Y, force(id), pas, W);
-  for (const id of ordre) {
-    const ts = lignes.troncons.get(id).map(t => ({ t, ...Y(t) })).filter(x => x.y !== undefined);
-    if (!ts.length || X(ts.at(-1).t.a) < c.gauche || X(ts[0].t.de) > W) continue;
-    const f = force(id), w = rang(id) === 3 ? Math.max(4, epais) : rang(id) ? Math.max(2, epais) : epais;
-    dessineVie(id, ts, X, f, w, rang(id) > 0);
-    if (f > 0.3 || vif?.has(id)) noms.push({ id, ts, f, rang: rang(id) });
-  }
   /* Hors de la vie choisie, tout pâlit. */
-  if (v) {
+  const voile = () => {
     ctx.globalAlpha = 0.72 * e;
     ctx.fillStyle = couleurs.fond;
     if (X(v.de) > c.gauche) ctx.fillRect(c.gauche, c.haut - 4, X(v.de) - c.gauche, H);
     if (X(v.a) < W) ctx.fillRect(X(v.a), c.haut - 4, W - X(v.a), H);
     ctx.globalAlpha = 1;
+  };
+  for (const id of ordre) dessineLien(id, X, Y, force(id), pas, W);
+  for (const id of ordre) {
+    if (id === choisi) voile();
+    const ts = lignes.troncons.get(id).map(t => ({ t, ...Y(t) })).filter(x => x.y !== undefined);
+    if (!ts.length || X(ts.at(-1).t.a) < c.gauche || X(ts[0].t.de) > W) continue;
+    const f = force(id), w = rang(id) === 4 ? mix(epais, FORT) : rang(id) === 3 ? Math.max(4, epais) : eux ? (rang(id) ? 2 : 1.2) : rang(id) ? Math.max(2, epais) : epais;
+    /* Un liseré de fond passe sous la vie choisie : elle coupe les autres au lieu de s'y mêler. */
+    if (rang(id) === 4) dessineVie(id, ts, X, f, w, true, 3 * e);
+    dessineVie(id, ts, X, f, w, rang(id) > 0);
+    if (eux ? rang(id) : f > 0.3 || vif?.has(id)) noms.push({ id, ts, f, rang: rang(id) });
   }
   if (!avant && ouverture >= 1) dessineNoms(noms, X, pas, c, W, H);
   ctx.restore();
@@ -164,8 +170,6 @@ function dessine(maintenant) {
   dessineAxe(c, X, W, H);
   dessineCommunes(c, avant ? e : 1, H);
 }
-
-const directs = id => { const p = personne(id); return [p.pere, p.mere, ...p.conjoints, ...p.enfants].filter(x => teintes.has(x)); };
 
 /** Une bande par commune, tant qu'on y trouve quelqu'un. */
 function dessineFond(c, X, e, W) {
@@ -183,8 +187,9 @@ function dessineFond(c, X, e, W) {
 }
 
 /** La vie elle-même. Pleine là où le lieu est connu, pâle là où on le suppose, en pointillé quand ce sont les dates. */
-function dessineVie(id, ts, X, f, w, seul) {
-  const v = vie(id), p = personne(id), couleur = couleurs[teintes.get(id)];
+function dessineVie(id, ts, X, f, w, seul, lisere = 0) {
+  const v = vie(id), p = personne(id), couleur = couleurs[lisere ? 'fond-2' : teintes.get(id)];
+  w += 2 * lisere;
   const courbe = i => Math.min(5, (ts[i].t.a - ts[i].t.de) / 2, ts[i + 1] ? (ts[i + 1].t.a - ts[i + 1].t.de) / 2 : 9);
   ctx.strokeStyle = couleur;
   ctx.lineWidth = w;
@@ -192,14 +197,14 @@ function dessineVie(id, ts, X, f, w, seul) {
   ts.forEach(({ t, y, o }, i) => {
     const suivant = ts[i + 1]?.t.de === t.a ? ts[i + 1] : null, venu = i > 0 && ts[i - 1].t.a === t.de ? courbe(i - 1) : 0;
     const de = t.de + venu, a = t.a - (suivant ? courbe(i) : 0);
-    points.push({ id, x0: X(t.de), x1: X(t.a), y });
-    for (const m of t.morceaux) {
+    if (!lisere) points.push({ id, x0: X(t.de), x1: X(t.a), y });
+    for (const m of lisere ? [{ de, a, sur: true }] : t.morceaux) {
       /* Trois parts : avant la première date connue, entre les deux, après la dernière. */
       for (const [x, z, dates] of [[m.de, Math.min(m.a, v.premiere), false], [Math.max(m.de, v.premiere), Math.min(m.a, v.derniere), true], [Math.max(m.de, v.derniere), m.a, false]]) {
         const g = Math.max(x, de), d = Math.min(z, a);
         if (d <= g) continue;
         ctx.globalAlpha = f * o * (m.sur ? 1 : 0.48);
-        ctx.setLineDash(dates ? [] : [Math.max(1.5, w), Math.max(3, w * 1.6)]);
+        ctx.setLineDash(dates || lisere ? [] : [Math.max(1.5, w), Math.max(3, w * 1.6)]);
         ctx.beginPath();
         ctx.moveTo(X(g), y);
         ctx.lineTo(X(d), y);
@@ -209,7 +214,7 @@ function dessineVie(id, ts, X, f, w, seul) {
     ctx.setLineDash([]);
     if (!suivant) return;
     const k = courbe(i), x0 = X(t.a - k), x1 = X(t.a + k), mi = (x0 + x1) / 2;
-    ctx.globalAlpha = f * Math.min(o, suivant.o) * (seul ? 0.9 : 0.45);
+    ctx.globalAlpha = f * Math.min(o, suivant.o) * (lisere ? 1 : seul ? 0.9 : 0.45);
     ctx.lineWidth = seul ? w : Math.max(1, w * 0.7);
     ctx.beginPath();
     ctx.moveTo(x0, y);
@@ -217,7 +222,8 @@ function dessineVie(id, ts, X, f, w, seul) {
     ctx.stroke();
     ctx.lineWidth = w;
   });
-  const r = Math.max(1.5, Math.min(4.5, w * 1.15)), net = x => x?.annee && x.precision === 'exacte';
+  if (lisere) { ctx.globalAlpha = 1; return; }
+  const r = Math.max(1.5, Math.min(w > 6 ? 6.5 : 4.5, w * 1.15)), net = x => x?.annee && x.precision === 'exacte';
   if (net(p.naissance) && ts[0].t.de === v.de) {
     ctx.globalAlpha = f * ts[0].o;
     ctx.fillStyle = couleur;
@@ -264,11 +270,17 @@ function dessineNoms(liste, X, pas, c, W, H) {
   const police = Math.min(17, Math.max(14, pas * 0.95));
   ctx.textBaseline = 'middle';
   ctx.lineJoin = 'round';
+  /* Rien ne s'écrit sur la vie choisie. Son nom se pose au-dessus ; sur un téléphone, la fiche le dit déjà. */
+  if (choisi) {
+    for (const p of points) if (p.id === choisi) libre(p.x0, p.y - 5, p.x1 - p.x0, 10);
+    if (!grand.matches) for (const b of plan.bandes) libre(0, versY(b.y0 - 0.5), 150, 18);
+  }
   for (const { id, ts, rang, f } of liste.sort((a, b) => b.rang - a.rang)) {
-    if (!tous && !rang) continue;
-    const t = rang === 3 ? police + 3 : police, nom = personne(id).nomComplet, l = largeur(nom, `500 100px ${LIVRE}`) * t;
-    for (const { t: s, y } of ts) {
-      const x = Math.max(X(s.de) + 9, c.gauche + 8);
+    if ((!tous && !rang) || (rang === 4 && !grand.matches)) continue;
+    const t = rang >= 3 ? police + 3 : police, nom = personne(id).nomComplet, l = largeur(nom, `500 100px ${LIVRE}`) * t;
+    for (const { t: s, y: sienne } of rang === 4 ? [...ts].sort((a, b) => (b.t.a - b.t.de) - (a.t.a - a.t.de)) : ts) {
+      const y = rang === 4 ? sienne - t * 0.85 : sienne;
+      const x = Math.max(X(s.de + (rang === 4 && s !== ts[0].t ? Math.min(5, (s.a - s.de) / 2) : 0)) + 9, c.gauche + 8);
       if (y < c.haut || y > H || x + l > Math.min(X(s.a) - 4, W) || !libre(x - 3, y - t * 0.42, l + 6, t * 0.84)) continue;
       ctx.font = `500 ${t}px ${LIVRE}`;
       ctx.globalAlpha = 1;
@@ -386,9 +398,10 @@ function dessineCommunes(c, e, H) {
 function trouve({ x, y }, pres = PRES) {
   const c = cadre();
   if (x < c.gauche || y < c.haut - 4) return null;
+  const eux = choisi && new Set([choisi, ...lignes.directs(choisi)]);
   let mieux = null;
   for (const p of points) if (x >= p.x0 - 5 && x <= p.x1 + 5) {
-    const d = Math.abs(p.y - y);
+    const d = Math.abs(p.y - y) + (eux && !eux.has(p.id) ? 6 : 0);   /* sa famille passe avant les ombres */
     if (d <= pres && (!mieux || d < mieux.d)) mieux = { id: p.id, d };
   }
   return mieux?.id ?? null;

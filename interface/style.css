@@ -546,9 +546,10 @@ img { display: block; filter: var(--image); }
 #fiche {
   --rang: var(--fond-2);
   position: fixed; z-index: 30; left: 0; right: 0; bottom: 0; height: 58dvh; display: flex; flex-direction: column; border-radius: 26px 26px 0 0; background: var(--releve); box-shadow: var(--ombre);
-  transform: translateY(105%); visibility: hidden; transition: transform .5s var(--souple), height .45s var(--souple), visibility 0s .5s;
+  transform: translateY(105%); visibility: hidden; transition: transform .5s var(--souple), visibility 0s .5s;
 }
 #fiche.ouverte { transform: none; visibility: visible; transition: transform .5s var(--souple), height .45s var(--souple); }
+#fiche.basse { height: 47dvh; }
 #fiche.haute { height: calc(100dvh - 34px); }
 #fiche.tiree { transition: none; }
 :root[data-theme="dark"] #fiche { --rang: #2c2c2e; --creux: #3a3a3c; }
@@ -813,7 +814,7 @@ img { display: block; filter: var(--image); }
   .fiche-ouverte .credit { right: 510px; }
 
   #fiche { left: auto; right: 14px; top: calc(var(--tete) + 14px); bottom: 14px; width: 420px; height: auto; border-radius: 26px; transform: translateX(450px); }
-  #fiche.haute { height: auto; }
+  #fiche.haute, #fiche.basse { height: auto; }
   .poignee { height: 26px; cursor: default; }
   .poignee::before { display: none; }
   .poignee .rond { top: 12px; }

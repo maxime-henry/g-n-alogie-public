@@ -145,7 +145,8 @@ export function route() {
   fermeDocument();
   fermeGuide();
   explore(genre === 'p' ? etat.famille.brancheDe(objet.id) : genre === 'b' ? objet : null);
-  ouvreFiche(page ? page() : FICHES[genre](objet), { haute: !['arbre', 'lieux'].includes(etat.onglet) && !(etat.onglet === 'frise' && frise.enVies), retour: pile.length > 1 });
+  const enVies = etat.onglet === 'frise' && frise.enVies;
+  ouvreFiche(page ? page() : FICHES[genre](objet), { haute: !['arbre', 'lieux'].includes(etat.onglet) && !enVies, basse: enVies, retour: pile.length > 1 });
   if (genre === 'p' && etat.onglet === 'arbre') arbre.fiche(objet);
   if (genre === 'b' && etat.onglet === 'arbre') arbre.branche(objet);
   if (genre === 'l' && etat.onglet === 'lieux') lieux.fiche(objet);
