@@ -11,6 +11,7 @@ const entre = (x, a, b, marge) => limite(x, Math.min(a, b) - marge, Math.max(a, 
  * @param {object} o
  *   monde()      limites du dessin : [x0, y0, x1, y1]
  *   min()        plus petite échelle ;  max : plus grande échelle
+ *   hauteur(s)   l'échelle verticale quand le dessin est à l'échelle s, si ce n'est pas la même
  *   couvre       vrai si le dessin ne quitte pas les bords de la zone (la carte) ;  marge() : de combien il le peut quand même
  *   haut(), bas(), droite()   ce que cachent la barre du haut, les réglages du bas et la fiche : le dessin peut s'arrêter là
  *   peint(vue)   dessine, avec vue = { x, y, s }
@@ -24,11 +25,12 @@ export function geste(el, o) {
   const peint = () => { trame ||= requestAnimationFrame(() => { trame = 0; o.peint(vue); }); };
   const arrete = () => { cancelAnimationFrame(course); course = 0; };
   const echelle = s => limite(s, o.min(), o.max);
+  const haute = s => o.hauteur?.(s) ?? s;
   const barre = () => o.haut?.() ?? 0, pied = () => o.bas?.() ?? 0, cote = () => o.droite?.() ?? 0;
 
   /** L'endroit permis le plus proche de (x, y), à l'échelle s. */
   function cale(x, y, s) {
-    const w = el.clientWidth, h = el.clientHeight, [x0, y0, x1, y1] = o.monde().map(v => v * s), marge = o.marge?.() ?? 0;
+    const w = el.clientWidth, h = el.clientHeight, [x0, y0, x1, y1] = o.monde().map((v, i) => v * (i % 2 ? haute(s) : s)), marge = o.marge?.() ?? 0;
     return o.couvre
       ? [entre(x, w - cote() - x1, -x0, marge), entre(y, h - pied() - y1, barre() - y0, marge)]
       : [limite(x, w * 0.4 - x1, w * 0.6 - x0), limite(y, h * 0.4 - y1, h * 0.6 - y0)];
@@ -42,7 +44,7 @@ export function geste(el, o) {
   function zoomeVers(facteur, px, py) {
     const s = echelle(vue.s * facteur);
     vue.x = px - (px - vue.x) * s / vue.s;
-    vue.y = py - (py - vue.y) * s / vue.s;
+    vue.y = py - (py - vue.y) * haute(s) / haute(vue.s);
     vue.s = s;
     borne();
     peint();
@@ -54,16 +56,16 @@ export function geste(el, o) {
     const w = el.clientWidth;
     s = echelle(s);
     if (o.couvre && w) {
-      const [vx, vy] = cale(px - x * s, py - y * s, s);
+      const [vx, vy] = cale(px - x * s, py - y * haute(s), s);
       x = (px - vx) / s;
-      y = (py - vy) / s;
+      y = (py - vy) / haute(s);
     }
     if (!doux || calme.matches || !w) {
-      Object.assign(vue, { s, x: px - x * s, y: py - y * s });
+      Object.assign(vue, { s, x: px - x * s, y: py - y * haute(s) });
       peint();
       return;
     }
-    const s0 = vue.s, xa = (px - vue.x) / s0, ya = (py - vue.y) / s0;
+    const s0 = vue.s, xa = (px - vue.x) / s0, ya = (py - vue.y) / haute(s0);
     const distance = Math.hypot(x - xa, y - ya) * Math.min(s, s0), t0 = performance.now();
     const duree = Math.min(1100, 420 + distance * 0.5 + Math.abs(Math.log(s / s0)) * 160);
     const recul = Math.min(0.45, distance / 2600);
@@ -71,7 +73,7 @@ export function geste(el, o) {
       const q = Math.min(1, (t - t0) / duree), e = q < 0.5 ? 4 * q ** 3 : 1 - (-2 * q + 2) ** 3 / 2;
       vue.s = Math.exp(Math.log(s0) + (Math.log(s) - Math.log(s0)) * e) * (1 - recul * Math.sin(Math.PI * e));
       vue.x = px - (xa + (x - xa) * e) * vue.s;
-      vue.y = py - (ya + (y - ya) * e) * vue.s;
+      vue.y = py - (ya + (y - ya) * e) * haute(vue.s);
       peint();
       course = q < 1 ? requestAnimationFrame(pas) : 0;
     };
@@ -129,7 +131,7 @@ export function geste(el, o) {
       if (o.touche?.(document.elementFromPoint(e.clientX, e.clientY), p)) return;
       if (e.timeStamp - toucheAvant < 320) {
         toucheAvant = 0;
-        va((p.x - vue.x) / vue.s, (p.y - vue.y) / vue.s, vue.s * 2, p.x, p.y);
+        va((p.x - vue.x) / vue.s, (p.y - vue.y) / haute(vue.s), vue.s * 2, p.x, p.y);
       } else toucheAvant = e.timeStamp;
       return;
     }
@@ -173,7 +175,7 @@ export function geste(el, o) {
 
   function zoome(facteur) {
     const px = el.clientWidth / 2, py = el.clientHeight / 2;
-    va((px - vue.x) / vue.s, (py - vue.y) / vue.s, vue.s * facteur, px, py);
+    va((px - vue.x) / vue.s, (py - vue.y) / haute(vue.s), vue.s * facteur, px, py);
   }
 
   return { vue, peint, va, cadre, zoome, arrete, minimum: () => o.min() };

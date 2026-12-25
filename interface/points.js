@@ -10,6 +10,12 @@ const LIVRE = '"Garamond du livre", Garamond, Georgia, serif', POLICE = `600 100
 const RESERVE = ['canard', 'rose', 'orange', 'olive', 'violet', 'brun', 'ardoise'];
 /* À partir de cette échelle, tous les noms qui ont la place s'écrivent. */
 const DE_PRES = 1.5;
+/* De tout près, l'arbre ne grandit plus qu'en largeur : les voisins s'écartent, et parents et enfants restent à portée de vue. */
+const HAUTEUR_MAX = 8;
+/* La plus grande échelle du cercle de points. Celle de l'arbre se calcule : voir « ecarte ». */
+const CERCLE_MAX = 24;
+/* La largeur qu'un nom peut toujours prendre avant de passer à la ligne. */
+const ETROIT = 70;
 const DUREE = 1500, DECALAGE = 0.4;
 /* La hauteur de chaque génération au-dessus de la précédente, et la distance entre deux cercles : les plus proches ont la place d'écrire leur nom. */
 const MARCHES = [0, 78, 92, 96, 62, 50, 42, 36], CERCLES = [0, 44, 58, 62, 46, 40];
@@ -18,9 +24,11 @@ const etage = n => 31 - Math.clz32(n);
 const doux = x => x < 0.5 ? 4 * x ** 3 : 1 - (-2 * x + 2) ** 3 / 2;
 const borne = x => Math.max(0, Math.min(1, x));
 
-let famille, axeDe, noeuds, hauteur, scene, toile, main, disposition = 'points', avant = null, debut = 0, trame = 0, elus = null, vises = [], survol = 0, boites = [], teintes = new Map();
+let famille, axeDe, noeuds, hauteur, scene, toile, main, disposition = 'points', avant = null, debut = 0, trame = 0, elus = null, vises = [], survol = 0, boites = [], teintes = new Map(), arbreMax = 14;
 
 /* ------------------------------------------------------------------ les places */
+
+const enHauteur = s => disposition === 'arbre' ? Math.min(s, HAUTEUR_MAX) : s;
 
 const connu = n => n === 1 || famille.cases.has(n) || famille.anonymes.has(n);
 /** La branche d'un point : celle de l'arrière-grand-parent, ou du grand-parent dans l'arbre d'un seul couple. */
@@ -43,7 +51,7 @@ function place() {
     /* Tout autour du centre, chacun est dans l'axe de sa case du cercle : de l'un à l'autre, il ne fait que glisser le long de son rayon. */
     const x = xs.length ? (Math.min(...xs) + Math.max(...xs)) / 2 : (a0 + a1) / 2, angle = axeDe(n), r = somme(CERCLES, g);
     noeuds.set(n, {
-      n, g, p: famille.cases.get(n), incertain: famille.incertaine(n), part: (a1 - a0) * large,
+      n, g, p: famille.cases.get(n), incertain: famille.incertaine(n), ecart: Infinity,
       /* x, y, puis la direction dans laquelle partent les parents */
       points: [r * Math.sin(angle), -r * Math.cos(angle), Math.sin(angle), -Math.cos(angle)],
       arbre: [(x - 0.5) * large, -somme(MARCHES, g), 0, -1],
@@ -52,11 +60,22 @@ function place() {
     return x;
   };
   pose(1, 0, 1);
+  ecarte();
 
   /* Chaque branche garde sa couleur, sauf si une autre l'a déjà : deux branches ne se confondent jamais. */
   teintes = new Map();
   const voulues = racines().map(n => famille.branche(n).teinte), reserve = RESERVE.filter(x => !voulues.includes(x));
   racines().forEach((n, i) => teintes.set(n, voulues.indexOf(voulues[i]) === i ? voulues[i] : reserve.shift() ?? voulues[i]));
+}
+
+/** Dans l'arbre, la distance de chacun à son plus proche voisin, et l'échelle à partir de laquelle tous les noms tiennent côte à côte. */
+function ecarte() {
+  arbreMax = 14;
+  for (let g = 0; g <= hauteur; g++) {
+    const l = [...noeuds.values()].filter(k => k.g === g).sort((a, b) => a.arbre[0] - b.arbre[0]);
+    l.forEach((k, i) => { k.ecart = Math.min(...[l[i - 1], l[i + 1]].filter(Boolean).map(v => Math.abs(v.arbre[0] - k.arbre[0]))); });
+    for (const k of l) if (k.p && k.ecart < Infinity) arbreMax = Math.max(arbreMax, (cadreDuNom(k, ETROIT).w + 12) / k.ecart);
+  }
 }
 
 /** Le rectangle des points choisis, avec de quoi écrire les noms du bord. */
@@ -88,16 +107,28 @@ function lignesDe(texte, corps, max) {
   return lignes;
 }
 
-/** Le cadre d'un nom : sous le point dans l'arbre, à côté du point dans le cercle. */
-function etiquette(k, x, y, r, s) {
+/** Les lignes d'un nom et de ses dates, et la place qu'elles prennent. */
+function cadreDuNom(k, max) {
   const texte = k.p?.nomComplet ?? (k.n === 1 && disposition === 'arbre' ? 'Notre famille' : '');
   if (!texte) return null;
-  const enArbre = disposition === 'arbre', corps = k.n === 1 ? 24 : k.g === 2 ? 18 : k.g === 3 ? 15.5 : 14, max = enArbre && k.n > 1 ? Math.max(70, k.part * s - 10) : k.n === 1 ? 400 : 150;
-  const lignes = lignesDe(texte, corps, max), quand = k.p ? dates(k.p) : '', petit = Math.max(12.5, corps * 0.8);
+  const corps = k.n === 1 ? 24 : k.g === 2 ? 18 : k.g === 3 ? 15.5 : 14, petit = Math.max(12.5, corps * 0.8);
+  const lignes = lignesDe(texte, corps, max), quand = k.p ? dates(k.p) : '';
   const w = Math.max(...lignes.map(l => largeur(l, POLICE) * corps), quand ? largeur(quand, POLICE) * petit : 0), h = lignes.length * corps * 1.1 + (quand ? petit * 1.2 : 0);
-  const cote = enArbre || k.n === 1 ? 0 : k.points[0] < -1 ? -1 : 1;
-  const x0 = cote ? x + cote * (r + 6) - (cote < 0 ? w : 0) : x - w / 2, y0 = cote ? y - h / 2 : y + r + 5;
-  return { k, lignes, quand, corps, petit, cote, x0, y0, x1: x0 + w, y1: y0 + h };
+  return { k, lignes, quand, corps, petit, w, h };
+}
+
+/** Les places possibles d'un nom, la meilleure d'abord : sous le point dans l'arbre ; dans le cercle, à côté du point, sinon dessous, dessus ou de l'autre côté. */
+function etiquettes(k, x, y, r, s) {
+  const pose = (max, cote, dessus = false) => {
+    const b = cadreDuNom(k, max);
+    if (!b) return [];
+    const x0 = cote ? x + cote * (r + 6) - (cote < 0 ? b.w : 0) : x - b.w / 2, y0 = cote ? y - b.h / 2 : dessus ? y - r - 5 - b.h : y + r + 5;
+    return [{ ...b, cote, x0, y0, x1: x0 + b.w, y1: y0 + b.h }];
+  };
+  if (k.n === 1) return pose(400, 0);
+  if (disposition === 'arbre') return pose(Math.max(ETROIT, k.ecart * s - 10), 0);
+  const cote = k.points[0] < -1 ? -1 : 1;
+  return [...pose(150, cote), ...(s < DE_PRES ? [] : [...pose(ETROIT, 0), ...pose(ETROIT, 0, true), ...pose(150, -cote)])];
 }
 
 function ecris(c, b, couleurs) {
@@ -132,8 +163,8 @@ function peint({ x: ox, y: oy, s }) {
   c.setTransform(ratio, 0, 0, ratio, 0, 0);
   c.clearRect(0, 0, W, H);
 
-  const t = avance(), grossi = grossissement(s), places = new Map();
-  for (const k of noeuds.values()) { const [x, y, dx, dy] = ici(k, t); places.set(k.n, { k, x: x * s + ox, y: y * s + oy, dx, dy, r: rayon(k, grossi) }); }
+  const t = avance(), grossi = grossissement(s), sy = enHauteur(s), places = new Map();
+  for (const k of noeuds.values()) { const [x, y, dx, dy] = ici(k, t); places.set(k.n, { k, x: x * s + ox, y: y * sy + oy, dx, dy, r: rayon(k, grossi) }); }
   const pale = n => elus && !elus.has(n);
 
   c.lineWidth = Math.min(1.6, 0.9 * grossi);
@@ -165,16 +196,15 @@ function peint({ x: ox, y: oy, s }) {
   const visibles = [...places.values()].filter(({ x, y }) => x > -80 && y > -40 && x < W + 80 && y < H + 40);
   const ordre = visibles.filter(({ k }) => !pale(k.n) && (k.g < 3 || (t >= 1 && (k.g < 4 || elus || s >= DE_PRES)))).sort((a, b) => vises.includes(b.k.n) - vises.includes(a.k.n) || a.k.g - b.k.g || a.x - b.x);
   for (const { k, x, y, r } of ordre) {
-    const b = etiquette(k, x, y, r, s);
-    if (!b) continue;
-    const libre = (vises.includes(k.n) || (b.x0 > 2 && b.x1 < W - 2)) && boites.every(o => b.x1 + 5 < o.x0 || b.x0 - 5 > o.x1 || b.y1 + 2 < o.y0 || b.y0 - 2 > o.y1)
+    const libre = b => boites.every(o => b.x1 + 5 < o.x0 || b.x0 - 5 > o.x1 || b.y1 + 2 < o.y0 || b.y0 - 2 > o.y1)
       && (k.g < 3 || vises.includes(k.n) || visibles.every(o => o.k === k || o.x + o.r < b.x0 || o.x - o.r > b.x1 || o.y + o.r < b.y0 || o.y - o.r > b.y1));
-    if (libre) boites.push(b);
+    const b = etiquettes(k, x, y, r, s).find(libre);
+    if (b && (vises.includes(k.n) || (b.x0 > 2 && b.x1 < W - 2))) boites.push(b);
   }
   c.globalAlpha = 1;
   for (const b of boites) ecris(c, b, couleurs);
   const vu = t >= 1 && places.get(survol);
-  if (vu && !boites.some(b => b.k.n === survol)) { const b = etiquette(vu.k, vu.x, vu.y, vu.r, s); if (b) ecris(c, b, couleurs); }
+  if (vu && !boites.some(b => b.k.n === survol)) { const [b] = etiquettes(vu.k, vu.x, vu.y, vu.r, s); if (b) ecris(c, b, couleurs); }
 
   if (t < 1) { cancelAnimationFrame(trame); trame = requestAnimationFrame(() => peint(main.vue)); } else avant = null;
 }
@@ -183,9 +213,9 @@ function peint({ x: ox, y: oy, s }) {
 
 /** Le point le plus près du doigt, ou la personne dont on touche le nom. */
 function vise({ x, y }, portee) {
-  const { x: ox, y: oy, s } = main.vue;
+  const { x: ox, y: oy, s } = main.vue, sy = enHauteur(s);
   let n = 0, mieux = portee;
-  for (const k of noeuds.values()) { const [a, b] = k[disposition], d = Math.hypot(a * s + ox - x, b * s + oy - y); if (d < mieux) { mieux = d; n = k.n; } }
+  for (const k of noeuds.values()) { const [a, b] = k[disposition], d = Math.hypot(a * s + ox - x, b * sy + oy - y); if (d < mieux) { mieux = d; n = k.n; } }
   return n || (boites.find(b => x > b.x0 - 4 && x < b.x1 + 4 && y > b.y0 - 4 && y < b.y1 + 4)?.k.n ?? 0);
 }
 
@@ -211,7 +241,7 @@ export const points = {
     survol = 0;
     place();
     main = geste(scene, {
-      monde: mesure, max: 14, peint,
+      monde: mesure, hauteur: enHauteur, get max() { return disposition === 'arbre' ? arbreMax : CERCLE_MAX; }, peint,
       min: () => { const [x0, y0, x1, y1] = mesure(); return Math.min(scene.clientWidth / (x1 - x0), scene.clientHeight / (y1 - y0)) * 0.6; },
       touche(_, point) {
         const n = vise(point, 20), p = famille.cases.get(n);
@@ -228,11 +258,14 @@ export const points = {
       scene.style.cursor = n ? 'pointer' : '';
       main.peint();
     };
-    document.fonts?.load(`600 20px ${LIVRE}`).then(() => main.peint());
+    document.fonts?.load(`600 20px ${LIVRE}`).then(() => { ecarte(); main.peint(); });
   },
   /** Passe à une disposition : les points y glissent depuis `depuis`, sortent du centre (« graine »), ou y sont tout de suite. */
   dispose(nouvelle, depuis = null) {
+    /* Les deux dispositions n'ont pas la même hauteur de près : ce qui est au milieu de l'écran y reste. */
+    const milieu = scene.clientHeight / 2, y = (milieu - main.vue.y) / enHauteur(main.vue.s);
     disposition = nouvelle;
+    main.vue.y = milieu - y * enHauteur(main.vue.s);
     avant = calme.matches ? null : depuis;
     debut = performance.now();
     elus = null;
@@ -241,10 +274,10 @@ export const points = {
   },
   /** Où est chaque point à l'écran, pour passer à une autre forme. */
   releve() {
-    const { x, y, s } = main.vue, t = avance(), grossi = grossissement(s), lit = nuancier();
+    const { x, y, s } = main.vue, sy = enHauteur(s), t = avance(), grossi = grossissement(s), lit = nuancier();
     return new Map([...noeuds.values()].map(k => {
       const [a, b, dx, dy] = ici(k, t), teinte = k.g < 2 ? 'encre' : teintes.get(racine(k.n)) ?? teintes.get(2 * k.n) ?? 'encre-2';
-      return [k.n, { x: a * s + x, y: b * s + y, r: rayon(k, grossi), couleur: lit(teinte), voile: k.incertain ? 0.6 : 1, dx, dy, tirets: k.incertain }];
+      return [k.n, { x: a * s + x, y: b * sy + y, r: rayon(k, grossi), couleur: lit(teinte), voile: k.incertain ? 0.6 : 1, dx, dy, tirets: k.incertain }];
     }));
   },
   /** La légende : une couleur par branche. */
