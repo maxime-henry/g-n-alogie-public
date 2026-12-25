@@ -1,0 +1,330 @@
+{
+  "anna-lesvier-1907": {
+    "preuve": "acte",
+    "ecriture": { "document": "1936", "cadre": [640, 96, 720, 78], "legende": "Son nom au recensement de 1936" },
+    "texte": "Anna naît à Landujan en 1907. En 1911, elle vit avec ses parents : [[personne:francois-lesvier-1871|François Lesvier]], né en 1871, et [[personne:adrienne-journeaux-1876|Adrienne Journeaux]], née à Médréac en 1876. Elle a six ou sept ans quand son père est [[document:1914|mobilisé]], et dix quand il rentre. En 1921, elle est très probablement [[document:1921|domestique à l'Aubriais]], chez les Geffrouais. Le 10 novembre 1931, elle épouse [[personne:francois-henry-1908|François]]. En 1936, ils sont à [[lieu:aubriais|l'Aubriais]]. En 1945, elle fait partie des premières Françaises à pouvoir voter."
+  },
+  "francois-henry-1908": {
+    "preuve": "acte",
+    "ecriture": { "document": "1936", "cadre": [640, 10, 720, 82], "legende": "Son nom au recensement de 1936" },
+    "texte": "François Marie Joseph naît en juillet 1908 à [[lieu:ville-thebault|la Ville Thébault]]. Son père signe l'acte de naissance. Les témoins, eux, ne savent pas écrire leur nom. En 1911, il a deux ans et vit là avec ses parents, sa sœur Mary et son frère Joseph. En mars 1931, il y est chef de ménage, [[document:1931|seul avec son père]]. Le 10 novembre, il épouse [[personne:anna-lesvier-1907|Anna Lesvier]]. En 1936, ils sont à [[lieu:aubriais|l'Aubriais]], à 400 mètres.",
+    "fratrie": "Hélène (1896), Mary (1901-1941), Joseph Louis (1906-1988) et Eugénie.",
+    "aChercher": "L'année de son arrivée à l'Aubriais. C'est entre 1931 et 1936."
+  },
+  "francois-marie-henry-1863": {
+    "preuve": "acte",
+    "ecriture": { "document": "1883", "cadre": [782, 221, 446, 174], "legende": "Son portrait en mots, vers ses vingt ans" },
+    "texte": "François Marie naît le 29 mai 1863 à Irodouër, sans doute à [[lieu:ville-pean|la Ville Péan]]. Vers ses vingt ans, [[document:1883|l'armée le décrit]] : 1 m 61, cheveux châtains, yeux noirs, visage ovale, menton rond. Il fait dix mois de service. On le retrouve cultivateur à Miniac-sous-Bécherel, où sa première femme, Léonie Buan, meurt en novembre 1892. Le 13 février 1895, il épouse [[personne:eugenie-lefeuvre-1866|Eugénie Lefeuvre]]. Ils vivent à [[lieu:plouasne|Plouasne]] de 1896 à 1905, puis à Landujan, à [[lieu:ville-thebault|la Ville Thébault]]. En 1908, il [[document:1908|signe]] « Henry », comme la famille aujourd'hui. En 1931, à 67 ans, il vit toujours là, avec son fils François. Au recensement, on le note encore [[document:1931|cultivateur]].",
+    "fratrie": "Et aussi Marie Joseph (1855-1918), Anne Marie (1857) et Désirée (1866).",
+    "aChercher": "Sa date de mort, après mars 1931. Et le hameau où il vivait à Plouasne : le recensement de 1901 le dirait."
+  },
+  "eugenie-lefeuvre-1866": {
+    "preuve": "acte",
+    "ecriture": { "document": "1911", "cadre": [560, 105, 890, 95], "legende": "Son nom au recensement de 1911" },
+    "texte": "Eugénie naît à Saint-Pern le 12 juillet 1866. Elle a 28 ans quand elle épouse [[personne:francois-marie-henry-1863|François Marie]], veuf, en février 1895. Ses parents sont là. Le couple vit à [[lieu:plouasne|Plouasne]], puis à Landujan. Ils ont au moins cinq enfants : Hélène, Mary, Joseph Louis, François et Eugénie. En 1911, trois d'entre eux sont à la maison. Elle vit encore au recensement de 1926. En 1931, elle n'est plus sur la liste.",
+    "aChercher": "Sa date de mort, entre 1926 et mars 1931."
+  },
+  "pierre-henry-1826": {
+    "preuve": "acte",
+    "ecriture": {
+      "document": "1863",
+      "cadre": [585, 112, 500, 52],
+      "legende": "Son nom dans l’acte de naissance de son fils, en 1863"
+    },
+    "texte": "Pierre naît le 7 août 1826 au [[lieu:champ-au-merle|Champ-au-Merle]]. Son père va le déclarer le lendemain matin à dix heures. Le 17 octobre 1853, il épouse [[personne:marguerite-gernigon-1827|Marguerite Gernigon]] à La Chapelle-du-Lou. Ils vivent ensuite à Irodouër, où naît [[personne:francois-marie-henry-1863|François Marie]]. Pierre ne sait pas signer. En février 1895, à 68 ans, il assiste aux secondes noces de son fils.",
+    "enfantsConnus": "Et aussi Marie Joseph (1855-1918), Anne Marie (1857) et Désirée (1866).",
+    "fratrie": "Et aussi Julien, né vers 1823.",
+    "aChercher": "Sa date de mort. Il est vivant en février 1895."
+  },
+  "marguerite-gernigon-1827": {
+    "preuve": "acte",
+    "ecriture": {
+      "document": "1863",
+      "cadre": [180, 238, 400, 50],
+      "legende": "Son nom dans l’acte de naissance de son fils, en 1863"
+    },
+    "texte": "Marguerite naît le 15 mars 1827. Elle épouse [[personne:pierre-henry-1826|Pierre]] à 26 ans. Ils ont au moins six enfants entre 1855 et 1866. En février 1895, tous les deux sont présents au remariage de [[personne:francois-marie-henry-1863|François Marie]].",
+    "aChercher": "Sa date de mort. Elle est vivante en février 1895."
+  },
+  "isidore-lefeuvre-1830": {
+    "preuve": "acte",
+    "texte": "Isidore est cultivateur à Saint-Pern. En février 1895, il assiste au mariage de sa fille [[personne:eugenie-lefeuvre-1866|Eugénie]]. Il meurt la même année."
+  },
+  "agathe-coudray-1832": {
+    "preuve": "acte",
+    "texte": "Agathe est cultivatrice à Saint-Pern. En février 1895, elle assiste au mariage de sa fille [[personne:eugenie-lefeuvre-1866|Eugénie]]."
+  },
+  "jean-francois-henry-1782": {
+    "preuve": "acte",
+    "ecriture": { "document": "1782", "cadre": [45, 18, 470, 58], "legende": "Son nom, le jour de son baptême" },
+    "texte": "On l'appelle Jean. Il naît le 20 août 1782 à [[lieu:ville-es-hamon|la Ville-ès-Hamon]]. En 1813, il est laboureur à [[lieu:gaufetiere|la Gaufetière]] et épouse [[personne:marie-julienne-rosty-1795|Marie Julienne Rosty]] à Irodouër. Dès juillet 1815, ils sont au [[lieu:champ-au-merle|Champ-au-Merle]], à 700 mètres. En janvier 1819, il y perd un fils de [[document:1819|dix-neuf jours]]. En 1853, au mariage de Pierre, il déclare ne pas savoir signer. Il meurt le 17 septembre 1865, à 83 ans, après avoir vécu sous quatre rois, deux empereurs et deux Républiques.",
+    "fratrie": "Guillaume Joachim (1781), Malo (1784-1816), Modeste (1787-1854), Guillaume Philippe (1789), François René (1791-1815) et Anne Françoise (1793).",
+    "enfantsConnus": "Un autre fils, Julien, né vers 1823, d'après un arbre en ligne."
+  },
+  "marie-julienne-rosty-1795": {
+    "preuve": "acte",
+    "ecriture": { "document": "1813s", "cadre": [372, 42, 440, 72], "legende": "Sa signature, en 1813" },
+    "texte": "Marie Julienne naît à Miniac le 5 vendémiaire an 4, soit le 27 septembre 1795. Son père meurt quand elle a 7 ans, sa mère quand elle en a 15, tous deux au [[lieu:vieux-four|Vieux Four]]. À 17 ans, elle ne peut pas se marier seule : un conseil de famille se réunit devant le juge de paix de Bécherel et donne son accord. Elle signe « Marie rosty » d'une main sûre. Entre 1815 et 1826, elle a au moins quatre enfants au [[lieu:champ-au-merle|Champ-au-Merle]]. Elle meurt en 1835."
+  },
+  "jean-julien-gernigon-1791": { "preuve": "arbre-en-ligne" },
+  "marie-anne-alix-1788": { "preuve": "arbre-en-ligne" },
+  "jean-henry-1750": {
+    "preuve": "acte",
+    "ecriture": { "document": "1799", "cadre": [50, 275, 450, 125], "legende": "Sa signature, en 1799 : « jan hanry »" },
+    "texte": "Jean naît le 31 juillet 1750 au [[lieu:haut-epinay|Haut-Épinay]], à Saint-Pern. À 17 ans, il assiste au remariage de son père. Deux mois plus tard, il est le parrain de sa demi-sœur [[personne:anne-henry-1768|Anne]], et il [[document:1768|signe]] : c'est la plus ancienne signature connue de la famille. Le 17 février 1778, il épouse [[personne:anne-guerro-1753|Anne Guerro]]. Il est laboureur à [[lieu:gaufetiere|la Gaufetière]]. En 1799, il écrit son nom sous l'acte de décès de son père : « jan hanry ». La même main [[document:1813s|signe encore]] en 1813, au mariage de Jean François. Il meurt le 1er juillet 1822, à 71 ans."
+  },
+  "anne-guerro-1753": {
+    "preuve": "acte",
+    "ecriture": { "document": "1778", "cadre": [752, 140, 145, 52], "legende": "Son nom, le jour de son mariage" },
+    "texte": "Anne est la fille de [[personne:julien-guerro-1729|Julien Guerro]] et de [[personne:francoise-gerniguen-1727|Françoise Gerniguen]]. Elle épouse [[personne:jean-henry-1750|Jean]] en 1778. Ils ont au moins sept enfants entre 1781 et 1793. En 1813, elle est présente au mariage de Jean François."
+  },
+  "mathurin-rosty-d1802": {
+    "preuve": "acte",
+    "texte": "Mathurin est le père de [[personne:marie-julienne-rosty-1795|Marie Julienne]]. Il meurt au [[lieu:vieux-four|Vieux Four]], à Irodouër, le 22 brumaire an 11 : le 13 novembre 1802."
+  },
+  "julienne-dinge-1759": {
+    "preuve": "acte",
+    "texte": "Julienne est la mère de [[personne:marie-julienne-rosty-1795|Marie Julienne]]. Elle meurt au [[lieu:vieux-four|Vieux Four]] le 29 mars 1811, huit ans après son mari. Leur fille se retrouve orpheline à 15 ans."
+  },
+  "mathurin-gernigon-1762": { "preuve": "arbre-en-ligne" },
+  "anne-queslavoine-1762": { "preuve": "arbre-en-ligne" },
+  "francois-alix-1756": { "preuve": "arbre-en-ligne" },
+  "marie-chauvin-1757": { "preuve": "arbre-en-ligne" },
+  "jean-hery-1721": {
+    "preuve": "acte",
+    "ecriture": {
+      "document": "1747",
+      "cadre": [590, 84, 505, 62],
+      "legende": "Son nom, le jour de son mariage : « jan hery »"
+    },
+    "texte": "Jean est le personnage clé de l'histoire. C'est sans doute le petit Jean [[document:1721|baptisé à Plouasne]] le 26 mars 1721. Le 26 octobre 1747, il épouse [[personne:perrine-le-sage-1716|Perrine Le Sage]] à Saint-Pern. Le curé écrit son nom « hery ». En juin 1757, la famille est à [[lieu:gaufetiere|la Gaufetière]], à Landujan. Veuf en 1767, il se remarie la même année avec [[personne:mathurine-charnal|Mathurine Charnal]], d'Évran. On lui connaît douze enfants : cinq avec Perrine, sept avec Mathurine. Il ne sait pas signer. Il meurt le 15 août 1799, « âgé d'environ 80 ans ». Ses fils Olivier et Jean signent l'acte.",
+    "aChercher": "Un acte qui nomme ses parents. Tout mène au petit Jean de Plouasne, mais rien ne le dit encore noir sur blanc. Les papiers faits à la mort de son père, en 1744, pourraient le dire."
+  },
+  "perrine-le-sage-1716": {
+    "preuve": "acte",
+    "ecriture": { "document": "1747f", "cadre": [755, 58, 340, 66], "legende": "Son nom, le jour de ses fiançailles" },
+    "texte": "Perrine est la fille de Léon Le Sage et d'[[personne:helene-giclais-1683|Hélène Giclais]]. Sa mère assiste à ses fiançailles, en septembre 1747. Elle a cinq enfants entre 1748 et 1761 environ. Elle meurt en 1767."
+  },
+  "julien-guerro-1729": {
+    "preuve": "acte",
+    "texte": "Julien est le père d'[[personne:anne-guerro-1753|Anne]]. Il est nommé dans l'acte de mariage de 1778. En 1782, un Julien Guero est aussi le parrain de Jean François."
+  },
+  "francoise-gerniguen-1727": {
+    "preuve": "acte",
+    "texte": "Françoise est la mère d'[[personne:anne-guerro-1753|Anne]]. Elle est nommée dans l'acte de mariage de 1778."
+  },
+  "mathurin-rosty-1722": { "preuve": "arbre-en-ligne" },
+  "magdeleine-maudet-1730": { "preuve": "arbre-en-ligne" },
+  "pierre-dinge-1729": { "preuve": "arbre-en-ligne" },
+  "perrine-delion-1726": { "preuve": "arbre-en-ligne" },
+  "julien-gernigon": { "preuve": "arbre-en-ligne" },
+  "guillemette-troisdeniers": { "preuve": "arbre-en-ligne" },
+  "pierre-queslavoine-1722": { "preuve": "arbre-en-ligne" },
+  "perrine-verger-1728": { "preuve": "arbre-en-ligne" },
+  "pierre-alix-1735": { "preuve": "arbre-en-ligne" },
+  "anne-troisdeniers-1730": { "preuve": "arbre-en-ligne" },
+  "rene-chauvin-1725": { "preuve": "arbre-en-ligne" },
+  "marguerite-le-breton-1724": { "preuve": "arbre-en-ligne" },
+  "jean-henry-1696": {
+    "preuve": "lien-a-prouver",
+    "ecriture": { "document": "1717", "cadre": [195, 82, 205, 60], "legende": "Son nom, le jour de ses fiançailles" },
+    "texte": "Le 21 septembre 1717, Jean se fiance à Plouasne avec [[personne:julienne-pellan-1692|Julienne Pellan]], une veuve. Sa mère, [[personne:etiennette-reslou|Étiennette Reslou]], est là. Ils ont Françoise en 1718, à [[lieu:planche|la Planche]], puis Jean en 1721, à [[lieu:flechais|la Fléchais]]. En 1725, un Jean Henry épouse Julienne Boulanger : c'est sans doute lui. Olivier est baptisé en 1727 à [[lieu:callouet|Callouët]], Guillaume en 1728. Jean meurt sans doute à [[lieu:saint-pern|Saint-Pern]], à la maison noble des Fontaines, le [[document:1744|10 septembre 1744]].",
+    "fratrie": "Au moins une sœur, Charlotte, mariée en 1712 avec Guillaume Pellan. Elle vit à Callouët en 1721."
+  },
+  "julienne-pellan-1692": {
+    "preuve": "lien-a-prouver",
+    "ecriture": { "document": "1717", "cadre": [590, 66, 325, 62], "legende": "Son nom, le jour de ses fiançailles" },
+    "texte": "Julienne est sans doute l'enfant [[document:1692|baptisée à Plouasne]] le 8 août 1692. Elle a perdu son premier mari, Guillaume Saudrais, quand elle se fiance avec [[personne:jean-henry-1696|Jean]] en 1717. Ils ont Françoise en 1718 et Jean en 1721. Elle meurt sans doute en avril 1725 : une Julienne Pellan de trente-deux ans, de [[lieu:flechais|la Fléchais]], est [[document:1725s|enterrée]] le 13 dans l'église de Plouasne."
+  },
+  "leon-le-sage-1682": { "preuve": "arbre-en-ligne" },
+  "helene-giclais-1683": {
+    "preuve": "acte",
+    "ecriture": { "document": "1747f", "cadre": [100, 212, 480, 60], "legende": "Son nom, aux fiançailles de sa fille" },
+    "texte": "Hélène est la mère de [[personne:perrine-le-sage-1716|Perrine]]. En septembre 1747, le curé la cite parmi les présents aux fiançailles : « helene giclais la mere de la ditte le sage »."
+  },
+  "mathurin-rosty-1696": { "preuve": "arbre-en-ligne" },
+  "guillemette-nouyou": { "preuve": "arbre-en-ligne" },
+  "mathurin-delion-1701": { "preuve": "arbre-en-ligne" },
+  "vincente-josse-1701": { "preuve": "arbre-en-ligne" },
+  "mathurin-alix-1695": { "preuve": "arbre-en-ligne" },
+  "perinne-savin": { "preuve": "arbre-en-ligne" },
+  "guillaume-henry-1658": {
+    "preuve": "lien-a-prouver",
+    "ecriture": { "document": "1683", "cadre": [205, 232, 590, 90], "legende": "Son nom, le jour de son mariage" },
+    "texte": "Guillaume est sans doute le bébé [[document:1658|baptisé à Plouasne]] le 19 mai 1658, fils de [[personne:guillaume-henry-1609|Guillaume]] et de [[personne:raouline-perdriel|Raouline Perdriel]]. Le 20 février 1683, il épouse [[personne:etiennette-reslou|Étiennette Reslou]] à [[lieu:guitte|Guitté]]. En 1693, ils appellent une fille Charlotte, comme la grand-mère maternelle.",
+    "aChercher": "Quatre Guillaume Henry sont baptisés à Plouasne en vingt ans : en 1642, 1655, 1658 et 1663. Lequel se marie en 1683 ? L'acte ne nomme pas ses parents."
+  },
+  "etiennette-reslou": {
+    "preuve": "lien-a-prouver",
+    "ecriture": { "document": "1683", "cadre": [370, 312, 500, 86], "legende": "Son nom, le jour de son mariage" },
+    "texte": "Étiennette est de Guitté. C'est sans doute elle qu'on [[document:1660|y baptise]] le 27 mars 1660, la veille de Pâques. En 1717, elle assiste aux fiançailles de son fils [[personne:jean-henry-1696|Jean]]. Le curé l'appelle « tienette »."
+  },
+  "olivier-pellan-1654": {
+    "preuve": "lien-a-prouver",
+    "ecriture": { "document": "1692", "cadre": [455, 28, 158, 50], "legende": "Son prénom, au baptême de Julienne" },
+    "texte": "Olivier et [[personne:olive-bouttier-1652|Olive Bouttier]] font [[document:1692|baptiser Julienne]] à Plouasne le 8 août 1692. Ses dates viennent d'un arbre en ligne."
+  },
+  "olive-bouttier-1652": {
+    "preuve": "lien-a-prouver",
+    "ecriture": { "document": "1692", "cadre": [650, 28, 306, 50], "legende": "Son nom, au baptême de Julienne" },
+    "texte": "Olive est la femme d'[[personne:olivier-pellan-1654|Olivier Pellan]]. Elle est sans doute la petite Ollive [[document:1652|baptisée à Plouasne]] le 26 septembre 1652, fille de [[personne:guillaume-bouttier|Guillaume Bouttier]] et d'[[personne:ollive-commereuc-x-bouttier|Ollive Commereuc]]. Elle aurait 39 ans à la naissance de [[personne:julienne-pellan-1692|Julienne]].",
+    "aChercher": "Son mariage, avant 1677, et sa sépulture, en 1724. L'un des deux pourrait nommer ses parents."
+  },
+  "guillaume-bouttier": {
+    "preuve": "lien-a-prouver",
+    "datesAffichees": "père en 1652",
+    "ecriture": { "document": "1652", "cadre": [445, 28, 390, 72], "legende": "Son prénom, au baptême d'Ollive" },
+    "texte": "Guillaume fait [[document:1652|baptiser sa fille Ollive]] à Plouasne le 26 septembre 1652. Le parrain est un écuyer, Ollivier de Ranlion. C'est sans doute cette enfant qui épousera [[personne:olivier-pellan-1654|Olivier Pellan]]."
+  },
+  "ollive-commereuc-x-bouttier": {
+    "preuve": "lien-a-prouver",
+    "datesAffichees": "mère en 1652",
+    "ecriture": { "document": "1652", "cadre": [62, 112, 325, 70], "legende": "Son nom, au baptême d'Ollive" },
+    "texte": "Ollive donne son prénom à sa fille, [[document:1652|baptisée]] à Plouasne en 1652. La marraine, Guillemette Quemereuc, porte sans doute le même nom de famille, écrit autrement. L'arbre compte une autre [[personne:olive-commereuc|Olive Commereuc]], deux générations plus tôt. On ne sait pas si elles sont parentes."
+  },
+  "jean-rosty": { "preuve": "arbre-en-ligne" },
+  "fiacrine-hamelin": { "preuve": "arbre-en-ligne" },
+  "francois-deleon-1670": { "preuve": "arbre-en-ligne" },
+  "janne-deleon-1675": { "preuve": "arbre-en-ligne" },
+  "jean-josse-d1736": { "preuve": "arbre-en-ligne" },
+  "marie-barbou-1676": { "preuve": "arbre-en-ligne" },
+  "jan-alix-1665": { "preuve": "arbre-en-ligne" },
+  "perrinne-baril-1663": { "preuve": "arbre-en-ligne" },
+  "guillaume-henry-1609": {
+    "preuve": "lien-a-prouver",
+    "ecriture": { "document": "1647", "cadre": [40, 20, 760, 130], "legende": "Son nom, en juin 1647" },
+    "texte": "Guillaume est sans doute le bébé [[document:1609|baptisé à Plouasne]] le 21 décembre 1609, fils de [[personne:julien-henri|Julien]] et d'[[personne:helaine-le-vacher|Hélaine Le Vacher]]. Le 2 juin 1647, le curé de Plouasne lui [[document:1647|donne la permission]] d'épouser [[personne:raouline-perdriel|Raouline Perdriel]]. Il aurait alors 37 ans.",
+    "aChercher": "La preuve que l'enfant de 1609 est bien le marié de 1647. Et sa mort : l'acte du 24 janvier 1671 ne donne qu'un nom, et un autre Guillaume Henry vivait alors à Plouasne."
+  },
+  "raouline-perdriel": {
+    "preuve": "lien-a-prouver",
+    "ecriture": { "document": "1647", "cadre": [540, 20, 640, 130], "legende": "Son nom, en juin 1647" },
+    "texte": "Raouline reçoit la permission d'épouser [[personne:guillaume-henry-1609|Guillaume Henry]] le 2 juin 1647. Le curé écrit « Rouline »."
+  },
+  "julien-henri": {
+    "preuve": "lien-a-prouver",
+    "datesAffichees": "père en 1609",
+    "ecriture": { "document": "1609", "cadre": [650, 18, 310, 88], "legende": "« filz Jullien », en 1609" },
+    "texte": "Julien est le plus ancien Henry de l'arbre. Le lundi 21 décembre 1609, à [[lieu:plouasne|Plouasne]], il fait [[document:1609|baptiser un petit Guillaume]]. C'est sans doute le [[personne:guillaume-henry-1609|Guillaume]] qui se marie en 1647 : aucun autre enfant de ce nom n'y est baptisé entre 1600 et 1641. Le prêtre écrit « henri ».",
+    "aChercher": "Les baptêmes de ses autres enfants. Ils peuvent dire dans quel village il vivait."
+  },
+  "helaine-le-vacher": {
+    "preuve": "lien-a-prouver",
+    "datesAffichees": "mère en 1609",
+    "ecriture": { "document": "1609", "cadre": [248, 102, 262, 70], "legende": "« le vacher », en 1609" },
+    "texte": "Hélaine est la mère du petit [[personne:guillaume-henry-1609|Guillaume]] [[document:1609|baptisé]] en décembre 1609. La marraine de l'enfant s'appelle Olline Gérard."
+  },
+  "michel-reslou": {
+    "preuve": "lien-a-prouver",
+    "datesAffichees": "marié en 1654",
+    "ecriture": { "document": "1654", "cadre": [455, 78, 440, 82], "legende": "Son nom, le jour de son mariage" },
+    "texte": "Michel épouse [[personne:charlotte-robert|Charlotte Robert]] à [[lieu:guitte|Guitté]], le lundi 23 novembre 1654 au matin, [[document:1654|dans la chapelle des Touches]]. En 1660, ils font baptiser [[document:1660|une petite Étiennette]]. C'est sans doute [[personne:etiennette-reslou|la mariée de 1683]]. Ce jour-là, sa mère est présente. Lui n'est pas nommé.",
+    "aChercher": "La preuve que l'enfant de 1660 est bien la mariée de 1683."
+  },
+  "charlotte-robert": {
+    "preuve": "lien-a-prouver",
+    "datesAffichees": "vivante en 1683",
+    "ecriture": { "document": "1683", "cadre": [570, 412, 480, 80], "legende": "« ont esté presents Charlotte […] »" },
+    "texte": "Charlotte est présente au mariage de sa fille [[personne:etiennette-reslou|Étiennette]], le 20 février 1683. Son nom de famille était écrit juste après son prénom. Une tache l'a effacé. C'était sans doute Robert : une Charlotte Robert [[document:1654|épouse]] [[personne:michel-reslou|Michel Reslou]] à [[lieu:guitte|Guitté]] en 1654, et leur fille [[document:1660|baptisée en 1660]] s'appelle Étiennette.",
+    "aChercher": "Le nom caché par la tache. Seul le registre papier de 1683 pourrait le montrer."
+  },
+  "olivier-pellan-1617": { "preuve": "arbre-en-ligne" },
+  "marguerite-gauvain": { "preuve": "arbre-en-ligne" },
+  "robert-rosty-1612": { "preuve": "arbre-en-ligne" },
+  "julienne-barril-1618": { "preuve": "arbre-en-ligne" },
+  "jacques-alix-d1717": { "preuve": "arbre-en-ligne" },
+  "janne-quelavoine-1640": { "preuve": "arbre-en-ligne" },
+  "rene-baril": { "preuve": "arbre-en-ligne" },
+  "perrine-demay": { "preuve": "arbre-en-ligne" },
+  "pierre-pellan": {
+    "preuve": "arbre-en-ligne",
+    "texte": "Pierre est le plus lointain des Pellan de l'arbre. Il est père dès 1599."
+  },
+  "olive-commereuc": { "preuve": "arbre-en-ligne" },
+  "francois-lesvier-1871": {
+    "preuve": "acte",
+    "ecriture": { "document": "1891", "cadre": [225, 5, 330, 125], "legende": "Son nom sur sa fiche de l'armée" },
+    "texte": "François naît à Landujan le 15 mars 1871, de Pierre Lesvier et de Marie Giquelais. Tous deux sont morts quand il passe devant l'armée, qui [[document:1891|le décrit]] : cheveux et yeux bruns, nez long, 1 m 54. Il est laboureur. Il fait dix mois de service en 1893 et 1894. Le 2 août 1914, il a 43 ans et il est [[document:1914|mobilisé]]. On le renvoie, on le rappelle en mars 1915, puis l'armée le rend à sa ferme en septembre 1917. En 1911, il vit à Landujan avec Adrienne Journeaux et leur fille [[personne:anna-lesvier-1907|Anna]].",
+    "aChercher": "Son acte de mariage. Il prouverait que le soldat né en 1871 et le père d'Anna sont le même homme, ce que tout indique."
+  },
+  "adrienne-journeaux-1876": {
+    "preuve": "acte",
+    "texte": "Adrienne naît à Médréac en 1876. En 1911, elle vit à Landujan avec [[personne:francois-lesvier-1871|François Lesvier]] et leur fille [[personne:anna-lesvier-1907|Anna]]."
+  },
+  "jean-marie-henry-1815": {
+    "preuve": "acte",
+    "texte": "Jean Marie naît au [[lieu:champ-au-merle|Champ-au-Merle]] le 17 juillet 1815, un mois après Waterloo. Son père [[document:1815|le déclare]] le lendemain. On ne sait pas encore ce qu'il est devenu.",
+    "aChercher": "Son mariage ou sa mort."
+  },
+  "marie-henry-1816": {
+    "preuve": "acte",
+    "texte": "Marie naît au [[lieu:champ-au-merle|Champ-au-Merle]] le 9 décembre 1816, juste après [[document:1816t|l'automne]] où Landujan a enterré une centaine de personnes. Son parrain, Mathurin Perrotin, vient [[document:1816|à la mairie]] avec son père.",
+    "aChercher": "Son mariage ou sa mort."
+  },
+  "jean-baptiste-henry-1818": {
+    "preuve": "acte",
+    "texte": "Jean Baptiste naît vers le 20 décembre 1818. Il meurt au [[lieu:champ-au-merle|Champ-au-Merle]] le 8 janvier 1819, vers six heures du soir. Il avait [[document:1819|dix-neuf jours]]."
+  },
+  "mathurine-charnal": {
+    "preuve": "acte",
+    "texte": "Mathurine vient d'[[lieu:evran|Évran]]. Fille de Gilles Charnal et de Mathurine Chaton, elle vit déjà à Landujan quand elle épouse [[personne:jean-hery-1721|Jean Héry]], veuf, [[document:1767|à la fin de 1767]]. Elle est encore mineure. Ils ont sept enfants en douze ans, de 1768 à 1780.",
+    "aChercher": "Sa naissance, et le jour de sa mort, entre février 1787 et septembre 1797. La Mathurine Charnal qui meurt à Landujan en octobre 1816 a 18 ans : c'est une autre."
+  },
+  "anne-henry-1768": {
+    "preuve": "acte",
+    "ecriture": { "document": "1816d", "cadre": [155, 365, 890, 65], "legende": "Son nom et ceux de ses parents, en 1816" },
+    "texte": "Anne naît à [[lieu:gaufetiere|la Gaufetière]] le 26 janvier 1768, deux mois après le remariage de [[personne:jean-hery-1721|Jean Héry]]. Son [[document:1768|parrain]] est son demi-frère [[personne:jean-henry-1750|Jean]], qui a 17 ans. Le 13 février 1787, elle [[document:1787|épouse]] Pierre Ruault. Elle [[document:1816d|meurt]] au Chalonge, à Landujan, le 4 novembre 1816, à 48 ans, pendant [[document:1816t|l'automne terrible]] de cette année-là. Un voisin et son beau-frère vont le dire au maire.",
+    "aChercher": "Le hameau du Chalonge, que les cartes d'aujourd'hui n'ont plus."
+  },
+  "julien-hery-1748": {
+    "texte": "Julien est le premier enfant de [[personne:jean-hery-1721|Jean Héry]] et de [[personne:perrine-le-sage-1716|Perrine Le Sage]]. Il naît à Saint-Pern le 5 novembre 1748. Sa [[document:1748|marraine]] s'appelle Julienne Boulanger. Il meurt le 8 décembre, à un mois. Son père et son parrain sont à l'enterrement."
+  },
+  "perrine-henry-1755": {
+    "ecriture": { "document": "1777p", "cadre": [372, 160, 232, 60], "legende": "Son nom, le jour de sa promesse de mariage" },
+    "texte": "Perrine se marie à Landujan en octobre 1777 avec Michel Perrotin, de Médréac. Le jour de [[document:1777p|la promesse]], le 30 septembre, son père et son frère [[personne:jean-henry-1750|Jean]] sont là. Ses dates viennent d'un arbre en ligne.",
+    "aChercher": "Son baptême. Il n'est pas dans le registre de Landujan de 1755."
+  },
+  "julienne-henry-1757": {
+    "ecriture": { "document": "1757", "cadre": [38, 12, 300, 66], "legende": "Son nom, le jour de son baptême" },
+    "texte": "Julienne naît à [[lieu:gaufetiere|la Gaufetière]] le 3 juin 1757. C'est [[document:1757|le premier acte]] qui montre la famille à Landujan. Le 8 mai 1787, à 29 ans, elle épouse un veuf, Julien Duval, de la Chapelle-Chaussée."
+  },
+  "marie-henry-1761": {
+    "ecriture": { "document": "1788", "cadre": [742, 114, 190, 60], "legende": "Son nom, le jour de son mariage" },
+    "texte": "Marie [[document:1788|épouse]] François Quelavoine à Landujan le 31 janvier 1788. Elle meurt à Treglodé, dans la même commune, le 25 novembre 1816, à environ 55 ans. Sa demi-sœur [[personne:anne-henry-1768|Anne]] est morte trois semaines plus tôt : c'est [[document:1816t|l'automne terrible]]. Son mari est couvreur en paille.",
+    "aChercher": "Son baptême, vers 1761."
+  },
+  "joseph-henry-1769": {
+    "ecriture": { "document": "1769", "cadre": [28, 16, 222, 56], "legende": "Son nom, le jour de son baptême" },
+    "texte": "Joseph naît à [[lieu:gaufetiere|la Gaufetière]] le 19 janvier 1769. On le [[document:1769|baptise]] le lendemain. En 1798, trois de ses frères vont à la noce de leur sœur Thérèse. Lui n'y est pas nommé.",
+    "aChercher": "Ce qu'il devient après son baptême."
+  },
+  "mathurine-henry-1770": {
+    "ecriture": { "document": "1770", "cadre": [34, 16, 288, 64], "legende": "« Mathurin henri », en 1770" },
+    "texte": "Le 12 août 1770, à [[lieu:gaufetiere|la Gaufetière]], le curé [[document:1770|baptise un « Mathurin »]], « fils » de [[personne:jean-hery-1721|Jean Héry]] et de [[personne:mathurine-charnal|Mathurine Charnal]]. C'est sans doute Mathurine : elle a 27 ans quand elle épouse Julien Corvaisier, le 10 décembre 1797.",
+    "aChercher": "Le second exemplaire du registre de 1770. Le curé y a peut-être écrit « fille »."
+  },
+  "pierre-henry-1772": {
+    "ecriture": { "document": "1772", "cadre": [34, 16, 262, 82], "legende": "Son nom, le jour de son baptême" },
+    "texte": "Pierre naît à [[lieu:gaufetiere|la Gaufetière]] le 30 avril 1772. Son [[document:1772|parrain]] s'appelle Pierre Tostivint. Il est laboureur. Le 20 septembre 1797, il épouse Jeanne Marguerite Gautier à Médréac. L'année suivante, il y vit encore, à Romé."
+  },
+  "therese-guillemette-henry-1775": {
+    "ecriture": { "document": "1775", "cadre": [18, 2, 495, 78], "legende": "Ses prénoms, le jour de son baptême" },
+    "texte": "Thérèse Guillemette naît à [[lieu:gaufetiere|la Gaufetière]] le 6 février 1775. Son [[document:1775|parrain]], Guillaume Henry, est sans doute un demi-frère de son père. Le 21 septembre 1798, elle épouse Pierre Savin, laboureur à Bédée. Son père est là, avec trois de ses frères."
+  },
+  "olivier-pierre-henry-1777": {
+    "ecriture": { "document": "1799", "cadre": [280, 150, 680, 110], "legende": "Sa signature, en 1799 : « ollivier hanri »" },
+    "texte": "Olivier Pierre naît à la métairie de [[lieu:gaufetiere|la Gaufetière]] le 29 juin 1777. Son [[document:1777|parrain]] s'appelle Olivier Henry : sans doute un demi-frère de son père. En 1799, il est aide de labour à Irodouër. Il vient déclarer [[document:1799|la mort de son père]], et il signe. Le 3 juillet 1804, à Irodouër, il épouse Anne Pelé."
+  },
+  "francois-joseph-henry-1780": {
+    "ecriture": { "document": "1780", "cadre": [26, 16, 358, 64], "legende": "Son nom, le jour de son baptême" },
+    "texte": "François Joseph est le dernier enfant connu de [[personne:jean-hery-1721|Jean Héry]]. Il naît à [[lieu:gaufetiere|la Gaufetière]] le 26 février 1780. Son [[document:1780|parrain]] s'appelle François Héry : sans doute le plus jeune demi-frère de son père. En 1798, il vit encore avec son père. L'année de sa mort vient d'un arbre en ligne."
+  },
+  "jean-marie-francois-henry-1860": {
+    "preuve": "acte",
+    "texte": "Jean Marie François naît à [[lieu:chapelle-du-lou|La Chapelle-du-Lou]] le 4 février 1860. À vingt ans, il [[document:1880|tire le n° 9]] à Bécherel. Il part au 5e régiment d'infanterie en novembre 1881 et ne rentre qu'en septembre 1885. L'armée note ses yeux roux et sa taille, 1 m 55. Il meurt en 1933, d'après un arbre en ligne."
+  },
+  "julien-henry-1862": {
+    "preuve": "acte",
+    "texte": "Julien naît à Irodouër le 11 avril 1862. Il tire le n° 67, et reste à la ferme : il est [[document:1882|dispensé]] parce que son frère [[personne:jean-marie-francois-henry-1860|Jean Marie François]] est déjà soldat. Il meurt à Rennes le 23 octobre 1900, à 38 ans."
+  }
+}

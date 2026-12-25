@@ -1,0 +1,15 @@
+{
+  "titre": "Exploration généalogique",
+  "sousTitre": "Enquêtes dans l'arbre de la famille Henry",
+  "description": "Enquêtes dans l'arbre de la famille Henry : les actes, la frise, la carte et les récits de huit branches autour de Landujan, en Bretagne, de 1555 à 2005. On y lit les registres mot à mot, et on suit les ancêtres année par année sur des cartes anciennes. Aucune personne vivante n'y figure.",
+  "arbre": "arbre.txt",
+  "familleDepart": "commun",
+  "focus": "henry",
+  "branches": {
+    "lesvier": "Naissance de 1555 : date à vérifier.",
+    "eugenie-marie-dubois-1885": "Mariage Dubois et Rolland, Plouasne, 1796 : acte à lire."
+  },
+  "recits": [
+    { "id": "aubriais", "recit": "recits/aubriais.json" }
+  ]
+}

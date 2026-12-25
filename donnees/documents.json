@@ -1,0 +1,2940 @@
+[
+  {
+    "id": "1609",
+    "genre": "acte",
+    "annee": 1609,
+    "date": "21 décembre 1609",
+    "titre": "Le baptême d'un petit Guillaume",
+    "lieu": "plouasne",
+    "personnes": ["guillaume-henry-1609", "julien-henri", "helaine-le-vacher"],
+    "image": { "fichier": "actes/1609.webp", "largeur": 1200, "hauteur": 500 },
+    "vignette": "vignettes/1609.webp",
+    "texte": "Guillaume henri filz Jullien et de helain[e] le vacher fut baptisé sur les fons par le soubz signé et fut son parain guillaume martin et sa maraine Olline gerard le lundi vingt & uniesme jour de decembre 1609 appres mydi. Judde ptre. Gu. martin. E. Guynemez",
+    "aujourdhui": "Guillaume Henri, fils de Julien et d'Hélaine Le Vacher, a été baptisé sur les fonts par le soussigné. Son parrain a été Guillaume Martin et sa marraine Olline Gérard. Le lundi 21 décembre 1609, après midi. Judde, prêtre. Guillaume Martin. E. Guynemez.",
+    "note": "C'était un lundi, après midi. Entre 1600 et 1641, c'est le seul Guillaume Henry baptisé à Plouasne, d'après l'index du Centre généalogique des Côtes-d'Armor. Il aurait 37 ans [[document:1647|au mariage de 1647]]. La preuve manque encore. Sa marraine est une Gérard. Rien ne dit qu'elle soit parente des Gérard de cet arbre.",
+    "mots": [
+      {
+        "cadre": [170, 20, 440, 92],
+        "mot": "Guillaume henri",
+        "explication": "L'enfant. Le prêtre écrit « henri »."
+      },
+      { "cadre": [650, 18, 310, 88], "mot": "filz Jullien", "explication": "Son père, Julien." },
+      {
+        "cadre": [248, 102, 262, 70],
+        "mot": "le vacher",
+        "explication": "Le nom de sa mère, Hélaine. Son prénom est au bout de la ligne d'avant, coupé au bord de la page."
+      },
+      { "cadre": [248, 243, 345, 68], "mot": "Olline gerard", "explication": "La marraine, Olline Gérard." },
+      {
+        "cadre": [525, 268, 675, 72],
+        "mot": "decembre 1609 appres mydi",
+        "explication": "Le 21 décembre 1609, après midi."
+      }
+    ],
+    "lien": "a-prouver",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales des Côtes-d'Armor, registre paroissial de Plouasne, 1584-1646, vue 313, page de gauche",
+      "depot": "Archives départementales des Côtes-d'Armor",
+      "cote": "registre paroissial de Plouasne",
+      "lot": "1584-1646",
+      "vue": "313",
+      "page": "gauche",
+      "fichier": "AD22_1MIEC_22_R001_0313.jpg",
+      "lien": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=060653581894016"
+    }
+  },
+  {
+    "id": "1647",
+    "genre": "acte",
+    "annee": 1647,
+    "date": "2 juin 1647",
+    "titre": "La permission de se marier",
+    "lieu": "plouasne",
+    "personnes": ["guillaume-henry-1609", "raouline-perdriel"],
+    "image": { "fichier": "actes/1647.webp", "largeur": 1240, "hauteur": 355 },
+    "vignette": "vignettes/1647.webp",
+    "texte": "Guillaume henry & Rouline perdriel donné permission d'espouser le 2e Juin 1647\nMathieu henry de ploasne & francoyse dupré … le 9e Juin 1647",
+    "aujourdhui": "Guillaume Henry et Raouline Perdriel ont reçu la permission de se marier le 2 juin 1647. Mathieu Henry, de Plouasne, et Françoise Dupré … le 9 juin 1647.",
+    "note": "Est-ce le petit Guillaume [[document:1609|baptisé en 1609]] ? Il aurait 37 ans. L'acte ne nomme pas ses parents. Un Mathieu Henry se marie une semaine après Guillaume. Un frère, un cousin ? On ne sait pas encore.",
+    "mots": [
+      {
+        "cadre": [40, 30, 560, 120],
+        "mot": "Guillaume henry",
+        "explication": "Le marié. Le petit « h » ressemble à un « b » : c’est courant à l’époque."
+      },
+      {
+        "cadre": [600, 30, 570, 125],
+        "mot": "Rouline perdriel … 1647",
+        "explication": "Raouline Perdriel, et la date : le 2 juin 1647."
+      },
+      {
+        "cadre": [20, 220, 1210, 100],
+        "mot": "Mathieu henry de ploasne",
+        "explication": "Un autre Henry de Plouasne, marié une semaine plus tard."
+      }
+    ],
+    "lien": "a-prouver",
+    "source": {
+      "texte": "Archives départementales des Côtes-d'Armor, registre paroissial de Plouasne, 1607-1668, vue 554",
+      "depot": "Archives départementales des Côtes-d'Armor",
+      "cote": "registre paroissial de Plouasne",
+      "lot": "1607-1668",
+      "vue": "554"
+    }
+  },
+  {
+    "id": "1652",
+    "genre": "acte",
+    "annee": 1652,
+    "date": "26 septembre 1652",
+    "titre": "Le baptême d'une petite Ollive",
+    "lieu": "plouasne",
+    "personnes": ["olive-bouttier-1652", "guillaume-bouttier", "ollive-commereuc-x-bouttier"],
+    "image": { "fichier": "actes/1652.webp", "largeur": 1200, "hauteur": 360 },
+    "vignette": "vignettes/1652.webp",
+    "texte": "Olline bouttier fille Guillaume & de Olline Commereuc fut baptizé par le soubsigné & la tenurent esquier Ollivier de Ranlion Sr dudit & Guillemette quemereuc le 26me 7bre 1652. Jan Aubrée R. d. plo.",
+    "aujourdhui": "Olline Bouttier, fille de Guillaume et d'Olline Commereuc, a été baptisée par le soussigné. Parrain : l'écuyer Ollivier de Ranlion, sieur du lieu. Marraine : Guillemette Quemereuc. Le 26 septembre 1652. Jan Aubrée, recteur de Plouasne.",
+    "note": "Son parrain est un écuyer, Ollivier de Ranlion. Est-ce la future femme d'[[personne:olivier-pellan-1654|Olivier Pellan]] ? Elle aurait presque 40 ans à la naissance de [[document:1692|Julienne]]. La preuve manque encore.",
+    "mots": [
+      {
+        "cadre": [28, 62, 405, 78],
+        "mot": "Olline bouttier",
+        "explication": "L'enfant. Olline, ou Ollive : le curé écrit l'un, on dira l'autre."
+      },
+      { "cadre": [445, 28, 390, 72], "mot": "fille Guillaume", "explication": "Son père, Guillaume Bouttier." },
+      { "cadre": [62, 112, 325, 70], "mot": "Commereuc", "explication": "Le nom de sa mère, Ollive Commereuc." },
+      {
+        "cadre": [283, 128, 560, 78],
+        "mot": "esquier Ollivier de Ranlion",
+        "explication": "Le parrain. Un écuyer est un petit noble."
+      },
+      { "cadre": [640, 162, 345, 72], "mot": "26me 7bre 1652", "explication": "7bre : septembre." }
+    ],
+    "lien": "a-prouver",
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales des Côtes-d'Armor, registre paroissial de Plouasne, 1607-1668, vue 89, page de gauche",
+      "depot": "Archives départementales des Côtes-d'Armor",
+      "cote": "registre paroissial de Plouasne",
+      "lot": "1607-1668",
+      "vue": "89",
+      "page": "gauche",
+      "rang": 1,
+      "fichier": "AD22_1MIEC_22_R002_0089.jpg",
+      "lien": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=060653581897471"
+    }
+  },
+  {
+    "id": "1654",
+    "genre": "acte",
+    "annee": 1654,
+    "date": "23 novembre 1654",
+    "titre": "Michel Reslou épouse Charlotte Robert",
+    "lieu": "guitte",
+    "personnes": ["michel-reslou", "charlotte-robert"],
+    "image": { "fichier": "actes/1654.webp", "largeur": 1490, "hauteur": 770 },
+    "vignette": "vignettes/1654.webp",
+    "texte": "Les Benedictions nuptialles ont esté administrées a Michel Reslou et Charlotte Robert, touts deux de cette parroisse de Guitté, par nous Rr dudit lieu et fut dans la chappelle des Tousches aux presence de Jan Denoual, Jullien Reslou, Mre Jullien Robert et Pierre Robert et Madamoiselle de Grandville dame des Tousches Ce fut le Lundy au mattin 23me jour de 9bre 1654. Louis Levenel Rr dudit Guitté",
+    "aujourdhui": "Les bénédictions nuptiales ont été données à Michel Reslou et Charlotte Robert, tous deux de cette paroisse de Guitté, par nous, recteur dudit lieu, dans la chapelle des Touches, en présence de Jan Denoual, Julien Reslou, maître Julien Robert et Pierre Robert, et de mademoiselle de Grandville, dame des Touches. C'était le lundi matin 23 novembre 1654. Louis Levenel, recteur de Guitté.",
+    "note": "Ce sont sans doute les parents d'[[personne:etiennette-reslou|Étiennette]], la mariée de 1683. Dans son acte de mariage, une tache cache le nom de sa mère.",
+    "mots": [
+      {
+        "cadre": [18, 28, 320, 275],
+        "mot": "Michel Reslou et Charlotte Robert",
+        "explication": "Dans la marge, le curé note les noms des mariés pour retrouver l'acte."
+      },
+      { "cadre": [455, 78, 440, 82], "mot": "Michel Reslou", "explication": "Le marié. Il est de Guitté." },
+      { "cadre": [968, 78, 470, 82], "mot": "Charlotte Robert", "explication": "La mariée, de Guitté elle aussi." },
+      {
+        "cadre": [366, 252, 640, 72],
+        "mot": "chappelle des Tousches",
+        "explication": "Le mariage a lieu dans la chapelle des Touches."
+      },
+      {
+        "cadre": [362, 436, 810, 74],
+        "mot": "Grandville dame des Tousches",
+        "explication": "La dame des Touches, mademoiselle de Grandville, est parmi les témoins."
+      },
+      {
+        "cadre": [362, 492, 1118, 80],
+        "mot": "Lundy au mattin 23me jour de 9bre 1654",
+        "explication": "« 9bre » se lit « nov-embre ». Le 23 novembre 1654 est bien un lundi."
+      },
+      {
+        "cadre": [470, 550, 770, 215],
+        "mot": "Louis Levenel Rr dudit Guitté",
+        "explication": "La signature du recteur, c'est-à-dire le curé de la paroisse."
+      }
+    ],
+    "lien": "a-prouver",
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales des Côtes-d'Armor, registre paroissial de Guitté, mariages, 1630-1668, vue 390 sur 458",
+      "depot": "Archives départementales des Côtes-d'Armor",
+      "cote": "registre paroissial de Guitté",
+      "lot": "mariages, 1630-1668",
+      "vue": "390",
+      "page": "gauche",
+      "rang": 3,
+      "fichier": "AD22_5MI_0164_0751.jpg",
+      "lien": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=050406695924773"
+    }
+  },
+  {
+    "id": "1658",
+    "genre": "acte",
+    "annee": 1658,
+    "date": "19 mai 1658",
+    "titre": "Le baptême de Guillaume",
+    "lieu": "plouasne",
+    "personnes": ["guillaume-henry-1658", "guillaume-henry-1609", "raouline-perdriel"],
+    "image": { "fichier": "actes/1658.webp", "largeur": 1240, "hauteur": 348 },
+    "vignette": "vignettes/1658.webp",
+    "texte": "Dixneufieme may fut babtizé Guillaume hen[ry] par missire Jan Quemereuc, ledict henry filz Guillaume & de rouline perdriel … missire Guillaume quemereuc … Janne duchesne … mil six cent cinquante huict. G quemereuc",
+    "aujourdhui": "Le 19 mai fut baptisé Guillaume Henry, par messire Jean Quemereuc. Ledit Henry est fils de Guillaume et de Raouline Perdriel. Parrain : messire Guillaume Quemereuc. Marraine : Janne Duchesne. 1658. G. Quemereuc.",
+    "note": "Le parrain est un prêtre, et il écrit l'acte lui-même. L'enfant est sans doute le marié de 1683. Sans doute seulement : quatre Guillaume Henry sont baptisés à Plouasne en vingt ans.",
+    "mots": [
+      {
+        "cadre": [890, 0, 330, 76],
+        "mot": "Guillaume hen[ry]",
+        "explication": "Le bébé. La fin du nom se perd dans la marge."
+      },
+      {
+        "cadre": [50, 128, 840, 50],
+        "mot": "Guillaume & de rouline perdriel",
+        "explication": "Ses parents, ceux de la permission de 1647."
+      },
+      { "cadre": [40, 278, 760, 56], "mot": "cent cinquante huict", "explication": "L’année : 1658." },
+      { "cadre": [990, 268, 240, 64], "mot": "G quemereuc", "explication": "Le parrain, qui signe." }
+    ],
+    "lien": "a-prouver",
+    "source": {
+      "texte": "Archives départementales des Côtes-d'Armor, registre paroissial de Plouasne, 1607-1668, vue 193",
+      "depot": "Archives départementales des Côtes-d'Armor",
+      "cote": "registre paroissial de Plouasne",
+      "lot": "1607-1668",
+      "vue": "193"
+    }
+  },
+  {
+    "id": "1660",
+    "genre": "acte",
+    "annee": 1660,
+    "date": "27 mars 1660",
+    "titre": "Le baptême d'une petite Étiennette",
+    "lieu": "guitte",
+    "personnes": ["etiennette-reslou", "michel-reslou", "charlotte-robert"],
+    "image": { "fichier": "actes/1660.webp", "largeur": 1490, "hauteur": 902 },
+    "vignette": "vignettes/1660.webp",
+    "texte": "Tienette Reslou fille Michel et de Charlotte Robert sa femme a esté nommée et tenue sur les sts fonts de Leglize de Guitté par Charles Challoppin asisté po[ur] maraine de Tienette Marivint Le baptesme luy conféré par nous Rr dud lieu Le 27e jo[ur] de moys de Mars samedy de Pasques viron les sept heures du soir an 1660. Louis Levenel Rr dudit Guitté. Chalopin",
+    "aujourdhui": "Étiennette Reslou, fille de Michel et de Charlotte Robert, sa femme, a été nommée et tenue sur les fonts de l'église de Guitté par Charles Challoppin. Marraine : Étiennette Marivint. Le baptême lui a été donné par nous, recteur dudit lieu, le 27 mars, samedi de Pâques, vers sept heures du soir, en 1660. Louis Levenel, recteur de Guitté. Chalopin.",
+    "note": "Est-ce la mariée de 1683 ? Sa mère s'appelle aussi Charlotte, et c'est la seule Étiennette Reslou trouvée dans les baptêmes de Guitté entre 1654 et 1661. La preuve manque encore.",
+    "mots": [
+      {
+        "cadre": [165, 12, 580, 108],
+        "mot": "Tienette Reslou",
+        "explication": "L'enfant. Tienette, c'est Étiennette. En 1717, un autre curé écrira encore « tienette »."
+      },
+      { "cadre": [758, 22, 360, 88], "mot": "fille Michel", "explication": "Son père." },
+      {
+        "cadre": [320, 102, 420, 82],
+        "mot": "Charlotte robert",
+        "explication": "Sa mère. En 1683, celle de la mariée s'appelle aussi Charlotte."
+      },
+      {
+        "cadre": [430, 236, 560, 72],
+        "mot": "Charles Challoppin",
+        "explication": "Le parrain. Il signe tout en bas, à droite."
+      },
+      {
+        "cadre": [425, 298, 530, 66],
+        "mot": "Tienette Marivint",
+        "explication": "La marraine. L'enfant porte son prénom."
+      },
+      {
+        "cadre": [272, 436, 1145, 80],
+        "mot": "Le 27e jour de moys de Mars samedy",
+        "explication": "Un samedi. Le lendemain, c'est Pâques."
+      },
+      { "cadre": [700, 502, 730, 80], "mot": "viron les sept heures", "explication": "Vers sept heures du soir." },
+      {
+        "cadre": [370, 622, 840, 155],
+        "mot": "Louis Levenel",
+        "explication": "Le même recteur qu'au mariage de 1654."
+      },
+      { "cadre": [955, 795, 470, 107], "mot": "Chalopin", "explication": "La signature du parrain." }
+    ],
+    "lien": "a-prouver",
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales des Côtes-d'Armor, registre paroissial de Guitté, baptêmes, 1632-1673, vue 211 sur 483",
+      "depot": "Archives départementales des Côtes-d'Armor",
+      "cote": "registre paroissial de Guitté",
+      "lot": "baptêmes, 1632-1673",
+      "vue": "211",
+      "page": "gauche",
+      "rang": 1,
+      "fichier": "AD22_5MI_0164_1030.jpg",
+      "lien": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=050406696045123"
+    }
+  },
+  {
+    "id": "1683",
+    "genre": "acte",
+    "annee": 1683,
+    "date": "20 février 1683",
+    "titre": "Les noces de Guitté",
+    "lieu": "guitte",
+    "personnes": ["guillaume-henry-1658", "etiennette-reslou", "charlotte-robert"],
+    "image": { "fichier": "actes/1683.webp", "largeur": 1240, "hauteur": 937 },
+    "vignette": "vignettes/1683.webp",
+    "texte": "… benediction nuptialle … vingtiesme jour de feurier mil six cent quatre vingt troys a Guillaume henry de la parroisse de ploüasne et Estiennette Reslou … dud Guitté ont esté presents Charlotte […] mere de lad Reslou … qui ont déclaré ne scavoir signer. Guillaume Le Marchand Rr de Guitté",
+    "aujourdhui": "… bénédiction nuptiale, le vingtième jour de février 1683, à Guillaume Henry, de la paroisse de Plouasne, et Étiennette Reslou, de Guitté. Étaient présents Charlotte […], mère de ladite Reslou … qui ont déclaré ne savoir signer. Guillaume Le Marchand, recteur de Guitté.",
+    "note": "La mère de la mariée s'appelle Charlotte. Son nom de famille était écrit juste après. Une tache l'a effacé. C'était sans doute [[document:1654|Robert]]. Dix ans plus tard, Guillaume et Étiennette appellent une fille Charlotte.",
+    "mots": [
+      {
+        "cadre": [20, 175, 690, 70],
+        "mot": "vingtiesme jour de feurier",
+        "explication": "Le « v » s’écrit « u » : feurier, c’est février."
+      },
+      { "cadre": [215, 240, 560, 75], "mot": "a Guillaume henry", "explication": "Le marié." },
+      {
+        "cadre": [40, 335, 230, 60],
+        "mot": "ploüasne",
+        "explication": "Guillaume vient de Plouasne, la paroisse voisine."
+      },
+      {
+        "cadre": [380, 320, 480, 75],
+        "mot": "Estiennette Reslou",
+        "explication": "La mariée. En 1717, un autre curé l’appellera « tienette »."
+      },
+      {
+        "cadre": [580, 420, 460, 65],
+        "mot": "presents Charlotte […]",
+        "explication": "Après « Charlotte », le nom a disparu sous une tache."
+      },
+      {
+        "cadre": [440, 580, 580, 65],
+        "mot": "ne scavoir signer",
+        "explication": "Les témoins ne savent pas écrire leur nom. Le curé le note."
+      },
+      {
+        "cadre": [250, 690, 690, 200],
+        "mot": "Guillaume Le Marchand",
+        "explication": "La signature du recteur, c’est-à-dire le curé de la paroisse."
+      }
+    ],
+    "lien": "a-prouver",
+    "source": {
+      "texte": "Archives départementales des Côtes-d'Armor, registre paroissial de Guitté, 1682-1732, vue 14 sur 474",
+      "depot": "Archives départementales des Côtes-d'Armor",
+      "cote": "registre paroissial de Guitté",
+      "lot": "1682-1732",
+      "vue": "14"
+    }
+  },
+  {
+    "id": "1684",
+    "genre": "acte",
+    "annee": 1684,
+    "date": "janvier 1684",
+    "titre": "Les autres Henry de Guitté",
+    "lieu": "guitte",
+    "image": { "fichier": "actes/1684.webp", "largeur": 1219, "hauteur": 534 },
+    "vignette": "vignettes/1684.webp",
+    "texte": "Guillaume Henry · Catherine Malescot · Gillette Henry · Françoise Henry · Jacques Henry",
+    "aujourdhui": "Les signatures du mariage de Gillonne Henry avec François de La Touche, écuyer.",
+    "note": "Un an après les noces de notre Guillaume, une famille Henry noble marie sa fille dans la même église. Parmi les invités, un Guillaume Henry, seigneur de Belestre et maître des comptes de Bretagne. Ici, tout le monde signe. Aucun document ne relie les deux familles.",
+    "mots": [
+      {
+        "cadre": [40, 125, 400, 55],
+        "mot": "Guillaume Henry",
+        "explication": "Même nom que le nôtre, mais ce n’est pas le même homme."
+      },
+      {
+        "cadre": [665, 330, 490, 120],
+        "mot": "Jacques Henry",
+        "explication": "Un long paraphe : la marque de quelqu’un qui signe souvent."
+      },
+      { "cadre": [520, 300, 450, 60], "mot": "Françoise Henry" },
+      { "cadre": [685, 165, 500, 60], "mot": "Gillette Henry" }
+    ],
+    "lien": "a-prouver",
+    "source": {
+      "texte": "Archives départementales des Côtes-d'Armor, registre paroissial de Guitté, 1682-1732",
+      "depot": "Archives départementales des Côtes-d'Armor",
+      "cote": "registre paroissial de Guitté",
+      "lot": "1682-1732"
+    }
+  },
+  {
+    "id": "1692",
+    "genre": "acte",
+    "annee": 1692,
+    "date": "8 août 1692",
+    "titre": "Le baptême de Julienne Pellan",
+    "lieu": "plouasne",
+    "personnes": ["julienne-pellan-1692", "olivier-pellan-1654", "olive-bouttier-1652"],
+    "image": { "fichier": "actes/1692.webp", "largeur": 1200, "hauteur": 244 },
+    "vignette": "vignettes/1692.webp",
+    "texte": "Jullienne pellan feille ollivier et d'ollive bouttier ses pere et mere fust baptisée par le soubsigné et ont esté parain et maraine ollivier halbert et Jullienne boulanger Le 8me aoust 1692",
+    "aujourdhui": "Julienne Pellan, fille d'Ollivier et d'Ollive Bouttier, a été baptisée par le soussigné. Parrain et marraine : Ollivier Halbert et Julienne Boulanger. Le 8 août 1692.",
+    "note": "Vingt-cinq ans plus tard, une Julienne Pellan, déjà veuve, [[document:1717|se fiance avec Jean Henry]]. C'est sans doute elle. Sa marraine s'appelle Julienne Boulanger, comme la seconde femme de Jean. Ce n'est pas la même : l'autre aura encore un enfant en 1743.",
+    "mots": [
+      { "cadre": [19, 30, 315, 77], "mot": "Jullienne pellan", "explication": "L'enfant." },
+      { "cadre": [455, 28, 158, 50], "mot": "ollivier", "explication": "Son père, Olivier Pellan." },
+      { "cadre": [650, 28, 306, 50], "mot": "d'ollive bouttier", "explication": "Sa mère, Olive Bouttier." },
+      { "cadre": [701, 143, 398, 56], "mot": "Jullienne boulanger", "explication": "La marraine." }
+    ],
+    "lien": "a-prouver",
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales des Côtes-d'Armor, registre paroissial de Plouasne, 1692-1699, vue 11, page de droite",
+      "depot": "Archives départementales des Côtes-d'Armor",
+      "cote": "registre paroissial de Plouasne",
+      "lot": "1692-1699",
+      "vue": "11",
+      "page": "droite",
+      "rang": 4,
+      "fichier": "FRAD0022_AC_208_04_0011.jpg",
+      "lien": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=111465217209775"
+    }
+  },
+  {
+    "id": "1717",
+    "genre": "acte",
+    "annee": 1717,
+    "date": "21 septembre 1717",
+    "titre": "Jean se fiance avec une veuve",
+    "lieu": "plouasne",
+    "personnes": ["jean-henry-1696", "julienne-pellan-1692", "etiennette-reslou"],
+    "image": { "fichier": "actes/1717.webp", "largeur": 1240, "hauteur": 357 },
+    "vignette": "vignettes/1717.webp",
+    "texte": "Mar. Ce 21 7bre 1717 iay receu les promesses de futur mariage de ian henry et de h. Julienne pellan veufue de guillaume saudrais tous deux de cette paroisse, enface deglise et en presence de tienette Reslou mere du dt henri, Mathurin Commereuc, gillette Ravaudet et plusieurs autres qui ne signent. M: Gaudin ptre agissant par permission de Mr le Recteur",
+    "aujourdhui": "Mariage. Ce 21 septembre 1717, j'ai reçu les promesses de futur mariage de Jean Henry et de Julienne Pellan, veuve de Guillaume Saudrais, tous deux de cette paroisse, à l'église, en présence d'Étiennette Reslou, mère dudit Henry, de Mathurin Commereuc, de Gillette Ravaudet et de plusieurs autres qui ne signent pas. M. Gaudin, prêtre, agissant avec la permission de M. le Recteur.",
+    "note": "La mère de Jean est nommée : c'est la mariée de Guitté, trente-quatre ans plus tard. Voilà comment on passe d'une génération à l'autre. Julienne est sans doute l'enfant [[document:1692|baptisée en 1692]].",
+    "mots": [
+      {
+        "cadre": [155, 38, 350, 50],
+        "mot": "21 7bre 1717",
+        "explication": "7bre se lit « sept-embre ». Même logique pour 8bre (octobre) et 9bre (novembre)."
+      },
+      {
+        "cadre": [205, 90, 180, 50],
+        "mot": "ian henry",
+        "explication": "« i » et « j » sont la même lettre à l’époque : ian, c’est Jean."
+      },
+      { "cadre": [595, 75, 310, 50], "mot": "Julienne pellan", "explication": "La fiancée." },
+      {
+        "cadre": [145, 150, 130, 45],
+        "mot": "saudrais",
+        "explication": "Le nom de son premier mari. Il reviendra en 1725."
+      },
+      {
+        "cadre": [370, 195, 620, 50],
+        "mot": "tienette Reslou mere du dt henri",
+        "explication": "Étiennette Reslou, « mère dudit Henry »."
+      }
+    ],
+    "lien": "a-prouver",
+    "source": {
+      "texte": "Archives départementales des Côtes-d'Armor, registre paroissial de Plouasne, 1717-1727, vue 17 sur 222",
+      "depot": "Archives départementales des Côtes-d'Armor",
+      "cote": "registre paroissial de Plouasne",
+      "lot": "1717-1727",
+      "vue": "17"
+    }
+  },
+  {
+    "id": "1721",
+    "genre": "acte",
+    "annee": 1721,
+    "date": "26 mars 1721",
+    "titre": "Le baptême d’un petit Jean",
+    "lieu": "flechais",
+    "personnes": ["jean-hery-1721", "jean-henry-1696", "julienne-pellan-1692"],
+    "image": { "fichier": "actes/1721.webp", "largeur": 1290, "hauteur": 413 },
+    "vignette": "vignettes/1721.webp",
+    "texte": "Jan henry fils legitime de Jan henry et Julienne pellan ses pere et mere du village de la flechais a été baptizé par moy ptre soubsigné et ont été parain et maraine Jan le coruaisier qui ne signe et renée frotin qui signe ce 26e mars 1721. J Caresmel ptre. Renée frotin",
+    "aujourdhui": "Jean Henry, fils légitime de Jean Henry et de Julienne Pellan, ses père et mère, du village de la Fléchais, a été baptisé par moi, prêtre soussigné. Parrain et marraine : Jean Le Corvaisier, qui ne signe pas, et Renée Frotin, qui signe. Ce 26 mars 1721. J. Caresmel, prêtre. Renée Frotin.",
+    "note": "Est-ce notre Jean Héry ? L'âge convient, et les indices sont nombreux. La preuve manque encore.",
+    "mots": [
+      { "cadre": [95, 30, 215, 70], "mot": "Jan henry", "explication": "Le bébé porte le prénom de son père." },
+      { "cadre": [745, 15, 500, 50], "mot": "Julienne pellan", "explication": "Sa mère, la veuve de 1717." },
+      {
+        "cadre": [860, 75, 290, 60],
+        "mot": "la flechais",
+        "explication": "Le hameau. Sans doute la Filachais d’aujourd’hui."
+      },
+      { "cadre": [350, 285, 340, 50], "mot": "26e mars 1721", "explication": "La date du baptême." },
+      {
+        "cadre": [115, 350, 400, 55],
+        "mot": "Renée frotin",
+        "explication": "La marraine sait écrire. C’est rare pour une femme de la campagne en 1721."
+      }
+    ],
+    "lien": "a-prouver",
+    "source": {
+      "texte": "Archives départementales des Côtes-d'Armor, registre paroissial de Plouasne, 1717-1727, vue 95 sur 222",
+      "depot": "Archives départementales des Côtes-d'Armor",
+      "cote": "registre paroissial de Plouasne",
+      "lot": "1717-1727",
+      "vue": "95"
+    }
+  },
+  {
+    "id": "1725s",
+    "genre": "acte",
+    "annee": 1725,
+    "date": "13 avril 1725",
+    "titre": "Julienne, de la Fléchais",
+    "lieu": "flechais",
+    "personnes": ["julienne-pellan-1692"],
+    "image": { "fichier": "actes/1725s.webp", "largeur": 1352, "hauteur": 260 },
+    "vignette": "vignettes/1725s.webp",
+    "texte": "Julienne pellan du vilage de la flachaïs agée de trante deux ans a esté inhumée dans cette eglise eglise par le Rtr sousigné ce treizieme avril 1725 guy de la haye Rr de plouâne",
+    "aujourdhui": "Julienne Pellan, du village de la Fléchais, âgée de trente-deux ans, a été inhumée dans cette église par le recteur soussigné, ce 13 avril 1725. Guy de la Haye, recteur de Plouasne.",
+    "note": "Est-ce la mère du petit Jean de 1721 ? Le hameau est le même, l'âge convient, et Jean Henry se remarie sept mois plus tard. Mais l'acte ne nomme pas son mari.",
+    "mots": [
+      {
+        "cadre": [158, 4, 445, 90],
+        "mot": "Julienne pellan",
+        "explication": "Le même nom que la mère du petit Jean, baptisé quatre ans plus tôt."
+      },
+      {
+        "cadre": [862, 38, 312, 66],
+        "mot": "la flachaïs",
+        "explication": "En 1721, un autre prêtre écrivait « la flechais ». Chacun écrit comme il entend."
+      },
+      {
+        "cadre": [238, 62, 392, 70],
+        "mot": "trante deux ans",
+        "explication": "Une Julienne Pellan est baptisée à Plouasne en août 1692. Elle aurait le même âge."
+      },
+      { "cadre": [155, 122, 290, 58], "mot": "eglise eglise", "explication": "Le recteur écrit le mot deux fois." },
+      {
+        "cadre": [145, 185, 275, 50],
+        "mot": "avril 1725",
+        "explication": "Jean Henry se remarie le 14 novembre, sept mois plus tard."
+      },
+      {
+        "cadre": [0, 88, 152, 88],
+        "mot": "cierges, service",
+        "explication": "Dans la marge, on compte les cierges. Leur nombre est caché par la reliure."
+      }
+    ],
+    "lien": "a-prouver",
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales des Côtes-d'Armor, registre paroissial de Plouasne, 1717-1727, vue 178 sur 222",
+      "depot": "Archives départementales des Côtes-d'Armor",
+      "cote": "registre paroissial de Plouasne",
+      "lot": "1717-1727",
+      "vue": "178",
+      "page": "droite",
+      "rang": 5,
+      "fichier": "FRAD0022_AC_208_08_0178.jpg",
+      "lien": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=111465235522558"
+    }
+  },
+  {
+    "id": "1725",
+    "genre": "acte",
+    "annee": 1725,
+    "date": "14 novembre 1725",
+    "titre": "Jean et une autre Julienne",
+    "lieu": "plouasne",
+    "personnes": ["jean-henry-1696"],
+    "image": { "fichier": "actes/1725.webp", "largeur": 1232, "hauteur": 652 },
+    "vignette": "vignettes/1725.webp",
+    "texte": "Mar. J'ay ce 14me nouembre 1725 administré la benediction nuptialle à Jan henry et à Julienne boulanger tous deux de cette paroisse apres les trois proclamations ordinaires du dit mariage au prone de nos grandes messes par trois dimanches consecutifs sans opposition et apres auoir ueu le decret de mariage de la ditte boulanger signé goujon en face deglise et en presence de Julien saudraye Julien lemoine f. vincent basouge francois collet et plusieurs autres qui ne signent. guy de la haye Rr de plouasne. Ju: saudrais. Julien lemoinne",
+    "aujourdhui": "Mariage. Ce 14 novembre 1725, j'ai donné la bénédiction nuptiale à Jean Henry et à Julienne Boulanger, tous deux de cette paroisse, après les trois annonces habituelles, trois dimanches de suite, sans opposition, et après avoir vu le décret de mariage de ladite Boulanger, signé Goujon. À l'église, en présence de Julien Saudraye, Julien Lemoine, Vincent Basouge, François Collet et plusieurs autres qui ne signent pas. Guy de la Haye, recteur de Plouasne.",
+    "note": "Le nom de Saudrais revient : c'était celui du premier mari de Julienne Pellan. C'est un indice pour dire que ce Jean est le même qu'en 1717. Un indice seulement : le nom est courant à Plouasne. Mais une Julienne Pellan de la Fléchais [[document:1725s|est morte]] sept mois plus tôt.",
+    "mots": [
+      { "cadre": [180, 40, 590, 50], "mot": "14me nouembre 1725", "explication": "La date." },
+      { "cadre": [490, 95, 710, 50], "mot": "Jan henry et Julienne boulanger", "explication": "Les mariés." },
+      { "cadre": [170, 420, 190, 45], "mot": "Julien saudraye", "explication": "Un témoin de la famille Saudrais." },
+      { "cadre": [310, 570, 200, 50], "mot": "Ju: saudrais", "explication": "Sa signature." },
+      { "cadre": [300, 525, 690, 45], "mot": "guy de la haye", "explication": "Le recteur de Plouasne." }
+    ],
+    "comparaison": {
+      "morceaux": [
+        { "image": "mots/saudrais-1717.webp", "largeur": 600, "hauteur": 180, "legende": "1717" },
+        { "image": "mots/saudrais-1725.webp", "largeur": 600, "hauteur": 180, "legende": "1725" }
+      ],
+      "legende": "« saudrais », de deux mains différentes, à huit ans d'écart."
+    },
+    "lien": "a-prouver",
+    "source": {
+      "texte": "Archives départementales des Côtes-d'Armor, registre paroissial de Plouasne, 1717-1727, mariage du 14 novembre 1725",
+      "depot": "Archives départementales des Côtes-d'Armor",
+      "cote": "registre paroissial de Plouasne",
+      "lot": "1717-1727"
+    }
+  },
+  {
+    "id": "1727",
+    "genre": "acte",
+    "annee": 1727,
+    "date": "20 février 1727",
+    "titre": "Olivier, de Callouët",
+    "lieu": "callouet",
+    "personnes": ["jean-henry-1696"],
+    "image": { "fichier": "actes/1727.webp", "largeur": 1240, "hauteur": 474 },
+    "vignette": "vignettes/1727.webp",
+    "texte": "Bap. ollivier henry fils legitime de Jan henry et de julienne boulanger ses pere et mere du village de callouët a esté baptisé par moy soussigné ptre et ont esté parain et maraine ollivier sauvais et thomasse guillouais[…] ce vingt feuvrier mil sept cent vingt sept. JB Mainguy ptre",
+    "aujourdhui": "Baptême. Olivier Henry, fils légitime de Jean Henry et de Julienne Boulanger, ses père et mère, du village de Callouët, a été baptisé par moi, prêtre soussigné. Parrain et marraine : Olivier Sauvais et Thomasse Guillouais[…]. Ce 20 février 1727. J.-B. Mainguy, prêtre.",
+    "note": "La famille vit maintenant à Callouët. Or Charlotte, la sœur de Jean, y habitait déjà en 1721.",
+    "mots": [
+      {
+        "cadre": [190, 30, 360, 60],
+        "mot": "ollivier henry",
+        "explication": "Le bébé. Il a six ans de moins que le petit Jean."
+      },
+      { "cadre": [940, 0, 280, 50], "mot": "Jan henry", "explication": "Le père." },
+      { "cadre": [260, 85, 430, 50], "mot": "julienne boulanger", "explication": "La mère. Retenez ce nom." },
+      { "cadre": [440, 130, 190, 60], "mot": "callouët", "explication": "Le hameau, avec un tréma soigné." },
+      {
+        "cadre": [185, 315, 980, 45],
+        "mot": "ce vingt feuvrier 1727",
+        "explication": "La date, en toutes lettres."
+      }
+    ],
+    "comparaison": {
+      "morceaux": [
+        { "image": "mots/callouet-1721.webp", "largeur": 600, "hauteur": 180, "legende": "1721, chez Charlotte" },
+        { "image": "mots/callouet-1727.webp", "largeur": 600, "hauteur": 180, "legende": "1727, chez Jean" }
+      ],
+      "legende": "Le même hameau, écrit « Callouet » puis « callouët »."
+    },
+    "lien": "a-prouver",
+    "source": {
+      "texte": "Archives départementales des Côtes-d'Armor, registre paroissial de Plouasne, 1727-1735, vue 5 sur 208",
+      "depot": "Archives départementales des Côtes-d'Armor",
+      "cote": "registre paroissial de Plouasne",
+      "lot": "1727-1735",
+      "vue": "5"
+    }
+  },
+  {
+    "id": "1744",
+    "genre": "acte",
+    "annee": 1744,
+    "date": "11 septembre 1744",
+    "titre": "Jean Henry, des Fontaines",
+    "lieu": "fontaines",
+    "personnes": ["jean-henry-1696"],
+    "image": { "fichier": "actes/1744.webp", "largeur": 1460, "hauteur": 334 },
+    "vignette": "vignettes/1744.webp",
+    "texte": "S. jan henry agé d'environ 55 ans est decedé le 10e 7bre 1744 a la maison noble des fontaines, et a été inhumé dans l'eglise de cette passe l'11e du dit mois, en presence de jan dugaut, morise renaut, rené Rolland, vincent basouge et plusieurs autres qui ne signent. j: noüel curé de st pern",
+    "aujourdhui": "Sépulture. Jean Henry, âgé d'environ 55 ans, est décédé le 10 septembre 1744 à la maison noble des Fontaines. Il a été inhumé dans l'église de cette paroisse le 11 du même mois, en présence de Jean Dugaut, Maurice Renaut, René Rolland, Vincent Basouge et plusieurs autres qui ne signent pas. J. Noüel, curé de Saint-Pern.",
+    "note": "Est-ce le père du petit Jean de 1721 ? Le lieu le fait penser : sa seconde femme, Julienne Boulanger, accouche aux Fontaines en janvier 1743. Mais l'acte ne nomme ni femme ni enfant.",
+    "mots": [
+      {
+        "cadre": [118, 22, 262, 62],
+        "mot": "jan henry",
+        "explication": "Ce jour-là, le curé écrit « henry ». Trois ans plus tard, il écrira « jan hery » au mariage de 1747."
+      },
+      {
+        "cadre": [492, 36, 400, 52],
+        "mot": "d'environ 55 ans",
+        "explication": "Un âge donné à peu près. Baptisé en 1696, Jean aurait 48 ans."
+      },
+      { "cadre": [1148, 36, 232, 50], "mot": "le 10e 7bre", "explication": "7bre : septembre." },
+      {
+        "cadre": [285, 88, 975, 62],
+        "mot": "la maison noble des fontaines",
+        "explication": "Sans doute un petit manoir, avec sa ferme, à 800 mètres du clocher. Les cartes anciennes écrivent « les Fontaines »."
+      },
+      {
+        "cadre": [585, 62, 285, 270],
+        "mot": "BRETAGNE DEUX SOLS",
+        "explication": "Le timbre de l'impôt sur le papier. Le curé écrit tout autour."
+      },
+      {
+        "cadre": [412, 214, 600, 68],
+        "mot": "vincent basouge",
+        "explication": "Un Vincent Basouge était aussi à la noce de 1725, à Plouasne. Est-ce le même ? Rien ne le dit."
+      }
+    ],
+    "page": { "fichier": "pages/1744.webp", "largeur": 1269, "hauteur": 952, "cadre": [636, 32, 546, 130] },
+    "lien": "a-prouver",
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35307 88, vue 7",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35307 88",
+      "vue": "7",
+      "page": "droite",
+      "rang": 1,
+      "fichier": "FRAD35_80_10NUM_35307_00088_0007",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=228150&idfic=269748&ref=228150&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1747f",
+    "genre": "acte",
+    "annee": 1747,
+    "date": "21 septembre 1747",
+    "titre": "La promesse de Jean et Perrine",
+    "lieu": "saint-pern",
+    "personnes": ["jean-hery-1721", "perrine-le-sage-1716", "helene-giclais-1683"],
+    "image": { "fichier": "actes/1747f.webp", "largeur": 1240, "hauteur": 336 },
+    "vignette": "vignettes/1747f.webp",
+    "texte": "Le 21 7bre 1747 j'ay receü les promesses de futur mariage d'entre jan hery et de perinne le sage tous deux majeurs et de cette parsse en presence de jan le sage, pierre boüillet, julien de la haye et de helene giclais la mere de la ditte le sage et autres qui ne signent. j: noüel curé de st pern",
+    "aujourdhui": "Le 21 septembre 1747, j'ai reçu les promesses de futur mariage entre Jean Héry et Perrine Le Sage, tous deux majeurs et de cette paroisse, en présence de Jean Le Sage, Pierre Bouillet, Julien de la Haye, d'Hélène Giclais, la mère de ladite Le Sage, et d'autres qui ne signent pas. J. Noüel, curé de Saint-Pern.",
+    "note": "Avant le mariage, on se promet à l'église, devant le curé et les deux familles. Du côté de Perrine, sa mère est là. Du côté de Jean, aucun parent n'est cité.",
+    "mots": [
+      {
+        "cadre": [160, 28, 350, 62],
+        "mot": "le 21 7bre 1747",
+        "explication": "Le 21 septembre. Le mariage aura lieu cinq semaines plus tard."
+      },
+      {
+        "cadre": [330, 80, 335, 56],
+        "mot": "d’entre jan hery",
+        "explication": "Le curé écrit « hery ». Il gardera cette habitude."
+      },
+      { "cadre": [755, 58, 340, 66], "mot": "perinne le sage", "explication": "La fiancée." },
+      { "cadre": [100, 212, 480, 60], "mot": "helene giclais la mere", "explication": "La mère de Perrine." },
+      {
+        "cadre": [430, 262, 170, 48],
+        "mot": "ian lesage",
+        "explication": "Jean Le Sage signe. On lit « ianlesage », d’un seul trait."
+      }
+    ],
+    "page": { "fichier": "pages/1747.webp", "largeur": 1297, "hauteur": 926, "cadre": [52, 0, 597, 167] },
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35307 158, vue 5",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35307 158",
+      "vue": "5",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/ark:/49933/thtk98sf8w5c/44015/5"
+    }
+  },
+  {
+    "id": "1747",
+    "genre": "acte",
+    "annee": 1747,
+    "date": "26 octobre 1747",
+    "titre": "Jean Héry épouse Perrine Le Sage",
+    "lieu": "saint-pern",
+    "personnes": ["jean-hery-1721", "perrine-le-sage-1716"],
+    "image": { "fichier": "actes/1747.webp", "largeur": 1100, "hauteur": 412 },
+    "vignette": "vignettes/1747.webp",
+    "texte": "M: Le 26 8bre 1747 apres trois proclamaons faites aux prônes de nos grandes messes sans oppoon venüe a nôtre connoissance du futur mariage d'entre jan hery et perinne le sage tous deux majeurs et de condition commune de la parsse de st pern j'ay receü leur mutuel consentement et leur ay administré la benediction nuptialle en presence de francois le tournoux, eustache de la haye, Julien pelan, guillaume Coudray et autres qui ne signent. julien pellan. EUSTACHE DELAHAIS. ian le sage. j: noüel curé de st pern",
+    "aujourdhui": "Mariage. Le 26 octobre 1747, après trois annonces faites aux grand-messes, sans opposition, du futur mariage entre Jean Héry et Perrine Le Sage, tous deux majeurs et de condition commune, de la paroisse de Saint-Pern, j'ai reçu leur consentement et leur ai donné la bénédiction nuptiale, en présence de François Le Tournoux, Eustache de la Haye, Julien Pelan, Guillaume Coudray et autres qui ne signent pas. Julien Pellan, Eustache Delahais, Jean Le Sage. J. Noüel, curé de Saint-Pern.",
+    "note": "Julien Pellan et Guillaume Coudray seraient des cousins venus de Plouasne. Et le curé écrit bien « hery ». Sur la même page, il écrit aussi « haré », le nom d'une autre famille.",
+    "mots": [
+      { "cadre": [100, 20, 380, 60], "mot": "Le 26 8bre 1747", "explication": "8bre : octobre." },
+      { "cadre": [595, 90, 500, 50], "mot": "jan hery et perinne le sage", "explication": "Les mariés." },
+      {
+        "cadre": [415, 270, 480, 50],
+        "mot": "Julien pelan",
+        "explication": "Sans doute un cousin : à Plouasne, la sœur de Jean Henry a épousé un Pellan. Leur aîné s’appelle Julien."
+      },
+      {
+        "cadre": [80, 330, 310, 45],
+        "mot": "julien pellan",
+        "explication": "Sa signature, avec deux « l » cette fois."
+      },
+      {
+        "cadre": [405, 305, 490, 90],
+        "mot": "EUSTACHE DELAHAIS",
+        "explication": "Eustache de la Haye signe en capitales, lettre après lettre."
+      },
+      {
+        "cadre": [905, 300, 190, 45],
+        "mot": "ian le sage",
+        "explication": "Jean Le Sage, de la famille de la mariée."
+      }
+    ],
+    "page": { "fichier": "pages/1747.webp", "largeur": 1297, "hauteur": 926, "cadre": [675, 695, 610, 185] },
+    "comparaison": {
+      "morceaux": [
+        { "image": "mots/hery.webp", "largeur": 600, "hauteur": 180, "legende": "jan hery" },
+        { "image": "mots/hare.webp", "largeur": 600, "hauteur": 180, "legende": "julien haré" }
+      ],
+      "legende": "La même main, sur la même page : Hery et Haré sont deux noms différents."
+    },
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35307 158, vue 5",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35307 158",
+      "vue": "5",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/ark:/49933/thtk98sf8w5c/44015/5"
+    }
+  },
+  {
+    "id": "1748",
+    "genre": "acte",
+    "annee": 1748,
+    "date": "5 novembre 1748",
+    "titre": "La marraine de Julien",
+    "lieu": "saint-pern",
+    "personnes": ["julien-hery-1748", "jean-hery-1721", "perrine-le-sage-1716"],
+    "image": { "fichier": "actes/1748.webp", "largeur": 1100, "hauteur": 235 },
+    "vignette": "vignettes/1748.webp",
+    "texte": "B. Julien fils de jan hery et de perinne le sage sa femme né le 5e 9bre 1748, a été baptisé le même jour par le soussigné parain julien de la haye et julienne Boulanger la maraine qui ne signent. j: noüel curé",
+    "aujourdhui": "Baptême. Julien, fils de Jean Héry et de Perrine Le Sage, sa femme, né le 5 novembre 1748, a été baptisé le même jour par le soussigné. Parrain : Julien de la Haye. Marraine : Julienne Boulanger. Ils ne signent pas. J. Noüel, curé.",
+    "note": "La marraine porte le nom de la seconde femme de Jean Henry, qui vivait à Saint-Pern, aux Fontaines, en 1743. Si c'est elle, la belle-mère est venue pour le premier enfant de son beau-fils. Mais une autre Julienne Boulanger habitait la paroisse. Le même nom revient [[document:1757|en 1757]], pour une petite Julienne.",
+    "mots": [
+      { "cadre": [370, 15, 150, 45], "mot": "jan hery", "explication": "Le père." },
+      { "cadre": [350, 70, 210, 45], "mot": "le 5e 9bre 1748", "explication": "9bre : novembre." },
+      {
+        "cadre": [95, 170, 440, 50],
+        "mot": "Boulanger la maraine",
+        "explication": "Julienne Boulanger, la marraine."
+      }
+    ],
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35307 5, vue 8",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35307 5",
+      "vue": "8"
+    }
+  },
+  {
+    "id": "1750",
+    "genre": "acte",
+    "annee": 1750,
+    "date": "31 juillet 1750",
+    "titre": "Né au Haut-Épinay",
+    "lieu": "haut-epinay",
+    "personnes": ["jean-henry-1750", "jean-hery-1721", "perrine-le-sage-1716"],
+    "image": { "fichier": "actes/1750.webp", "largeur": 1200, "hauteur": 364 },
+    "vignette": "vignettes/1750.webp",
+    "texte": "bap. jean henri fils legitime de jean et de perinne le sage né ce jour 31 juillet au haut lepinay a été par moy baptisé son parain a été michel pidou sa maraine guione le sage sa tente en presence de fiacrine pasdeloup guione maudet ollivier cattenos et plusieurs autres qui ne signent. j: dahiot ptre Rr",
+    "aujourdhui": "Baptême. Jean Henri, fils légitime de Jean et de Perrine Le Sage, né ce jour, 31 juillet, au Haut-Épinay, a été baptisé par moi. Son parrain : Michel Pidou. Sa marraine : Guyonne Le Sage, sa tante. En présence de Fiacrine Pasdeloup, Guyonne Maudet, Olivier Cattenos et plusieurs autres qui ne signent pas. J. Dahiot, prêtre, recteur.",
+    "note": "Un nouveau curé, une nouvelle orthographe : « hery » devient « henri ». Le dessin au milieu est un timbre fiscal : le papier des registres était taxé.",
+    "mots": [
+      {
+        "cadre": [115, 58, 350, 52],
+        "mot": "jean henri fils",
+        "explication": "Le bébé. Il signera « jan hanry » dès ses 17 ans."
+      },
+      {
+        "cadre": [455, 18, 235, 218],
+        "mot": "BRETAGNE DEUX SOLS",
+        "explication": "Le timbre fiscal de la Bretagne, avec ses hermines. La feuille coûtait deux sols de taxe."
+      },
+      { "cadre": [812, 112, 200, 50], "mot": "31 juillet", "explication": "Né et baptisé le même jour." },
+      { "cadre": [98, 158, 145, 50], "mot": "lepinay", "explication": "« au haut lepinay » : le Haut-Épinay." },
+      {
+        "cadre": [685, 192, 425, 50],
+        "mot": "guione le sage sa tente",
+        "explication": "Guyonne Le Sage, « sa tente » : sa tante."
+      }
+    ],
+    "page": { "fichier": "pages/1750.webp", "largeur": 1289, "hauteur": 850, "cadre": [692, 14, 596, 182] },
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35307 7, vue 4",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35307 7",
+      "vue": "4",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/ark:/49933/thtdv41nt6vm/43857/4"
+    }
+  },
+  {
+    "id": "1757",
+    "genre": "acte",
+    "annee": 1757,
+    "date": "3 juin 1757",
+    "titre": "Julienne naît à la Gaufetière",
+    "lieu": "gaufetiere",
+    "personnes": ["julienne-henry-1757", "jean-hery-1721", "perrine-le-sage-1716"],
+    "image": { "fichier": "actes/1757.webp", "largeur": 1021, "hauteur": 345 },
+    "vignette": "vignettes/1757.webp",
+    "texte": "Jullienne henry fille de jan et de perrinne Le Sage née ce 3e Juin 1757 à la Gauftiére à esté le même jour baptisée par moy soussignant, parain et maraine françois queslavoine et Jullienne Boulanger en presence de janne chollet et de Jullienne Basouge et autres. R. Maudet curé",
+    "aujourdhui": "Julienne Henry, fille de Jean et de Perrine Le Sage, née ce 3 juin 1757 à la Gaufetière, a été baptisée le même jour par moi. Parrain et marraine : François Queslavoine et Julienne Boulanger. En présence de Jeanne Chollet, de Julienne Basouge et d'autres. R. Maudet, curé.",
+    "note": "C'est le premier acte qui montre la famille à Landujan. La marraine s'appelle Julienne Boulanger, comme celle de [[document:1748|Julien]] neuf ans plus tôt, et l'enfant reçoit son prénom. C'est aussi le nom de la seconde femme de Jean Henry. Mais une autre Julienne Boulanger vivait à Saint-Pern.",
+    "mots": [
+      { "cadre": [38, 12, 300, 66], "mot": "Jullienne henry", "explication": "L'enfant." },
+      { "cadre": [28, 72, 385, 56], "mot": "née ce 3e Juin 1757", "explication": "Née et baptisée le même jour." },
+      { "cadre": [430, 52, 265, 58], "mot": "à la Gauftiére", "explication": "La Gaufetière, à Landujan." },
+      { "cadre": [462, 152, 395, 68], "mot": "Jullienne Boulanger", "explication": "La marraine." }
+    ],
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 12, vue 6, page de gauche",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 12",
+      "vue": "6",
+      "page": "gauche",
+      "rang": 2,
+      "fichier": "FRAD35_80_10NUM_35143_00012_0006",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297385&idfic=339541&ref=297385&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1767",
+    "genre": "acte",
+    "annee": 1767,
+    "date": "24 novembre 1767",
+    "titre": "Henri, puis Heri",
+    "lieu": "landujan",
+    "personnes": ["jean-hery-1721", "jean-henry-1750", "perrine-le-sage-1716", "mathurine-charnal"],
+    "image": { "fichier": "actes/1767.webp", "largeur": 1176, "hauteur": 572 },
+    "vignette": "vignettes/1767.webp",
+    "texte": "Les proclamations du futur mariage entre jan henri veuf de perine le sage de cette psse et mathurine charnal fille de gilles et de mathurine chaton domiciliée de droit d'evran et de fait de landujan ont été faite le 8 le 15 et 22 9bre sans opposition venue a notre connoissance. M: bernard curé. J'ai administré la benediction nuptiale à jan heri veuf de perine le sage de cette psse et a mathurine charnal fille mineure de gilles et de mathurine chaton … et du consentement du dit gilles charnal pere, de pierre charnal, jan charnal, jan henri fils et autres ce vingt quatre 9bre 1767. pierre charnal. M: bernard curé",
+    "aujourdhui": "Les annonces du futur mariage entre Jean Henri, veuf de Perrine Le Sage, de cette paroisse, et Mathurine Charnal, fille de Gilles et de Mathurine Chaton, d'Évran mais vivant à Landujan, ont été faites les 8, 15 et 22 novembre sans opposition. M. Bernard, curé. J'ai donné la bénédiction nuptiale à Jean Héry, veuf de Perrine Le Sage, et à Mathurine Charnal, fille mineure de Gilles et de Mathurine Chaton … avec l'accord de Gilles Charnal, son père, de Pierre Charnal, de Jean Charnal, de Jean Henri fils et d'autres, ce 24 novembre 1767.",
+    "note": "Le même curé écrit « jan henri », puis « jan heri » six lignes plus bas. C'est le même homme. Voilà la preuve que les deux noms n'en font qu'un.",
+    "mots": [
+      { "cadre": [672, 0, 205, 44], "mot": "jan henri", "explication": "Première version du nom." },
+      { "cadre": [712, 170, 155, 48], "mot": "jan heri", "explication": "Six lignes plus bas, l’autre version." },
+      { "cadre": [355, 42, 340, 54], "mot": "mathurine charnal", "explication": "La fiancée, d’Évran." },
+      {
+        "cadre": [742, 204, 245, 52],
+        "mot": "fille mineure",
+        "explication": "Elle a moins de 25 ans, l’âge de la majorité avant la Révolution."
+      },
+      {
+        "cadre": [272, 438, 240, 56],
+        "mot": "jan henri fils",
+        "explication": "Le fils du marié : Jean, 17 ans, né au Haut-Épinay."
+      },
+      { "cadre": [785, 432, 315, 74], "mot": "vingt quatre 9bre", "explication": "Le 24 novembre 1767." }
+    ],
+    "page": { "fichier": "pages/1767.webp", "largeur": 1271, "hauteur": 850, "cadre": [128, 138, 588, 286] },
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 107, vue 12",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 107",
+      "vue": "12",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/ark:/49933/tht4mw6mbd9f/107860/12"
+    }
+  },
+  {
+    "id": "1768",
+    "genre": "acte",
+    "annee": 1768,
+    "date": "26 janvier 1768",
+    "titre": "Anne, et la signature de son grand frère",
+    "lieu": "gaufetiere",
+    "personnes": ["anne-henry-1768", "jean-hery-1721", "mathurine-charnal", "jean-henry-1750"],
+    "image": { "fichier": "actes/1768.webp", "largeur": 1173, "hauteur": 250 },
+    "vignette": "vignettes/1768.webp",
+    "texte": "anne henri fille legitime de jan henri et de mathurinne charnal son epouse, née ce jour à la gauftiere et baptisée par le curé ssigné, parain jan henri frere de l'enfant maraine anne gielais ; pts jullien gedoüin, therese douceré ce vingt six janvier 1768. jan hanry. M. bernard curé",
+    "aujourdhui": "Anne Henry, fille légitime de Jean Henry et de Mathurine Charnal, son épouse, née ce jour à la Gaufetière, a été baptisée par le curé soussigné. Parrain : Jean Henry, frère de l'enfant. Marraine : Anne Gielais. Présents : Julien Gédouin et Thérèse Douceré. Ce 26 janvier 1768. Jan Hanry. M. Bernard, curé.",
+    "note": "Anne naît deux mois après [[document:1767|la noce de ses parents]]. Son demi-frère Jean a 17 ans. Il est son parrain, et il signe : c'est la plus ancienne signature connue de la famille. Leur père, lui, ne sait pas signer.",
+    "mots": [
+      { "cadre": [14, 8, 195, 54], "mot": "anne henri", "explication": "L'enfant." },
+      {
+        "cadre": [282, 86, 555, 68],
+        "mot": "jan henri frere de l'enfant",
+        "explication": "Le parrain : son demi-frère Jean, fils de Perrine Le Sage."
+      },
+      { "cadre": [140, 172, 190, 66], "mot": "jan hanry", "explication": "La signature du parrain." }
+    ],
+    "motDepart": 2,
+    "comparaison": {
+      "morceaux": [
+        { "document": "1768", "cadre": [140, 172, 190, 66], "legende": "1768" },
+        { "document": "1799", "cadre": [50, 275, 450, 125], "legende": "1799" }
+      ],
+      "legende": "Trente et un ans d'écart, et la même main."
+    },
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 108, vue 3, page de gauche",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 108",
+      "vue": "3",
+      "page": "gauche",
+      "fichier": "FRAD35_80_10NUM_35143_00108_0003",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297481&idfic=339637&ref=297481&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1769",
+    "genre": "acte",
+    "annee": 1769,
+    "date": "20 janvier 1769",
+    "titre": "Joseph, dont on perd la trace",
+    "lieu": "gaufetiere",
+    "personnes": ["joseph-henry-1769", "jean-hery-1721", "mathurine-charnal"],
+    "image": { "fichier": "actes/1769.webp", "largeur": 1062, "hauteur": 234 },
+    "vignette": "vignettes/1769.webp",
+    "texte": "joseph henri fils legitime de jan et de mathurine charnal son epouse, né hier à la gauftiere et baptisé ce jour par le curé ssigné, parain joseph ollivart, maraine anne charnal, pts jullien gedouin, et therese douceré ce vingt janvier 1769. M. bernard curé",
+    "aujourdhui": "Joseph Henry, fils légitime de Jean et de Mathurine Charnal, son épouse, né hier à la Gaufetière, a été baptisé ce jour par le curé soussigné. Parrain et marraine : Joseph Ollivart et Anne Charnal. Présents : Julien Gédouin et Thérèse Douceré. Ce 20 janvier 1769. M. Bernard, curé.",
+    "note": "Joseph naît un an après Anne. Sa marraine porte le nom de sa mère, Charnal. Ensuite, plus rien : en 1798, il n'est pas avec ses trois frères à la noce de Thérèse.",
+    "mots": [
+      { "cadre": [28, 16, 222, 56], "mot": "joseph henri", "explication": "L'enfant." },
+      {
+        "cadre": [178, 60, 360, 60],
+        "mot": "né hier à la gauftiere",
+        "explication": "Né le 19 janvier, baptisé le 20."
+      },
+      {
+        "cadre": [640, 118, 262, 56],
+        "mot": "anne charnal",
+        "explication": "La marraine, sans doute une parente de sa mère."
+      }
+    ],
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 108, vue 13, page de gauche",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 108",
+      "vue": "13",
+      "page": "gauche",
+      "fichier": "FRAD35_80_10NUM_35143_00108_0013",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297481&idfic=339637&ref=297481&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1770",
+    "genre": "acte",
+    "annee": 1770,
+    "date": "12 août 1770",
+    "titre": "« Mathurin », ou Mathurine ?",
+    "lieu": "gaufetiere",
+    "personnes": ["mathurine-henry-1770", "jean-hery-1721", "mathurine-charnal"],
+    "image": { "fichier": "actes/1770.webp", "largeur": 983, "hauteur": 266 },
+    "vignette": "vignettes/1770.webp",
+    "texte": "Mathurin henri fils legitime de jan et de mathurinne charnal son epouse, né ce jour à la gauftiere et baptisé ce jour par le curé ssigné parain jan marie, maraine perrine pidou, pts jullien gedouin et therese douceré ce douse aoust 1770. guillaume marie [?]. M. bernard curé",
+    "aujourdhui": "Mathurin Henry, fils légitime de Jean et de Mathurine Charnal, son épouse, né ce jour à la Gaufetière, a été baptisé ce jour par le curé soussigné. Parrain et marraine : Jean Marie et Perrine Pidou. Présents : Julien Gédouin et Thérèse Douceré. Ce 12 août 1770. Signé : Guillaume Marie (?). M. Bernard, curé.",
+    "note": "Le curé écrit « Mathurin » et « fils ». Pourtant, une Mathurine Henry, fille des mêmes parents, a 27 ans quand elle se marie, en décembre 1797. C'est sans doute la même enfant.",
+    "mots": [
+      { "cadre": [34, 16, 288, 64], "mot": "Mathurin henri", "explication": "L'enfant, au masculin." },
+      {
+        "cadre": [330, 10, 190, 54],
+        "mot": "fils legitime",
+        "explication": "« Fils » : le curé s'est sans doute trompé."
+      }
+    ],
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 110, vue 9, page de gauche",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 110",
+      "vue": "9",
+      "page": "gauche",
+      "rang": 1,
+      "fichier": "FRAD35_80_10NUM_35143_00110_0009",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297483&idfic=339639&ref=297483&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1772",
+    "genre": "acte",
+    "annee": 1772,
+    "date": "30 avril 1772",
+    "titre": "Pierre, filleul d'un Tostivint",
+    "lieu": "gaufetiere",
+    "personnes": ["pierre-henry-1772", "jean-hery-1721", "mathurine-charnal"],
+    "image": { "fichier": "actes/1772.webp", "largeur": 1110, "hauteur": 377 },
+    "vignette": "vignettes/1772.webp",
+    "texte": "pierre herry fils legitime de jan herry et de Mathurinne Charnal, né d'aujourd'hui trantiéme du mois d'avril mille sept cent soixante douse à La gauftiére en cette paroisse, à été baptisé par moi soussigné le même jour, parrain pierre tostivint qui à signé, Marrainne Catherinne Marie qui n'a signé. pierre tostivint. pierre Bonaventure Regeard ptre.",
+    "aujourdhui": "Pierre Henry, fils légitime de Jean Henry et de Mathurine Charnal, né aujourd'hui, 30 avril 1772, à la Gaufetière, en cette paroisse, a été baptisé par moi le même jour. Parrain : Pierre Tostivint, qui a signé. Marraine : Catherine Marie, qui n'a pas signé. Pierre Tostivint. Pierre Bonaventure Regeard, prêtre.",
+    "note": "Le parrain signe lui-même. Des Tostivint sont aussi parmi les ancêtres des Gérard. Le prêtre fait ses « r » comme des « s » : on croit lire « hesry », et c'est « herry ».",
+    "mots": [
+      { "cadre": [34, 16, 262, 82], "mot": "pierre herry", "explication": "L'enfant. On croit lire « hesry »." },
+      { "cadre": [434, 80, 468, 52], "mot": "né d'aujourd'hui trantiéme", "explication": "Le 30 avril 1772." },
+      { "cadre": [393, 230, 268, 52], "mot": "pierre tostivint", "explication": "Le parrain." },
+      { "cadre": [628, 293, 278, 56], "mot": "pierre tostivint", "explication": "Sa signature." }
+    ],
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 112, vue 7, page de gauche",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 112",
+      "vue": "7",
+      "page": "gauche",
+      "rang": 5,
+      "fichier": "FRAD35_80_10NUM_35143_00112_0007",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297485&idfic=339641&ref=297485&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1775",
+    "genre": "acte",
+    "annee": 1775,
+    "date": "6 février 1775",
+    "titre": "Thérèse, filleule d'un Guillaume Henry",
+    "lieu": "gaufetiere",
+    "personnes": ["therese-guillemette-henry-1775", "jean-hery-1721", "mathurine-charnal"],
+    "image": { "fichier": "actes/1775.webp", "largeur": 1093, "hauteur": 349 },
+    "vignette": "vignettes/1775.webp",
+    "texte": "Therese, guillemette fille legitime de jan herry et de mathurinne Charnal, née aujourd'hui à la gauftiere, baptisée par moi soussigné, parrain guillaume herry, marrainne perrinne Charnal qui ne signent. Ce sixiéme fevrier mil sept cent soixante quinze. p: b: Regeard Curé",
+    "aujourdhui": "Thérèse Guillemette, fille légitime de Jean Henry et de Mathurine Charnal, née aujourd'hui à la Gaufetière, a été baptisée par moi. Parrain et marraine : Guillaume Henry et Perrine Charnal, qui ne signent pas. Ce 6 février 1775. P. B. Regeard, curé.",
+    "note": "Son deuxième prénom, Guillemette, est celui de son parrain au féminin. Ce Guillaume Henry est sans doute un demi-frère de Jean Héry. Un Olivier suivra [[document:1777|en 1777]], puis un François [[document:1780|en 1780]].",
+    "mots": [
+      { "cadre": [18, 2, 495, 78], "mot": "Therese, guillemette", "explication": "L'enfant." },
+      { "cadre": [24, 178, 332, 76], "mot": "guillaume herry", "explication": "Le parrain. Il ne signe pas." },
+      {
+        "cadre": [592, 178, 432, 60],
+        "mot": "perrinne Charnal",
+        "explication": "La marraine, sans doute une parente de la mère."
+      }
+    ],
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 115, vue 5, page de gauche",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 115",
+      "vue": "5",
+      "page": "gauche",
+      "rang": 3,
+      "fichier": "FRAD35_80_10NUM_35143_00115_0005",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297488&idfic=339644&ref=297488&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1777",
+    "genre": "acte",
+    "annee": 1777,
+    "date": "29 juin 1777",
+    "titre": "Olivier, filleul d'un Olivier Henry",
+    "lieu": "gaufetiere",
+    "personnes": ["olivier-pierre-henry-1777", "jean-hery-1721", "mathurine-charnal"],
+    "image": { "fichier": "actes/1777.webp", "largeur": 1082, "hauteur": 289 },
+    "vignette": "vignettes/1777.webp",
+    "texte": "Ollivier pierre henri fils Legitime de jan et de mathurinne Charnal né cejour a La metairie de La Gaufetiere et Baptizé Le mesme jour vingt neuf juin 1777 par moi Sousigné parrain h: h: ollivier henri, marainne perinne de La haie, presents Thereze Douceré, et marie Crespel qui ont declarés ne Scavoir Signer. p: Gernigon Curé",
+    "aujourdhui": "Olivier Pierre Henry, fils légitime de Jean et de Mathurine Charnal, né ce jour à la métairie de la Gaufetière, a été baptisé le même jour, 29 juin 1777, par moi. Parrain et marraine : honorable homme Olivier Henry et Perrine de la Haye. Présentes : Thérèse Douceré et Marie Crespel, qui ont déclaré ne pas savoir signer. P. Gernigon, curé.",
+    "note": "Le parrain est sans doute un demi-frère de Jean Héry, né à Callouët [[document:1727|en 1727]]. Le curé l'appelle « honorable homme ». La Gaufetière est une « metairie » : la famille y travaille la terre d'un propriétaire.",
+    "mots": [
+      {
+        "cadre": [158, 8, 395, 70],
+        "mot": "Ollivier pierre henri",
+        "explication": "L'enfant. Il signera « ollivier hanri » en 1799."
+      },
+      { "cadre": [533, 60, 402, 56], "mot": "La metairie de La Gaufetiere", "explication": "La ferme où il naît." },
+      {
+        "cadre": [68, 140, 300, 62],
+        "mot": "h: h: ollivier henri",
+        "explication": "Le parrain. « h: h: » : honorable homme."
+      }
+    ],
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 117, vue 8, page de droite",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 117",
+      "vue": "8",
+      "page": "droite",
+      "rang": 4,
+      "fichier": "FRAD35_80_10NUM_35143_00117_0008",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297490&idfic=339646&ref=297490&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1777p",
+    "genre": "acte",
+    "annee": 1777,
+    "date": "30 septembre 1777",
+    "titre": "Perrine promet d'épouser Michel Perrotin",
+    "lieu": "landujan",
+    "personnes": ["perrine-henry-1755", "jean-hery-1721", "perrine-le-sage-1716", "jean-henry-1750"],
+    "image": { "fichier": "actes/1777p.webp", "largeur": 1110, "hauteur": 515 },
+    "vignette": "vignettes/1777p.webp",
+    "texte": "jay Reçu des promesses de future mariage de Michel perotin fils majeur De Guillaume perotin Et de defunte marie Carré Domicilié de droit De La paroisse de Medreac Et de fait de La paroisse d'yrodoir. Et perinne hanry fille de jean hanry Et de defunte perinne Le Sage Domicilier de cette paroisse En presence de Guillaume perotin Et jean hanry Et augustin thomas Et guillaume La Riviere Gillet Et jean hanry fils Ce trente Septembre Mil Sept cent soixante dix Sept. jan: hanry. La Riviere. augustin thomas. pestel ptre",
+    "aujourdhui": "J'ai reçu les promesses de mariage de Michel Perrotin, fils majeur de Guillaume et de feue Marie Carré, de la paroisse de Médréac mais vivant à Irodouër, et de Perrine Henry, fille de Jean Henry et de feue Perrine Le Sage, de cette paroisse. En présence de Guillaume Perrotin, de Jean Henry, d'Augustin Thomas, de Guillaume La Rivière Gillet et de Jean Henry fils. Ce 30 septembre 1777. Jan Hanry. La Rivière. Augustin Thomas. Pestel, prêtre.",
+    "note": "Le père et le frère de Perrine s'appellent tous les deux Jean Henry, et ils sont là. Une seule signature « jan hanry » : c'est celle du fils. La noce suit en octobre, mais le prêtre a oublié d'écrire le jour.",
+    "mots": [
+      { "cadre": [812, 12, 250, 66], "mot": "Michel perotin", "explication": "Le fiancé, de Médréac." },
+      { "cadre": [372, 160, 232, 60], "mot": "perinne hanry", "explication": "La fiancée." },
+      { "cadre": [315, 306, 318, 62], "mot": "jean hanry fils", "explication": "Le frère de Perrine." },
+      { "cadre": [612, 348, 252, 60], "mot": "jan hanry", "explication": "Sa signature." }
+    ],
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 117, vue 12, page de gauche",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 117",
+      "vue": "12",
+      "page": "gauche",
+      "rang": 4,
+      "fichier": "FRAD35_80_10NUM_35143_00117_0012",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297490&idfic=339646&ref=297490&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1778",
+    "genre": "acte",
+    "annee": 1778,
+    "date": "17 février 1778",
+    "titre": "Jean épouse Anne Guerro",
+    "lieu": "saint-pern",
+    "personnes": ["jean-henry-1750", "anne-guerro-1753", "julien-guerro-1729", "francoise-gerniguen-1727"],
+    "image": { "fichier": "actes/1778.webp", "largeur": 900, "hauteur": 256 },
+    "vignette": "vignettes/1778.webp",
+    "texte": "M. Le Dix sept feuurier mil sept cent soixante dix huit apres les trois proclamations de mariage d'entre jean heri fils majeur de jean et de perinne le sage originaire de cette paroisse et domicilié de landujan et anne guero fille majeure de julien et de francoise gerniguen …",
+    "aujourdhui": "Mariage. Le 17 février 1778, après les trois annonces du mariage entre Jean Héry, fils majeur de Jean et de Perrine Le Sage, originaire de cette paroisse et domicilié à Landujan, et Anne Guero, fille majeure de Julien et de Françoise Gerniguen …",
+    "note": "« Originaire de Saint-Pern et domicilié à Landujan » : en une ligne, l'acte raconte le déménagement de la famille. Au bas de l'acte, qu'on ne voit pas ici, le marié signe « jan hanry ».",
+    "mots": [
+      {
+        "cadre": [85, 25, 800, 55],
+        "mot": "Le Dix sept feuurier 1778",
+        "explication": "La date, en toutes lettres."
+      },
+      {
+        "cadre": [330, 115, 370, 40],
+        "mot": "de jean et de perinne le sage",
+        "explication": "Ses parents : c’est bien le bébé de 1750."
+      },
+      { "cadre": [360, 160, 300, 40], "mot": "domicilié de landujan", "explication": "Il vit déjà à Landujan." },
+      { "cadre": [752, 140, 145, 52], "mot": "anne guero", "explication": "La mariée." }
+    ],
+    "page": { "fichier": "pages/1778.webp", "largeur": 1289, "hauteur": 850, "cadre": [670, 680, 606, 170] },
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35307 17, vue 3",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35307 17",
+      "vue": "3",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/ark:/49933/tht280gb6rgw/43868/3"
+    }
+  },
+  {
+    "id": "1780",
+    "genre": "acte",
+    "annee": 1780,
+    "date": "26 février 1780",
+    "titre": "François, filleul d'un François Héry",
+    "lieu": "gaufetiere",
+    "personnes": ["francois-joseph-henry-1780", "jean-hery-1721", "mathurine-charnal"],
+    "image": { "fichier": "actes/1780.webp", "largeur": 1114, "hauteur": 262 },
+    "vignette": "vignettes/1780.webp",
+    "texte": "françois joseph heri fils Legitime de jan et de mathurine Charnal né, et baptisé cejour vingt six fevrier mil sept cent quatre et vingt par moi Sousigné (a la metairie de la Gauftiere) parein françois heri et mareine anne heri presentes marie Crespel et renée fresnel qui ont declarés ne Scavoir Signer p: Gernigon Curé",
+    "aujourdhui": "François Joseph Héry, fils légitime de Jean et de Mathurine Charnal, né et baptisé ce jour, 26 février 1780, par moi (à la métairie de la Gaufetière). Parrain et marraine : François Héry et Anne Héry. Présentes : Marie Crespel et Renée Fresnel, qui ont déclaré ne pas savoir signer. P. Gernigon, curé.",
+    "note": "Après [[document:1775|Guillaume]] et [[document:1777|Olivier]], voici François. Jean Henry, de Plouasne, et Julienne Boulanger ont eu trois fils qui portent ces prénoms. L'acte ne dit pas que le parrain est l'oncle de l'enfant.",
+    "mots": [
+      {
+        "cadre": [26, 16, 358, 64],
+        "mot": "françois joseph heri",
+        "explication": "L'enfant, le dernier que l'on connaisse."
+      },
+      {
+        "cadre": [333, 108, 514, 64],
+        "mot": "a la metairie de la Gauftiere",
+        "explication": "Ajouté entre parenthèses."
+      },
+      {
+        "cadre": [845, 110, 238, 54],
+        "mot": "parein françois",
+        "explication": "Le parrain, François Héry. Son nom est à la ligne."
+      }
+    ],
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 17, vue 5, page de gauche",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 17",
+      "vue": "5",
+      "page": "gauche",
+      "rang": 5,
+      "fichier": "FRAD35_80_10NUM_35143_00017_0005",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297390&idfic=339546&ref=297390&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1782b",
+    "genre": "acte",
+    "annee": 1782,
+    "date": "19 août 1782",
+    "titre": "Une voisine à l’Aubriais",
+    "lieu": "aubriais",
+    "image": { "fichier": "actes/1782b.webp", "largeur": 1180, "hauteur": 388 },
+    "vignette": "vignettes/1782b.webp",
+    "texte": "Marie Gabrielle Brindegeon fille legitime de jan et de marie Gaultier née cejour dix neuf aoust mil sept cent quatre vingt deux au village de L'aubriais, et Baptisée par moi soussigné ledit jour et an. parein h: Garcon Gabriel Lemarchand qui a signé. Mareinne h: femme anne mahé. presentes marie Crespel et perinne jalu qui ont declaré ne scavoir signer. gabriel marchand. P: Gernigon curé",
+    "aujourdhui": "Marie Gabrielle Brindegeon, fille légitime de Jean et de Marie Gaultier, née ce jour, 19 août 1782, au village de l'Aubriais, et baptisée par moi soussigné le même jour. Parrain : Gabriel Lemarchand, qui a signé. Marraine : Anne Mahé. Présentes : Marie Crespel et Perrine Jalu, qui ont déclaré ne savoir signer. Gabriel Marchand. P. Gernigon, curé.",
+    "note": "Sur la page du baptême de Jean François, juste au-dessus, une petite fille naît à l'Aubriais. Son nom n'a rien à voir avec les Henry. La maison, si : François y sera cultivateur 154 ans plus tard. Marie Crespel assiste aux deux baptêmes.",
+    "mots": [
+      { "cadre": [10, 5, 600, 60], "mot": "Marie Gabrielle Brindegeon", "explication": "La petite voisine." },
+      { "cadre": [295, 125, 205, 54], "mot": "L’aubriais", "explication": "La ferme de l’Aubriais, déjà, en 1782." },
+      {
+        "cadre": [180, 78, 350, 54],
+        "mot": "dix neuf aoust",
+        "explication": "Le 19 août, la veille de la naissance de Jean François."
+      },
+      {
+        "cadre": [785, 228, 345, 56],
+        "mot": "marie Crespel",
+        "explication": "Elle sera encore là deux jours plus tard, pour Jean François."
+      },
+      { "cadre": [485, 322, 430, 62], "mot": "P: Gernigon curé", "explication": "Le curé de Landujan." }
+    ],
+    "page": { "fichier": "pages/1782.webp", "largeur": 1271, "hauteur": 850, "cadre": [735, 458, 536, 194] },
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 19, vue 12",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 19",
+      "vue": "12",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/ark:/49933/thtz34tmr0j6/107772/12"
+    }
+  },
+  {
+    "id": "1782",
+    "genre": "acte",
+    "annee": 1782,
+    "date": "21 août 1782",
+    "titre": "Né à la Ville-ès-Hamon",
+    "lieu": "ville-es-hamon",
+    "personnes": ["jean-francois-henry-1782", "jean-henry-1750", "anne-guerro-1753"],
+    "image": { "fichier": "actes/1782.webp", "largeur": 900, "hauteur": 304 },
+    "vignette": "vignettes/1782.webp",
+    "texte": "jan françois jullien henri fils legitime de jan et de anne guero né d'hier vingt aout mil sept cens quatre vingt deux a la ville ehamons et baptisé par moi soussigné le vingt un dudit mois et an, parein jullien guero, et mareinne jullienne henri, present perrinne ruaut et marie crespel qui ont declarés ne scavoir signer",
+    "aujourdhui": "Jean François Julien Henri, fils légitime de Jean et d'Anne Guero, né hier, 20 août 1782, à la Ville-ès-Hamon, et baptisé par moi soussigné le 21 du même mois. Parrain : Julien Guero. Marraine : Julienne Henri. Présentes : Perrine Ruaut et Marie Crespel, qui ont déclaré ne savoir signer.",
+    "note": "Trois prénoms pour un enfant qu'on appellera Jean. Le parrain vient de la famille de sa mère, la marraine de celle de son père.",
+    "mots": [
+      { "cadre": [50, 25, 450, 45], "mot": "jan françois jullien henri", "explication": "Le bébé." },
+      { "cadre": [260, 80, 330, 40], "mot": "né d’hier vingt aout", "explication": "Né hier, le 20 août." },
+      {
+        "cadre": [180, 130, 290, 40],
+        "mot": "la ville ehamons",
+        "explication": "La Ville-ès-Hamon : la ferme des Hamon."
+      },
+      {
+        "cadre": [480, 165, 350, 40],
+        "mot": "parein jullien guero",
+        "explication": "Le parrain, du côté de sa mère."
+      },
+      {
+        "cadre": [180, 215, 260, 40],
+        "mot": "jullienne henri",
+        "explication": "La marraine. Son père avait une sœur Julienne, née en 1757."
+      }
+    ],
+    "page": { "fichier": "pages/1782.webp", "largeur": 1271, "hauteur": 850, "cadre": [674, 655, 585, 195] },
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 19, vue 12",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 19",
+      "vue": "12",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/ark:/49933/thtz34tmr0j6/107772/12"
+    }
+  },
+  {
+    "id": "1787",
+    "genre": "acte",
+    "annee": 1787,
+    "date": "13 février 1787",
+    "titre": "Anne se marie, et deux invités signent",
+    "lieu": "landujan",
+    "personnes": ["anne-henry-1768", "jean-hery-1721", "mathurine-charnal"],
+    "image": { "fichier": "actes/1787.webp", "largeur": 1200, "hauteur": 695 },
+    "vignette": "vignettes/1787.webp",
+    "texte": "J'ai ce jour treize fevrier mil sept cent quatre vingt sept par permission de mr. le recteur de landujan, administré la benediction nuptialle a pierre ruault fils majeur de jean, et de jacquemine mauny originaire & domicilié de cette paroisse, et a anne henry fille mineure d'age de jean et de mathurinne charnal originaire et domiciliée aussi de cette paroisse et ce apres trois proclamations canoniquement faites sans opposition connue, savoir les vingt un, vingt huit janvier et deux fevrier meme année que dessus. presents au mariage jean henry pere de l'epouse qui a declaré ne savoir signer, jean ruault pere de l'epoux, jacques gernigon, pierre bunel, françois henry. l'epoux et l'epouse ont declaré ne savoir signer. jean ruault. jacques gernigon. pierre bunel. fransia hanri. J. fleury ptre",
+    "aujourdhui": "Ce 13 février 1787, avec la permission du recteur de Landujan, j'ai donné la bénédiction nuptiale à Pierre Ruault, fils majeur de Jean et de Jacquemine Mauny, et à Anne Henry, fille mineure de Jean et de Mathurine Charnal, tous deux nés et domiciliés dans cette paroisse, après trois proclamations faites sans opposition, les 21 et 28 janvier et le 2 février. Présents au mariage : Jean Henry, père de l'épouse, qui a déclaré ne pas savoir signer ; Jean Ruault, père de l'époux ; Jacques Gernigon, Pierre Bunel et François Henry. Les époux ont déclaré ne pas savoir signer. Jean Ruault. Jacques Gernigon. Pierre Bunel. Fransia Hanri. J. Fleury, prêtre.",
+    "note": "François Henry et Pierre Bunel viennent sans doute de Saint-Pern. Les mêmes signatures sont au bas d'actes de la famille de Guillaume Héry, le demi-frère probable de Jean : François est son fils, Pierre est son gendre. L'acte ne dit pas ce qu'ils sont pour la mariée.",
+    "mots": [
+      { "cadre": [238, 158, 196, 56], "mot": "anne henry", "explication": "La mariée. Elle a 19 ans." },
+      {
+        "cadre": [184, 368, 948, 64],
+        "mot": "jean henry pere de l'epouse",
+        "explication": "Son père, « qui a declaré ne savoir signer »."
+      },
+      { "cadre": [762, 508, 300, 66], "mot": "pierre bunel", "explication": "Sa signature." },
+      { "cadre": [108, 572, 452, 90], "mot": "fransia hanri", "explication": "La signature de François Henry." }
+    ],
+    "motDepart": 3,
+    "comparaison": {
+      "morceaux": [
+        { "document": "1787", "cadre": [108, 572, 452, 90], "legende": "1787, à Landujan" },
+        { "image": "mots/francois-henry-1791.webp", "largeur": 600, "hauteur": 120, "legende": "1791, à Plouasne" },
+        { "document": "1787", "cadre": [762, 508, 300, 66], "legende": "1787, à Landujan" },
+        { "image": "mots/pierre-bunel-1803.webp", "largeur": 600, "hauteur": 190, "legende": "1803, à Plouasne" }
+      ],
+      "legende": "François Henry, puis Pierre Bunel. En 1791, François signe au remariage de son oncle. En 1803, Pierre signe à la noce de sa belle-sœur."
+    },
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 24, vue 4, page de droite",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 24",
+      "vue": "4",
+      "page": "droite",
+      "rang": 2,
+      "fichier": "FRAD35_80_10NUM_35143_00024_0004",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297397&idfic=339553&ref=297397&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1788",
+    "genre": "acte",
+    "annee": 1788,
+    "date": "31 janvier 1788",
+    "titre": "Marie épouse François Quelavoine",
+    "lieu": "landujan",
+    "personnes": ["marie-henry-1761", "jean-hery-1721", "perrine-le-sage-1716", "jean-henry-1750"],
+    "image": { "fichier": "actes/1788.webp", "largeur": 1178, "hauteur": 650 },
+    "vignette": "vignettes/1788.webp",
+    "texte": "J'ai ce Jour 31e Janvier 1788 administré La benediction nuptiale a francois quelavoine fils majeur de francois Et de feüe Julienne Basouge orig. Et Dom. de cette psse Et à Marie henri fille majeure de Jan Et de feüe perrinne Le Sage orig. Et Dom. de cette psse, après Les trois proclamations de Leur Mariage faites Canoniquement Et sans opposition venüe a notre Connoissance Et ce En presence de Jean henri pere de L'epouse, de francois quelavoine pere de L'epoux, de Mathurin quelavoine, de Jan henry fils Et de plusieurs autres qui n'ont signé, ont signé ceux qui Le Sçavent. jan henry. jan faisant. C. M. fleury Rr",
+    "aujourdhui": "Ce 31 janvier 1788, j'ai donné la bénédiction nuptiale à François Quelavoine, fils majeur de François et de feue Julienne Basouge, et à Marie Henry, fille majeure de Jean et de feue Perrine Le Sage, tous deux nés et domiciliés dans cette paroisse, après trois proclamations sans opposition, en présence de Jean Henry, père de l'épouse, de François Quelavoine, père de l'époux, de Mathurin Quelavoine, de Jean Henry fils et de plusieurs autres. Ceux qui savent signer ont signé. Jean Henry. Jean Faisant. C. M. Fleury, recteur.",
+    "note": "Marie est la dernière retrouvée des douze enfants de Jean Héry. En 1816, son acte de décès appelle sa mère « Mathurine Le Sage », un mélange des deux épouses de Jean. Celui-ci tranche : c'est Perrine.",
+    "mots": [
+      { "cadre": [238, 80, 268, 62], "mot": "francois quelavoine", "explication": "Le marié." },
+      {
+        "cadre": [742, 114, 395, 60],
+        "mot": "Marie henri fille majeure",
+        "explication": "La mariée. Elle a plus de 25 ans."
+      },
+      { "cadre": [288, 203, 400, 62], "mot": "feüe perrinne Le Sage", "explication": "Sa mère, déjà morte." },
+      { "cadre": [543, 464, 232, 62], "mot": "jan henry", "explication": "La signature de son frère Jean." }
+    ],
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 25, vue 5, page de gauche",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 25",
+      "vue": "5",
+      "page": "gauche",
+      "rang": 2,
+      "fichier": "FRAD35_80_10NUM_35143_00025_0005",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297398&idfic=339554&ref=297398&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1799",
+    "genre": "acte",
+    "annee": 1799,
+    "date": "17 août 1799",
+    "titre": "Deux fils signent",
+    "lieu": "gaufetiere",
+    "personnes": ["jean-hery-1721", "jean-henry-1750", "olivier-pierre-henry-1777"],
+    "image": { "fichier": "actes/1799.webp", "largeur": 1100, "hauteur": 405 },
+    "vignette": "vignettes/1799.webp",
+    "texte": "… Le même jour, mois et an que devant.\nollivier hanri\tjan hanry",
+    "aujourdhui": "Deux fils déclarent la mort de leur père, Jean Héry, survenue deux jours plus tôt à la Gaufetière. Ils signent.",
+    "note": "Jean a 49 ans. Olivier en a 22, même si l'acte lui en donne 24. Ils sont demi-frères. L'un écrit « hanry », l'autre « hanri ». Jean signait déjà ainsi [[document:1768|en 1768]].",
+    "mots": [
+      {
+        "cadre": [280, 150, 680, 110],
+        "mot": "ollivier hanri",
+        "explication": "Olivier, fils de Jean Héry et de Mathurine Charnal."
+      },
+      {
+        "cadre": [60, 280, 420, 115],
+        "mot": "jan hanry",
+        "explication": "Jean, l’ancêtre direct, fils de Perrine Le Sage."
+      }
+    ],
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 296, vue 8",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 296",
+      "vue": "8"
+    }
+  },
+  {
+    "id": "1813",
+    "genre": "acte",
+    "annee": 1813,
+    "date": "16 février 1813",
+    "titre": "Le mariage de l’orpheline",
+    "lieu": "irodouer",
+    "personnes": [
+      "jean-francois-henry-1782",
+      "marie-julienne-rosty-1795",
+      "jean-henry-1750",
+      "anne-guerro-1753",
+      "mathurin-rosty-d1802",
+      "julienne-dinge-1759"
+    ],
+    "image": { "fichier": "actes/1813.webp", "largeur": 1400, "hauteur": 2113 },
+    "vignette": "vignettes/1813.webp",
+    "texte": "L'an mil huit cents treize le seize fevrier, a onze heures du matin pardevant nous Mathurin Tostivint adjoint … sont comparus jean henry laboureur demeurant a la gauffettiere en Landujan agé de trente ans … fils legitime de jean henry & D'anne guerro ses pere & mere ci present & consentants … Et Marie jullienne Rosty, agée de seize ans quatre mois, née a Miniac le Cinq vendemiaire an quatre, fille mineure de feus mathurin Rosty décédé au vieu four en jrodouer le vingt deux Brumaire an onze, et de jullienne Dingé décédée audit lieu le vingt neuf mars mil huit cents onze … demeurante laditte Marie jullienne Rosty au lieu d'uperon en cette commune; laquelle attendu sa minorité nous a représenté l'acte du conseil de sa famille par lequel ils ont declaré consentir audit mariage … Declarons au nom de la loi que Jean henry & Marie jullienne Rosty sont unis par le mariage …",
+    "aujourdhui": "Le 16 février 1813, à onze heures du matin, devant Mathurin Tostivint, adjoint au maire d'Irodouër, se présentent Jean Henry, laboureur à la Gaufetière, 30 ans, avec ses père et mère, et Marie Julienne Rosty, mineure, née à Miniac. Son père est mort au Vieux Four en 1802, sa mère au même endroit en 1811. Elle vit au Perron. Comme elle est mineure, elle présente l'accord de son conseil de famille. Au nom de la loi, ils sont unis par le mariage.",
+    "note": "L'acte donne « seize ans quatre mois » à la mariée. Elle est née le 27 septembre 1795 : elle a donc 17 ans. Le marié non plus n'est pas né le 22 août 1782, mais le 20. Et cherchez les Mathurin : il y en a cinq.",
+    "mots": [
+      {
+        "cadre": [120, 30, 850, 62],
+        "mot": "treize le seize fevrier",
+        "explication": "Le mariage est civil. Depuis 1792, c’est la mairie qui tient les registres."
+      },
+      {
+        "cadre": [70, 208, 740, 54],
+        "mot": "laboureur demeurant a la gauffettiere",
+        "explication": "En principe, un laboureur a sa charrue et ses bêtes. Un journalier, non."
+      },
+      {
+        "cadre": [30, 282, 830, 52],
+        "mot": "le vingt deux aout … quatre vingt deux",
+        "explication": "Petite erreur : son baptême dit le 20 août."
+      },
+      {
+        "cadre": [385, 368, 955, 60],
+        "mot": "Marie jullienne Rosty, agée de seize ans",
+        "explication": "L’acte se trompe d’un an : elle en a 17."
+      },
+      {
+        "cadre": [590, 452, 430, 50],
+        "mot": "au vieu four en jrodouer",
+        "explication": "Le Vieux Four, où ses deux parents sont morts."
+      },
+      {
+        "cadre": [300, 676, 560, 60],
+        "mot": "conseil de sa famille",
+        "explication": "Sans parents, une mineure a besoin de l’accord d’un conseil de famille."
+      },
+      {
+        "cadre": [800, 1402, 290, 48],
+        "mot": "code napoleon",
+        "explication": "On lit aux mariés un chapitre du code civil de 1804."
+      },
+      {
+        "cadre": [25, 1606, 1190, 76],
+        "mot": "sont unis par le mariage",
+        "explication": "Mariés, au nom de la loi."
+      },
+      {
+        "cadre": [640, 1702, 480, 54],
+        "mot": "Mathurin Champalaune",
+        "explication": "Cousin de la mariée, 24 ans. Un des cinq Mathurin."
+      }
+    ],
+    "page": { "fichier": "pages/1813.webp", "largeur": 1289, "hauteur": 850 },
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35135 444, vue 8",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35135 444",
+      "vue": "8",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/ark:/49933/thtsqv9s60wj/70867/8"
+    }
+  },
+  {
+    "id": "1813s",
+    "genre": "acte",
+    "annee": 1813,
+    "date": "16 février 1813",
+    "titre": "Marie Rosty signe",
+    "lieu": "irodouer",
+    "personnes": ["jean-francois-henry-1782", "marie-julienne-rosty-1795"],
+    "image": { "fichier": "actes/1813s.webp", "largeur": 900, "hauteur": 180 },
+    "vignette": "vignettes/1813s.webp",
+    "texte": "jan hanry\tMarie rosty\nmathurin genigon\nmathurin champalaune",
+    "aujourdhui": "Les signatures du mariage : Jean Henry, Marie Rosty, Mathurin Gernigon et Mathurin Champalaune.",
+    "note": "La mariée a 17 ans et une écriture sûre. « jan hanry » n'est sans doute pas le marié, qui dira en 1853 ne pas savoir signer. C'est son père : la main est la même qu'en 1799.",
+    "mots": [
+      {
+        "cadre": [48, 44, 335, 58],
+        "mot": "jan hanry",
+        "explication": "Sans doute Jean, le père du marié. Il a 62 ans."
+      },
+      { "cadre": [372, 42, 440, 72], "mot": "Marie rosty", "explication": "Marie Julienne Rosty, 17 ans." },
+      { "cadre": [35, 92, 470, 44], "mot": "mathurin genigon", "explication": "Un témoin de 24 ans." }
+    ],
+    "comparaison": {
+      "morceaux": [
+        { "document": "1799", "cadre": [50, 275, 450, 125], "legende": "1799" },
+        { "document": "1813s", "cadre": [48, 40, 345, 62], "legende": "1813" }
+      ],
+      "legende": "Quatorze ans d'écart, et la même main."
+    },
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35135 444, vue 8",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35135 444",
+      "vue": "8",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/ark:/49933/thtsqv9s60wj/70867/8"
+    }
+  },
+  {
+    "id": "1815",
+    "genre": "acte",
+    "annee": 1815,
+    "date": "18 juillet 1815",
+    "titre": "Jean Marie, né la veille",
+    "lieu": "champ-au-merle",
+    "personnes": ["jean-marie-henry-1815", "jean-francois-henry-1782", "marie-julienne-rosty-1795"],
+    "image": { "fichier": "actes/1815.webp", "largeur": 1316, "hauteur": 786 },
+    "vignette": "vignettes/1815.webp",
+    "texte": "an mil huit cent quinze, le dixhuit juillet, devant joseph marie Tostivint maire de Landujan Canton de Montauban, arrondissement de Montfort, departement d'ille et vilaine fut présent jan henri laboureur, demeurant au champ aumelle en Landujan, Lequel nous a présenté un enfant, du sexe masculin, né le jour d'hyer, de lui declarant et de Marie Roty son epouse, auquel il a declaré donner les prénoms de jan Marie. les dittes declaration et présentation, faites en présence de jan alix Marguillier, et pierre guillard Maréchal, demeurant au Bourg de Cette commune, et ne signent.",
+    "aujourdhui": "Le 18 juillet 1815, devant Joseph Marie Tostivint, maire de Landujan, se présente Jean Henri, laboureur au Champ-au-Merle. Il présente un garçon né la veille, de lui et de Marie Rosty son épouse, et l'appelle Jean Marie. Les témoins sont Jean Alix, marguillier, et Pierre Guillard, maréchal, tous deux du bourg. Ils ne signent pas.",
+    "note": "C'est l'une des premières naissances notées après huit semaines de silence. Entre le 24 mai et le 18 juillet 1815, le registre ne contient rien.",
+    "mots": [
+      { "cadre": [20, 50, 125, 245], "mot": "jan Marie henry", "explication": "Le nom de l'enfant, dans la marge." },
+      { "cadre": [175, 300, 720, 80], "mot": "jan henri laboureur", "explication": "Le père. C'est Jean François." },
+      {
+        "cadre": [880, 280, 430, 80],
+        "mot": "demeurant au champ aumelle",
+        "explication": "Le Champ-au-Merle. La famille y vit donc onze ans avant la naissance de Pierre."
+      },
+      {
+        "cadre": [190, 515, 600, 65],
+        "mot": "Marie Roty son epouse",
+        "explication": "Marie Julienne Rosty, 19 ans."
+      }
+    ],
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 432, vue 13, page de droite, 2e acte",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 432",
+      "vue": "13",
+      "page": "droite",
+      "rang": 2,
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297805&idfic=339961&ref=297805&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1816d",
+    "genre": "acte",
+    "annee": 1816,
+    "date": "5 novembre 1816",
+    "titre": "La mort d'Anne",
+    "lieu": "landujan",
+    "personnes": ["anne-henry-1768", "jean-hery-1721", "mathurine-charnal"],
+    "image": { "fichier": "actes/1816d.webp", "largeur": 1320, "hauteur": 636 },
+    "vignette": "vignettes/1816d.webp",
+    "texte": "Lan mil huit cent saize Le cinquieme jour du mois de Novembre devent Mathurin joly Maire de Landujan cantons de montauban … a comparu Laurent Thomas cultivateur demeurent a La ville quebairy en Landujan voisin de La deffeunte et pierre Ruault baux frere de La deffeunte Les quel Nous ont declaré que anne heanry fille de jean hanry et de Mathurine charnal agée denviront quarante huit ans, est decedée Le jour Dhiere auchalonge dans sa demeure et domicille au dit Lieu du chalonge en Landujan en presence des denomé si dessue et Nont signe",
+    "aujourdhui": "Le 5 novembre 1816, devant Mathurin Joly, maire de Landujan, se présentent Laurent Thomas, cultivateur et voisin de la défunte, et Pierre Ruault, son beau-frère. Ils déclarent qu'Anne Henry, fille de Jean Henry et de Mathurine Charnal, âgée d'environ 48 ans, est morte la veille au Chalonge, dans sa maison. Ils n'ont pas signé.",
+    "note": "Anne est née [[document:1768|en janvier 1768]] : l'âge est juste. Elle meurt pendant l'automne où Landujan enterre une centaine de personnes. Le nom du hameau du voisin et celui du beau-frère sont des lectures probables. Pierre Ruault est aussi le nom de [[document:1787|son mari]].",
+    "mots": [
+      { "cadre": [5, 45, 110, 145], "mot": "Decés d'anne hanry", "explication": "Dans la marge." },
+      {
+        "cadre": [155, 365, 890, 65],
+        "mot": "anne heanry fille de jean hanry et de Mathurine charnal",
+        "explication": "Ses parents : Jean Héry et sa seconde femme."
+      },
+      {
+        "cadre": [155, 420, 440, 55],
+        "mot": "quarante huit ans",
+        "explication": "Son âge exact : elle est née le 26 janvier 1768."
+      },
+      {
+        "cadre": [1060, 430, 225, 55],
+        "mot": "auchalonge",
+        "explication": "Le Chalonge. On n'a pas encore retrouvé ce hameau."
+      }
+    ],
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 433, vue 25, page de gauche",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 433",
+      "vue": "25",
+      "page": "gauche",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297806&idfic=339962&ref=297806&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1816",
+    "genre": "acte",
+    "annee": 1816,
+    "date": "10 décembre 1816",
+    "titre": "Marie naît après l'épidémie",
+    "lieu": "champ-au-merle",
+    "personnes": ["marie-henry-1816", "jean-francois-henry-1782", "marie-julienne-rosty-1795"],
+    "image": { "fichier": "actes/1816.webp", "largeur": 1320, "hauteur": 582 },
+    "vignette": "vignettes/1816.webp",
+    "texte": "Lan mil huit cent saize Le dixieme jour du mois de Decembre devent Mathurin joly Maire de Landujan cantons de Montauban … a comparu jean hanry cultivateur demeurent au champ au Mêle en Landujan Le quels Nous a presenté un enfant du sexe feminin Neé dhiere de Lui declarent et de Marie Rosty son epouse en Legitime Mariage au quelle ils a declaré donner Les prénoms de Marie hanry Les dittes declarations et presentation faitte en presence de Mathurin perrotin parain de Lanfant demeurent a La Lande de bouvet en Landujan et Rose saget Maraine de Lanfant et de jean alix Marguillier demeurent au Bourg de Landujan Les tous Majeur dage et Nont signé",
+    "aujourdhui": "Le 10 décembre 1816, devant Mathurin Joly, maire de Landujan, se présente Jean Henry, cultivateur au Champ-au-Merle. Il présente une fille née la veille, de lui et de Marie Rosty son épouse, et l'appelle Marie. Sont là Mathurin Perrotin, le parrain, de la Lande de Bouvet, Rose Saget, la marraine, et Jean Alix, marguillier. Ils n'ont pas signé.",
+    "note": "Le registre vient d'aligner une centaine de décès. Le nom de la marraine est une lecture probable.",
+    "mots": [
+      {
+        "cadre": [215, 125, 1090, 65],
+        "mot": "jean hanry cultivateur demeurent au champ au Mêle",
+        "explication": "Jean François, au Champ-au-Merle."
+      },
+      {
+        "cadre": [105, 205, 515, 60],
+        "mot": "Marie Rosty son epouse",
+        "explication": "Marie Julienne. Cette fois, le « s » est là."
+      },
+      { "cadre": [545, 265, 190, 50], "mot": "Marie hanry", "explication": "Le nom de l'enfant." },
+      {
+        "cadre": [375, 320, 430, 55],
+        "mot": "Mathurin perrotin parain",
+        "explication": "Le parrain vient à la mairie, comme au baptême."
+      }
+    ],
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 433, vue 30, page de gauche, 3e acte",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 433",
+      "vue": "30",
+      "page": "gauche",
+      "rang": 3,
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297806&idfic=339962&ref=297806&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1816t",
+    "genre": "acte",
+    "annee": 1816,
+    "date": "octobre et novembre 1816",
+    "titre": "La table des morts de 1816",
+    "lieu": "landujan",
+    "personnes": ["anne-henry-1768"],
+    "image": { "fichier": "actes/1816t.webp", "largeur": 550, "hauteur": 738 },
+    "vignette": "vignettes/1816t.webp",
+    "texte": "ferré Marie 21 8bre – frabot Mathurin 23 8bre – fillau Mathurin 24 8bre – frabot pierre 24 8bre … gautier augustin 19 8bre … guillard perrine 24 8bre … hanry anne 5 9bre – hanry Marie 26 9bre … Lefeuvres cecille 28 8bre – Lesage jean 19 8bre …",
+    "aujourdhui": "Marie Ferré, 21 octobre. Mathurin Frabot, 23 octobre. Mathurin Fillau, 24 octobre. Pierre Frabot, 24 octobre … Augustin Gautier, 19 octobre … Perrine Guillard, 24 octobre … Anne Henry, 5 novembre. Marie Henry, 26 novembre … Cécile Lefeuvre, 28 octobre. Jean Lesage, 19 octobre …",
+    "note": "Une page sur trois. En fin d'année, le maire range les morts par ordre alphabétique. On en compte 101, dont environ 60 en octobre et 28 en novembre. L'année suivante, il y en a 13.",
+    "mots": [
+      {
+        "cadre": [45, 126, 370, 30],
+        "mot": "frabot Mathurin 23 8bre",
+        "explication": "« 8bre » veut dire octobre. Son père vient encore le lendemain, pour Pierre."
+      },
+      {
+        "cadre": [57, 595, 360, 28],
+        "mot": "hanry anne 5 9bre",
+        "explication": "Anne, la fille de Jean Héry. « 9bre » veut dire novembre."
+      },
+      {
+        "cadre": [57, 618, 360, 28],
+        "mot": "hanry Marie 26 9bre",
+        "explication": "Marie, femme d'un couvreur en paille. Ses parents sont Jean Henry et une Mathurine Le Sage : son lien avec la famille reste à trouver."
+      }
+    ],
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 433, vue 32",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 433",
+      "vue": "32",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297806&idfic=339962&ref=297806&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1819",
+    "genre": "acte",
+    "annee": 1819,
+    "date": "9 janvier 1819",
+    "titre": "Jean Baptiste, dix-neuf jours",
+    "lieu": "champ-au-merle",
+    "personnes": ["jean-baptiste-henry-1818", "jean-francois-henry-1782", "marie-julienne-rosty-1795"],
+    "image": { "fichier": "actes/1819.webp", "largeur": 1320, "hauteur": 820 },
+    "vignette": "vignettes/1819.webp",
+    "texte": "N° 3 Décès de jean Baptiste haury. L'an mil huit cent dix neuf Le neuf du mois de janvier devant moi julien Thomas adjoint … Sont comparus jean haury Laboureur agée de trente six ans & pierre biard Laboureur âgé de cinquante six ans demeurant tous deux au champ au mel En cette Commune Les quels m'ont declaré que jean Baptiste haury agé de dineuf jours, né a Landujan fils de jean haury declarant & de marie Rosty est decedeé d'hier huit janvier Environ les six heurs du soir",
+    "aujourdhui": "N° 3, décès de Jean Baptiste Henry. Le 9 janvier 1819, devant Julien Thomas, adjoint, se présentent Jean Henry, laboureur, 36 ans, et Pierre Biard, laboureur, 56 ans, tous deux du Champ-au-Merle. Ils déclarent que Jean Baptiste Henry, âgé de dix-neuf jours, né à Landujan, fils de Jean Henry et de Marie Rosty, est mort la veille, 8 janvier, vers six heures du soir.",
+    "note": "C'est le père lui-même qui vient déclarer la mort de son fils. Le nom du voisin est une lecture probable.",
+    "mots": [
+      {
+        "cadre": [210, 300, 820, 70],
+        "mot": "jean haury Laboureur agée de trente six ans",
+        "explication": "Le père, Jean François."
+      },
+      { "cadre": [890, 340, 425, 75], "mot": "au champ au mel", "explication": "Le Champ-au-Merle, encore." },
+      {
+        "cadre": [145, 495, 350, 65],
+        "mot": "agé de dineuf jours",
+        "explication": "Il était né vers le 20 décembre 1818."
+      },
+      { "cadre": [245, 615, 300, 65], "mot": "six heurs du soir", "explication": "L'acte note l'heure." }
+    ],
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 436, vue 3, page de gauche, acte 3",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 436",
+      "vue": "3",
+      "page": "gauche",
+      "acte": "3",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297809&idfic=339965&ref=297809&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1826",
+    "genre": "acte",
+    "annee": 1826,
+    "date": "8 août 1826",
+    "titre": "Pierre, du Champ-au-Merle",
+    "lieu": "champ-au-merle",
+    "personnes": ["pierre-henry-1826", "jean-francois-henry-1782", "marie-julienne-rosty-1795"],
+    "image": { "fichier": "actes/1826.webp", "largeur": 900, "hauteur": 498 },
+    "vignette": "vignettes/1826.webp",
+    "texte": "N° 30 naissance de pierre henry. L'an mil huit cent vingt six le huit aoust à dix heures du matin devant moi julien thomas maire … de la commune de Landujan arrondissement de montfort … furent present jean henry laboureur agé de quarante ans demeurant au champ aumerle en cette commune lequel nous a présenté un enfant du sexe masculin né du jour d'hier de lui déclarant et de marie Roty son epouse … pierre … en presence de jean alix marguillier et de pierre g… aubergiste … ont declaré ne savoir signer",
+    "aujourdhui": "N° 30, naissance de Pierre Henry. Le 8 août 1826, à dix heures du matin, devant Julien Thomas, maire de Landujan, se présente Jean Henry, laboureur, 40 ans, demeurant au Champ-au-Merle. Il présente un garçon né la veille, de lui et de Marie Rosty son épouse, et l'appelle Pierre, en présence de Jean Alix, marguillier, et de Pierre G…, aubergiste.",
+    "note": "On apportait le bébé à la mairie pour le montrer au maire. L'acte donne 40 ans au père. Il en a presque 44.",
+    "mots": [
+      {
+        "cadre": [5, 90, 140, 140],
+        "mot": "naissance de pierre henry",
+        "explication": "Dans la marge, le numéro de l’acte et le nom."
+      },
+      {
+        "cadre": [285, 165, 250, 30],
+        "mot": "jean henry laboureur",
+        "explication": "Le père. C’est Jean François, le bébé de 1782."
+      },
+      { "cadre": [175, 200, 190, 35], "mot": "champ aumerle", "explication": "Le Champ-au-Merle." },
+      {
+        "cadre": [215, 270, 330, 40],
+        "mot": "marie Roty son epouse",
+        "explication": "Marie Julienne Rosty. Le « s » a sauté."
+      }
+    ],
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 443, vue 9, acte 30",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 443",
+      "vue": "9",
+      "acte": "30"
+    }
+  },
+  {
+    "id": "1835",
+    "genre": "acte",
+    "annee": 1835,
+    "date": "1835",
+    "titre": "L'Aubriais sur le premier plan",
+    "lieu": "aubriais",
+    "image": { "fichier": "actes/1835.webp", "largeur": 1148, "hauteur": 915 },
+    "vignette": "vignettes/1835.webp",
+    "note": "C'est le premier plan précis de la ferme, dressé pour l'impôt. Une cour, des bâtiments en rose sur deux côtés, un petit bâti à l'angle. L'année suivante, le registre donne les 14 hectares à Eugène Ferron, propriétaire à Saint-Samson, dans les Côtes-du-Nord.",
+    "mots": [
+      {
+        "cadre": [545, 235, 590, 170],
+        "mot": "La ferme de Laubriais",
+        "explication": "Le nom, écrit en travers des champs."
+      },
+      {
+        "cadre": [478, 408, 158, 160],
+        "mot": "967",
+        "explication": "« Laubriais, maison et cour ». La maison a trois ouvertures en 1836."
+      },
+      { "cadre": [430, 170, 245, 325], "mot": "965 et 966", "explication": "Le grand jardin et le petit jardin." },
+      {
+        "cadre": [625, 495, 235, 178],
+        "mot": "968",
+        "explication": "« Vagues de Laubriais (douves et mares) », en pâture. Des douves peuvent être de simples fossés."
+      },
+      {
+        "cadre": [525, 570, 623, 245],
+        "mot": "La gr[ande avenue]",
+        "explication": "La grande avenue du château du Plessis-Botherel. La suite du nom est hors de l'image."
+      }
+    ],
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, cadastre de Landujan, 3 P 5372, section B, 2e feuille ; noms des parcelles : 3 P 1311, vue 148",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "3 P 5372",
+      "vue": "1",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=168222&idfic=203195&ref=168222&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1853",
+    "genre": "acte",
+    "annee": 1853,
+    "date": "17 octobre 1853",
+    "titre": "Pierre et Marguerite",
+    "lieu": "chapelle-du-lou",
+    "personnes": ["pierre-henry-1826", "marguerite-gernigon-1827"],
+    "image": { "fichier": "actes/1853.webp", "largeur": 1000, "hauteur": 99 },
+    "vignette": "vignettes/1853.webp",
+    "texte": "… que Pierre Henry et Marguerite Gernigon sont unis par le mariage",
+    "aujourdhui": "… que Pierre Henry et Marguerite Gernigon sont unis par le mariage.",
+    "note": "Le nom s'écrit maintenant Henry à chaque fois. Les secrétaires de mairie ont fixé l'orthographe.",
+    "mots": [
+      {
+        "cadre": [620, 18, 375, 46],
+        "mot": "Pierre Henry et Marguerite",
+        "explication": "Les mariés : il a 27 ans, elle en a 26."
+      },
+      { "cadre": [5, 56, 425, 42], "mot": "sont unis par le mariage", "explication": "La formule du maire." }
+    ],
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35060 288, vues 3 et 4, acte 5",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35060 288",
+      "vue": "3 et 4",
+      "acte": "5"
+    }
+  },
+  {
+    "id": "1863",
+    "genre": "acte",
+    "annee": 1863,
+    "date": "30 mai 1863",
+    "titre": "Né à la Ville Péan",
+    "lieu": "ville-pean",
+    "personnes": ["francois-marie-henry-1863", "pierre-henry-1826", "marguerite-gernigon-1827"],
+    "image": { "fichier": "actes/1863.webp", "largeur": 1100, "hauteur": 297 },
+    "vignette": "vignettes/1863.webp",
+    "texte": "… Henry Pierre âgé de trente six ans cultivateur … né hier matin à six heures et demie de lui déclarant en sa maison à la Ville Péan et de marguerite Gernigon son épouse agée de trente cinq ans …",
+    "aujourdhui": "… Pierre Henry, 36 ans, cultivateur, présente un enfant né hier matin à six heures et demie, de lui, en sa maison à la Ville Péan, et de Marguerite Gernigon, son épouse, 35 ans …",
+    "note": "La Ville Péan est à 130 mètres du Vieux Four, où les grands-parents Rosty de Pierre sont morts. Hasard, ou maison restée dans la famille ? À vérifier.",
+    "mots": [
+      { "cadre": [10, 30, 180, 180], "mot": "La marge", "explication": "Le nom du bébé : François Marie." },
+      {
+        "cadre": [590, 120, 480, 40],
+        "mot": "Pierre âgé de trente six ans",
+        "explication": "Le père, né au Champ-au-Merle."
+      },
+      {
+        "cadre": [880, 185, 200, 45],
+        "mot": "la Ville Péan",
+        "explication": "Lecture probable. La carte de l’époque montre ce hameau à côté du Vieux Four."
+      },
+      { "cadre": [185, 245, 380, 40], "mot": "marguerite Gernigon", "explication": "La mère." }
+    ],
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35135 388, vue 6, acte 32",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35135 388",
+      "vue": "6",
+      "acte": "32"
+    }
+  },
+  {
+    "id": "1880",
+    "genre": "acte",
+    "annee": 1880,
+    "date": "classe 1880",
+    "titre": "Jean Marie François tire le n° 9",
+    "lieu": "becherel",
+    "personnes": ["jean-marie-francois-henry-1860", "pierre-henry-1826", "marguerite-gernigon-1827"],
+    "image": { "fichier": "actes/1880.webp", "largeur": 1435, "hauteur": 840 },
+    "vignette": "vignettes/1880.webp",
+    "texte": "Henry Jean Marie François. Né le 4 Février 1860, à la Chapelle-du-Lou, canton de Montauban … résidant à Irodouër … profession de Cultivateur, fils de Pierre et de Gernigon, Marguerite … N° 9 de tirage dans le canton de Bécherel. Propre au Service. Cheveux et sourcils chatains, yeux roux, front ordinaire, nez petit, bouche moyenne, menton rond, visage ovale. Taille : 1 m. 55 … Parti le 14 novembre 1881 pour le 5e Régiment d'Infanterie … soldat de 1re classe le 17 juin 1885. Certificat de bonne conduite accordé … Envoyé le 24 septembre 1885 en congé",
+    "aujourdhui": "Jean Marie François Henry, né le 4 février 1860 à La Chapelle-du-Lou, cultivateur à Irodouër, fils de Pierre et de Marguerite Gernigon. Il a tiré le n° 9 dans le canton de Bécherel. Bon pour le service. Cheveux châtains, yeux roux, petit nez, menton rond, visage ovale, 1 m 55. Il part le 14 novembre 1881 au 5e régiment d'infanterie, passe soldat de première classe en juin 1885, et rentre le 24 septembre 1885.",
+    "note": "À vingt ans, chaque garçon tirait un numéro au canton. Un petit numéro voulait dire un long service : ici, presque quatre ans.",
+    "mots": [
+      {
+        "cadre": [30, 535, 720, 60],
+        "mot": "N° 9",
+        "explication": "Son numéro. Celui de son frère Julien sera le 67."
+      },
+      { "cadre": [35, 655, 560, 70], "mot": "Propre au Service", "explication": "Il partira." },
+      { "cadre": [915, 255, 495, 140], "mot": "yeux roux, 1 m. 55", "explication": "Son portrait en mots." },
+      {
+        "cadre": [30, 415, 870, 45],
+        "mot": "fils de Pierre et de Gernigon, Marguerite",
+        "explication": "Ses parents."
+      }
+    ],
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 1 R 1593, vue 249, matricule 747",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "1 R 1593",
+      "vue": "249",
+      "matricule": "747",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=573006&idfic=836092&ref=573006&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1882",
+    "genre": "acte",
+    "annee": 1882,
+    "date": "classe 1882",
+    "titre": "Julien reste à la ferme",
+    "lieu": "becherel",
+    "personnes": ["julien-henry-1862", "pierre-henry-1826", "marguerite-gernigon-1827"],
+    "image": { "fichier": "actes/1882.webp", "largeur": 1509, "hauteur": 812 },
+    "vignette": "vignettes/1882.webp",
+    "texte": "Henry Julien Marie. Né le 11 avril 1862, à Irodouër, canton de Bécherel … profession de Cultivateur, fils de Pierre et de Gernigon, Marguerite … N° 67 de tirage dans le canton de Bécherel. Dispensé en vertu de l'art. 17 de la loi du 27 Juillet 1872 Comme frère d'un militaire sous les drapeaux. Cheveux et sourcils châtains, yeux roux … Taille : 1 m. 61 … Décédé le 23 octobre 1900, à Rennes.",
+    "aujourdhui": "Julien Marie Henry, né le 11 avril 1862 à Irodouër, cultivateur, fils de Pierre et de Marguerite Gernigon. Il a tiré le n° 67 dans le canton de Bécherel. Il est dispensé par la loi du 27 juillet 1872, parce qu'il a un frère sous les drapeaux. Cheveux châtains, yeux roux, 1 m 61. Il meurt à Rennes le 23 octobre 1900.",
+    "note": "Le frère sous les drapeaux, c'est Jean Marie François, parti en novembre 1881. Le grand trait barre la fiche d'un soldat mort.",
+    "mots": [
+      {
+        "cadre": [170, 635, 860, 85],
+        "mot": "Comme frère d'un militaire sous les drapeaux",
+        "explication": "Un fils à la caserne, l'autre à la ferme."
+      },
+      { "cadre": [170, 465, 680, 85], "mot": "N° 67", "explication": "Son numéro." },
+      { "cadre": [260, 225, 350, 55], "mot": "11 avril 1862", "explication": "Sa date de naissance." },
+      {
+        "cadre": [1025, 225, 480, 130],
+        "mot": "yeux roux, 1 m. 61",
+        "explication": "Les mêmes yeux que son frère."
+      }
+    ],
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 1 R 1615, vue 134, matricule 132",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "1 R 1615",
+      "vue": "134",
+      "matricule": "132",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=573034&idfic=836148&ref=573034&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1883",
+    "genre": "acte",
+    "annee": 1883,
+    "date": "classe 1883",
+    "titre": "Un portrait en mots",
+    "lieu": "irodouer",
+    "personnes": ["francois-marie-henry-1863", "pierre-henry-1826", "marguerite-gernigon-1827"],
+    "image": { "fichier": "actes/1883.webp", "largeur": 1230, "hauteur": 1945 },
+    "vignette": "vignettes/1883.webp",
+    "texte": "Henry, François Marie, né le 29 mai 1863 à Irodouër … cultivateur, fils de Pierre et de Gernigon Marguerite …\nCheveux et sourcils châtain, yeux noirs, front ordinaire, nez moyen, bouche moyenne, menton rond, visage ovale. Taille : 1 m. 61 cent.\nParti le 27 novembre 1885, pour le 41e Régiment d'Infie comme appelé à l'activité. Arrivé au corps le dit jour … Soldat de 2e classe. N'est pas tenu de justifier d'un certificat de bonne conduite n'ayant pas un an de présence sous les drapeaux.\n11 avril 1893, Miniac. 1er déc. 1896, Plouasne. 15 janvier 05, Landujan.",
+    "aujourdhui": "François Marie Henry, né le 29 mai 1863 à Irodouër, cultivateur, fils de Pierre et de Marguerite Gernigon. Cheveux et sourcils châtains, yeux noirs, front ordinaire, nez et bouche moyens, menton rond, visage ovale. Il mesure 1 m 61. Il part le 27 novembre 1885 au 41e régiment d'infanterie, comme soldat de 2e classe. Il n'a pas besoin de certificat de bonne conduite : il a servi moins d'un an. Il habite ensuite Miniac (avril 1893), Plouasne (décembre 1896), puis Landujan (janvier 1905).",
+    "note": "Il n'y a pas encore de photo de François Marie sur cette page. Mais l'armée l'a décrit vers ses vingt ans, comme tous les garçons de son âge, puis elle a suivi ses adresses jusqu'en 1909. C'est elle qui révèle son retour à Plouasne, la commune des plus anciens Henry.",
+    "mots": [
+      {
+        "cadre": [120, 8, 290, 185],
+        "mot": "Henry François Marie",
+        "explication": "Le fils de Pierre et de Marguerite Gernigon."
+      },
+      {
+        "cadre": [800, 246, 424, 50],
+        "mot": "Cheveux et sourcils châtain",
+        "explication": "Le petit signe de la première ligne veut dire « et » : même couleur pour les deux."
+      },
+      { "cadre": [790, 294, 165, 28], "mot": "yeux noirs", "explication": "Sans doute brun très foncé." },
+      {
+        "cadre": [790, 342, 345, 28],
+        "mot": "menton rond, visage ovale",
+        "explication": "Le front est « ordinaire », le nez et la bouche « moyens »."
+      },
+      {
+        "cadre": [790, 363, 190, 28],
+        "mot": "Taille : 1 m. 61",
+        "explication": "Un mètre soixante et un, mesuré à la toise."
+      },
+      {
+        "cadre": [620, 684, 162, 42],
+        "mot": "2e portion",
+        "explication": "Au tirage au sort, il a eu un bon numéro. Ceux de la première portion partaient pour plus de trois ans."
+      },
+      {
+        "cadre": [92, 788, 700, 60],
+        "mot": "Parti le 27 novembre 1885",
+        "explication": "Au 41e régiment d’infanterie, celui de Rennes."
+      },
+      {
+        "cadre": [90, 1150, 692, 56],
+        "mot": "23 septembre 1886",
+        "explication": "Il rentre chez lui, après dix mois."
+      },
+      {
+        "cadre": [775, 1262, 436, 38],
+        "mot": "1er déc. 1896, Plouasne",
+        "explication": "La commune des plus anciens Henry de l’arbre. Le savait-il ?"
+      },
+      {
+        "cadre": [775, 1298, 436, 42],
+        "mot": "15 janvier 05, Landujan",
+        "explication": "Le retour. François naîtra trois ans plus tard."
+      },
+      {
+        "cadre": [84, 1868, 482, 40],
+        "mot": "Libéré le 1er octobre 1909",
+        "explication": "À 46 ans, il ne doit plus rien à l’armée."
+      }
+    ],
+    "motDepart": 2,
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 1 R 1633, vue 93, matricule 2090",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "1 R 1633",
+      "vue": "93",
+      "matricule": "2090"
+    }
+  },
+  {
+    "id": "1891",
+    "genre": "acte",
+    "annee": 1891,
+    "date": "classe 1891",
+    "titre": "François Lesvier, 1 m 54",
+    "lieu": "landujan",
+    "personnes": ["francois-lesvier-1871", "anna-lesvier-1907"],
+    "image": { "fichier": "actes/1891.webp", "largeur": 1431, "hauteur": 840 },
+    "vignette": "vignettes/1891.webp",
+    "texte": "Lesvier François Marie. Né le 15 Mars 1871, à Landujan, canton de Montauban … profession de laboureur, fils de feu Pierre et de feue Giquelais, Marie … N° 34 de tirage dans le canton de Montauban. Dispensé art. 21 : frère sous les Drapeaux. Cheveux et sourcils bruns, yeux bruns, front ordinaire, nez long, bouche moyenne, menton rond, visage ovale. Taille : 1 m. 54 … Parti le 11 9bre 1893 pour le 25e d'Infanterie … Envoyé en Congé le 25 Septembre 1894",
+    "aujourdhui": "François Marie Lesvier, né le 15 mars 1871 à Landujan, laboureur, fils de Pierre et de Marie Giquelais, tous deux morts. Il a tiré le n° 34 dans le canton de Montauban. Il est dispensé du long service, car il a un frère sous les drapeaux. Cheveux et yeux bruns, nez long, menton rond, visage ovale, 1 m 54. Il part quand même dix mois au 25e régiment d'infanterie, de novembre 1893 à septembre 1894.",
+    "note": "C'est très probablement le père d'Anna : même nom, même commune, même année de naissance qu'au recensement de 1911.",
+    "mots": [
+      { "cadre": [20, 265, 900, 50], "mot": "15 Mars 1871, à Landujan", "explication": "Sa naissance." },
+      {
+        "cadre": [25, 410, 790, 45],
+        "mot": "feu Pierre et feue Giquelais, Marie",
+        "explication": "Ses parents sont déjà morts."
+      },
+      {
+        "cadre": [100, 650, 790, 45],
+        "mot": "frère sous les Drapeaux",
+        "explication": "La même dispense que Julien Henry, neuf ans plus tôt."
+      },
+      { "cadre": [930, 255, 495, 140], "mot": "nez long, 1 m. 54", "explication": "Son portrait en mots." }
+    ],
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 1 R 1753, vue 43, matricule 30",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "1 R 1753",
+      "vue": "43",
+      "matricule": "30",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=573210&idfic=836500&ref=573210&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1895",
+    "genre": "acte",
+    "annee": 1895,
+    "date": "13 février 1895",
+    "titre": "Les secondes noces de François Marie",
+    "lieu": "saint-pern",
+    "personnes": [
+      "francois-marie-henry-1863",
+      "eugenie-lefeuvre-1866",
+      "pierre-henry-1826",
+      "marguerite-gernigon-1827",
+      "isidore-lefeuvre-1830",
+      "agathe-coudray-1832"
+    ],
+    "image": { "fichier": "actes/1895.webp", "largeur": 978, "hauteur": 246 },
+    "vignette": "vignettes/1895.webp",
+    "texte": "1° Henry François-Marie, cultivateur âgé de trente-un ans, né à Irodouër le vingt-neuf mai mil huit cent soixante-trois, domicilié à Miniac-sous-Bécherel, fils de Pierre Henry et de Marguerite Gernigon, cultivateurs, demeurant à Irodouër, ici présents et consentants, veuf de Léonie Buan, décédée à Miniac le vingt-trois …",
+    "aujourdhui": "François Marie Henry, cultivateur, 31 ans, né à Irodouër le 29 mai 1863, vit à Miniac-sous-Bécherel. Il est le fils de Pierre Henry et de Marguerite Gernigon, cultivateurs à Irodouër, présents et d'accord, et veuf de Léonie Buan, morte à Miniac le 23 …",
+    "note": "Tout y est en quelques lignes : sa naissance, ses parents, son métier, sa commune et son premier mariage. Les quatre parents des mariés sont là.",
+    "mots": [
+      { "cadre": [595, 10, 375, 45], "mot": "Henry François-Marie", "explication": "Le marié." },
+      { "cadre": [510, 50, 440, 40], "mot": "né à Irodouër", "explication": "Le 29 mai 1863." },
+      { "cadre": [310, 120, 650, 50], "mot": "Pierre Henry et Marguerite Gernigon", "explication": "Ses parents." },
+      {
+        "cadre": [625, 165, 345, 45],
+        "mot": "ici présents et consentants",
+        "explication": "Pierre a 68 ans, Marguerite 67. Les parents d’Eugénie sont là aussi."
+      }
+    ],
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35307 318, vue 2, acte 1",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35307 318",
+      "vue": "2",
+      "acte": "1"
+    }
+  },
+  {
+    "id": "1908",
+    "genre": "acte",
+    "annee": 1908,
+    "date": "20 juillet 1908",
+    "titre": "La naissance de François",
+    "lieu": "ville-thebault",
+    "personnes": ["francois-henry-1908", "francois-marie-henry-1863"],
+    "image": { "fichier": "actes/1908.webp", "largeur": 900, "hauteur": 244 },
+    "vignette": "vignettes/1908.webp",
+    "texte": "… présent acte que Henry a signé avec nous les autres témoins ayant déclaré ne savoir …\nHenry\tH. de Guéheneuc",
+    "aujourdhui": "… le présent acte, que Henry a signé avec nous, les autres témoins ayant déclaré ne savoir signer. Henry. H. de Guéheneuc.",
+    "note": "Les témoins ne savent pas signer. L'un d'eux a 69 ans : il n'a pas connu l'école obligatoire. François Marie, lui, signe.",
+    "mots": [
+      { "cadre": [5, 72, 545, 50], "mot": "que Henry a signé avec nous", "explication": "Le père signe." },
+      { "cadre": [10, 160, 215, 70], "mot": "Henry", "explication": "La signature de François Marie." },
+      { "cadre": [435, 158, 285, 72], "mot": "H. de Guéheneuc", "explication": "Celui qui a dressé l’acte." }
+    ],
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 535, vue 6, acte 21",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 535",
+      "vue": "6",
+      "acte": "21"
+    }
+  },
+  {
+    "id": "1911",
+    "genre": "acte",
+    "annee": 1911,
+    "date": "1911",
+    "titre": "Cinq à la Ville Thébault",
+    "lieu": "ville-thebault",
+    "personnes": ["francois-marie-henry-1863", "eugenie-lefeuvre-1866", "francois-henry-1908"],
+    "image": { "fichier": "actes/1911.webp", "largeur": 2110, "hauteur": 489 },
+    "vignette": "vignettes/1911.webp",
+    "texte": "Ville Thébault\n1\tHenry Fçois\t1863\tIrodouer\tChef de m.\tLab.\n2\tLefeuvre Eugénie\t1866\tSt Pern\tépouse\n3\tHenry Mary\t1901\tPlouasne\tenfant\n4\tHenry Joseph\t1906\tLandujan\tid\n5\tHenry Fçois\t1908\tid\tid",
+    "aujourdhui": "À la Ville Thébault : 1. François Henry, né en 1863 à Irodouër, chef de ménage, laboureur. 2. Eugénie Lefeuvre, née en 1866 à Saint-Pern, son épouse. 3. Mary Henry, née en 1901 à Plouasne, leur enfant. 4. Joseph Henry, né en 1906 à Landujan, leur enfant. 5. François Henry, né en 1908 à Landujan, leur enfant.",
+    "note": "Hélène, née en 1896, n'est pas sur la liste. À 14 ou 15 ans, beaucoup d'enfants travaillaient déjà dans une autre ferme. Sur la même page du recensement, l'Aubriais est habitée par une autre famille, les Geffrouais, écrits « Geffroy ».",
+    "mots": [
+      {
+        "cadre": [0, 52, 240, 80],
+        "mot": "Thébault",
+        "explication": "La fin de « Ville Thébault ». Le début est écrit dans la marge."
+      },
+      {
+        "cadre": [560, 5, 660, 82],
+        "mot": "Henry Fçois, 1863",
+        "explication": "François Marie. « Fçois » est l’abréviation de François."
+      },
+      {
+        "cadre": [1880, 18, 140, 72],
+        "mot": "Lab.",
+        "explication": "Laboureur. En 1936, on écrira « cultivateur » pour son fils."
+      },
+      {
+        "cadre": [560, 105, 890, 95],
+        "mot": "Lefeuvre Eugénie, 1866",
+        "explication": "Son épouse, née à Saint-Pern."
+      },
+      {
+        "cadre": [560, 205, 910, 92],
+        "mot": "Henry Mary, 1901",
+        "explication": "Née à Plouasne, pendant les années où ses parents y vivaient."
+      },
+      {
+        "cadre": [560, 308, 890, 92],
+        "mot": "Henry Joseph, 1906",
+        "explication": "Né à Landujan, après le retour."
+      },
+      { "cadre": [560, 410, 790, 76], "mot": "Henry Fçois, 1908", "explication": "François. Il a deux ans." }
+    ],
+    "motDepart": 1,
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 11 NUM 35143 16, vue 10",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "11 NUM 35143 16",
+      "vue": "10"
+    }
+  },
+  {
+    "id": "1914",
+    "genre": "acte",
+    "annee": 1914,
+    "date": "août 1914 à novembre 1917",
+    "titre": "La guerre de François Lesvier",
+    "lieu": "landujan",
+    "personnes": ["francois-lesvier-1871", "anna-lesvier-1907"],
+    "image": { "fichier": "actes/1914.webp", "largeur": 800, "hauteur": 440 },
+    "vignette": "vignettes/1914.webp",
+    "texte": "Affecté au 75e Régiment Tal d'Infanterie … Mobilisé … le 2 août 1914 – Renvoyé provisoirement le 29 Août 14. – Rappelé sous les drapeaux le 1r Mars 15 … Passé au 13e Escon du Train le 30 Jier 16 … Detaché le 27 Juin 1917 à l'Atelier de Construction de Rennes. Passé au 50e Artillerie le 1er juillet 1917 … Detaché agricole le 4 Septembre 1917 dans ses foyers. Passé au 41e Infie le 10 nov. 17",
+    "aujourdhui": "Il est affecté au 75e régiment territorial d'infanterie. Mobilisé le 2 août 1914, il est renvoyé chez lui le 29. On le rappelle le 1er mars 1915. Il passe au 13e escadron du train en janvier 1916. Le 27 juin 1917, il est détaché à l'atelier de construction de Rennes. Le 4 septembre 1917, on le renvoie chez lui, comme « détaché agricole ». Il passe sur le papier au 41e d'infanterie en novembre.",
+    "note": "Ces lignes sont écrites sur un papier collé en bas de sa fiche : la place manquait. Elles ne disent pas s'il est allé au front. Il est libéré le 19 décembre 1918. Le mois de janvier 1916 est une lecture probable.",
+    "mots": [
+      {
+        "cadre": [25, 85, 775, 32],
+        "mot": "Mobilisé le 2 août 1914",
+        "explication": "Le premier jour de la mobilisation. Il a 43 ans."
+      },
+      { "cadre": [370, 108, 310, 28], "mot": "1r Mars 15", "explication": "Six mois plus tard, on le rappelle." },
+      {
+        "cadre": [55, 215, 720, 70],
+        "mot": "l'Atelier de Construction de Rennes",
+        "explication": "L'armée y fabrique son matériel."
+      },
+      {
+        "cadre": [50, 335, 640, 45],
+        "mot": "Detaché agricole … dans ses foyers",
+        "explication": "Il rentre à la ferme. Il faut des bras pour les champs."
+      }
+    ],
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 1 R 1753, vue 43, matricule 30, papier collé",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "1 R 1753",
+      "vue": "43",
+      "matricule": "30",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=573210&idfic=836500&ref=573210&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1921",
+    "genre": "acte",
+    "annee": 1921,
+    "date": "1921",
+    "titre": "Anna, domestique à l'Aubriais",
+    "lieu": "aubriais",
+    "personnes": ["anna-lesvier-1907"],
+    "image": { "fichier": "actes/1921.webp", "largeur": 1150, "hauteur": 315 },
+    "vignette": "vignettes/1921.webp",
+    "texte": "Laubriais\n1\tGeffrouais Joseph\t1871\tMédréac\tCh de m\tcultivateur\n2\tBouillet Marie\t1871\tLandujan\tépouse\tNéant\n3\tGeffrouais Marie Louise\t1897\tid\tenfant\tcultiv\n5\tLesvier Anna\t1908\tid\tdomestique\n6\tVincent Joseph\t1902\tid\tid",
+    "aujourdhui": "À l'Aubriais : 1. Joseph Geffrouais, né en 1871 à Médréac, chef de ménage, cultivateur. 2. Marie Bouillet, née en 1871 à Landujan, son épouse, sans profession. 3. Marie Louise Geffrouais, née en 1897 à Landujan, leur enfant, cultivatrice. 5. Anna Lesvier, née en 1908 à Landujan, domestique. 6. Joseph Vincent, né en 1902 à Landujan, domestique.",
+    "note": "C'est très probablement [[personne:anna-lesvier-1907|Anna]], dix ans avant son mariage. La liste la dit née en 1908, son acte de naissance en 1907. Ses parents sont recensés ailleurs dans la commune, sans elle. La seule autre Anna Lesvier de la liste, née en 1911, vit chez les siens.",
+    "mots": [
+      { "cadre": [8, 8, 108, 36], "mot": "Laubriais", "explication": "L'Aubriais, en un mot." },
+      {
+        "cadre": [275, 2, 325, 42],
+        "mot": "Geffrouais Joseph",
+        "explication": "Le fermier. Sa famille est à l'Aubriais depuis 1876 au moins."
+      },
+      { "cadre": [272, 212, 370, 40], "mot": "Lesvier Anna, 1908", "explication": "Anna, 13 ou 14 ans." },
+      {
+        "cadre": [872, 214, 180, 36],
+        "mot": "domestique",
+        "explication": "Elle est logée et travaille à la ferme."
+      }
+    ],
+    "motDepart": 2,
+    "lien": "a-prouver",
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 11 NUM 35143 17, vue 11. Une ligne masquée : personne peut-être encore en vie",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "11 NUM 35143 17",
+      "vue": "11",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=543538&idfic=703235&ref=543538&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1931",
+    "genre": "acte",
+    "annee": 1931,
+    "date": "mars 1931",
+    "titre": "Le père et le fils",
+    "lieu": "ville-thebault",
+    "personnes": ["francois-henry-1908", "francois-marie-henry-1863"],
+    "image": { "fichier": "actes/1931.webp", "largeur": 1961, "hauteur": 246 },
+    "vignette": "vignettes/1931.webp",
+    "texte": "Ville Thébault\n1\tHenry François\t1908\tLandujan\tChef de ménage\tid\n2\tHenry François\t1863\tIrodouër\tpère\t~~Néant~~ cultivateur",
+    "aujourdhui": "À la Ville Thébault : 1. François Henry, né en 1908 à Landujan, chef de ménage, cultivateur. 2. François Henry, né en 1863 à Irodouër, son père, cultivateur.",
+    "note": "Huit mois avant le mariage de François, le père et le fils vivent à deux. À 67 ans, le père est d'abord noté « néant » : sans métier. Le mot est barré et remplacé par « cultivateur ». Juste au-dessus sur la liste, un jeune Mathurin Lesvier est domestique à l'Aubriais. Un frère d'Anna ?",
+    "mots": [
+      { "cadre": [10, 28, 252, 72], "mot": "Ville Thébault", "explication": "La maison où François est né." },
+      {
+        "cadre": [628, 4, 560, 76],
+        "mot": "Henry François, 1908",
+        "explication": "François, 22 ans. C’est lui le chef de ménage."
+      },
+      { "cadre": [628, 92, 560, 84], "mot": "Henry François, 1863", "explication": "François Marie, 67 ans." },
+      {
+        "cadre": [1528, 96, 96, 68],
+        "mot": "père",
+        "explication": "« Père » du chef de ménage. En 1911, c’était l’inverse : François était l’enfant."
+      },
+      {
+        "cadre": [1720, 56, 240, 108],
+        "mot": "cultivateur",
+        "explication": "Dessous, on lit encore « Néant », barré."
+      }
+    ],
+    "motDepart": 4,
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 11 NUM 35143 19, vue 10",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "11 NUM 35143 19",
+      "vue": "10"
+    }
+  },
+  {
+    "id": "1936",
+    "genre": "acte",
+    "annee": 1936,
+    "date": "1936",
+    "titre": "François et Anna à l’Aubriais",
+    "lieu": "aubriais",
+    "personnes": ["francois-henry-1908", "anna-lesvier-1907"],
+    "image": { "fichier": "actes/1936.webp", "largeur": 1950, "hauteur": 270 },
+    "vignette": "vignettes/1936.webp",
+    "texte": "Loubriais\n1\tHenry François\t1908\tid\tchef de ménage\tcultiv.\n2\tLesvier Anna\t1907\tid\tépouse\tid",
+    "aujourdhui": "À l'Aubriais : 1. Henry François, né en 1908 à Landujan, chef de ménage, cultivateur. 2. Lesvier Anna, née en 1907 à Landujan, épouse, cultivatrice.",
+    "note": "La liste du recensement compte les habitants maison par maison. Le métier d'Anna est noté : « id », comme son mari. Cultivatrice.",
+    "mots": [
+      { "cadre": [15, 92, 260, 140], "mot": "Loubriais", "explication": "L’Aubriais, comme on l’entend." },
+      { "cadre": [640, 10, 720, 82], "mot": "Henry François 1908", "explication": "Chef de ménage." },
+      { "cadre": [640, 96, 720, 78], "mot": "Lesvier Anna 1907", "explication": "Son épouse." },
+      {
+        "cadre": [1250, 20, 70, 70],
+        "mot": "id",
+        "explication": "« Idem » : comme la ligne du dessus. Né à Landujan."
+      },
+      { "cadre": [1480, 14, 400, 82], "mot": "Chef de ménage, cultiv", "explication": "Cultivateur." }
+    ],
+    "motDepart": 1,
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 11 NUM 35143 20, vue 10. Une ligne masquée : personne peut-être encore en vie",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "11 NUM 35143 20",
+      "vue": "10"
+    }
+  },
+  {
+    "id": "cp-landujan",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "L’église de Landujan",
+    "lieu": "landujan",
+    "personnes": ["francois-henry-1908", "francois-marie-henry-1863", "eugenie-lefeuvre-1866"],
+    "image": { "fichier": "cartes-postales/landujan.webp", "largeur": 864, "hauteur": 1304 },
+    "vignette": "vignettes/cp-landujan.webp",
+    "note": "Le bourg, à l'époque où François vient au monde.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Landujan/2. Collection Le Marchand, Médréac, n° 52",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Landujan/2"
+    }
+  },
+  {
+    "id": "cp-landujan40",
+    "genre": "carte-postale",
+    "annee": 1945,
+    "date": "années 1940",
+    "titre": "Landujan, une génération plus tard",
+    "lieu": "landujan",
+    "personnes": ["francois-henry-1908", "anna-lesvier-1907"],
+    "image": { "fichier": "cartes-postales/landujan-1940.webp", "largeur": 453, "hauteur": 692 },
+    "vignette": "vignettes/cp-landujan40.webp",
+    "note": "La même église, au temps où François et Anna sont à l'Aubriais.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Landujan/3",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Landujan/3"
+    }
+  },
+  {
+    "id": "cp-plessix",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "Le château d’à côté",
+    "lieu": "plessis",
+    "image": { "fichier": "cartes-postales/plessis-coudray.webp", "largeur": 1146, "hauteur": 718 },
+    "vignette": "vignettes/cp-plessix.webp",
+    "note": "Le Plessis-Coudray, à 200 mètres de la Gaufetière.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Landujan/5. E. Mary-Rousselière, éditeur, Rennes",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Landujan/5"
+    }
+  },
+  {
+    "id": "cp-leauville",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "Léauville",
+    "lieu": "leauville",
+    "image": { "fichier": "cartes-postales/leauville.webp", "largeur": 1117, "hauteur": 710 },
+    "vignette": "vignettes/cp-leauville.webp",
+    "note": "L'autre château de Landujan, à un kilomètre de la Gaufetière.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Landujan/10. Collection Le Marchand, n° 51",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Landujan/10"
+    }
+  },
+  {
+    "id": "cp-saintpern",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "L’église de Saint-Pern",
+    "lieu": "saint-pern",
+    "personnes": [
+      "jean-hery-1721",
+      "perrine-le-sage-1716",
+      "jean-henry-1750",
+      "anne-guerro-1753",
+      "francois-marie-henry-1863",
+      "eugenie-lefeuvre-1866"
+    ],
+    "image": { "fichier": "cartes-postales/saint-pern.webp", "largeur": 1150, "hauteur": 719 },
+    "vignette": "vignettes/cp-saintpern.webp",
+    "note": "Trois couples de la lignée se sont mariés dans cette paroisse. Regardez à droite : un homme se penche à sa fenêtre.",
+    "mots": [
+      {
+        "cadre": [1062, 285, 88, 135],
+        "mot": "L’homme à la fenêtre",
+        "explication": "Il s’est penché pour être sur la photo."
+      },
+      {
+        "cadre": [525, 462, 130, 58],
+        "mot": "Un mot à l’encre",
+        "explication": "Quelqu’un a écrit, sans doute « vieille croix », avec une flèche vers la croix du cimetière."
+      }
+    ],
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Saint-Pern/1. Mary-Rousselière, n° 2653",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Saint-Pern/1"
+    }
+  },
+  {
+    "id": "cp-irodouer",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "Le bourg d’Irodouër",
+    "lieu": "irodouer",
+    "personnes": ["pierre-henry-1826", "marguerite-gernigon-1827"],
+    "image": { "fichier": "cartes-postales/irodouer.webp", "largeur": 1150, "hauteur": 702 },
+    "vignette": "vignettes/cp-irodouer.webp",
+    "note": "Pierre et Marguerite vivaient dans la commune en 1895, quelques années avant cette photo.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Irodouër/1. A. Lamiré, éditeur, Rennes, n° 863",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Irodouër/1"
+    }
+  },
+  {
+    "id": "cp-irodouer-rue",
+    "genre": "carte-postale",
+    "annee": 1942,
+    "date": "carte postée en 1942",
+    "titre": "Irodouër, route de Bécherel",
+    "lieu": "irodouer",
+    "image": { "fichier": "cartes-postales/irodouer-route-de-becherel.webp", "largeur": 1150, "hauteur": 717 },
+    "vignette": "vignettes/cp-irodouer-rue.webp",
+    "note": "La rue principale, avec sa pompe à essence. La carte a voyagé pendant la guerre.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Irodouër/16",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Irodouër/16"
+    }
+  },
+  {
+    "id": "ciel-aubriais",
+    "genre": "vue-du-ciel",
+    "annee": 1955,
+    "date": "1950-1965 et aujourd’hui",
+    "titre": "L'Aubriais vue du ciel",
+    "lieu": "aubriais",
+    "images": {
+      "hier": "ciel/aubriais-hier.webp",
+      "aujourdhui": "ciel/aubriais-aujourdhui.webp",
+      "largeur": 1100,
+      "hauteur": 825
+    },
+    "vignette": "vignettes/ciel-aubriais.webp",
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "Faites glisser. À gauche, entre 1950 et 1965 : des haies, des petits champs, des arbres en lignes, sans doute des pommiers à cidre. À droite, aujourd'hui.",
+    "note": "À gauche, entre 1950 et 1965 : des haies, des petits champs, des arbres en lignes, sans doute des pommiers à cidre. À droite, aujourd'hui. L'image fait 640 mètres de large.",
+    "source": { "texte": "IGN, photographies aériennes, Géoplateforme" }
+  },
+  {
+    "id": "ciel-ville-thebault",
+    "genre": "vue-du-ciel",
+    "annee": 1955,
+    "date": "1950-1965 et aujourd’hui",
+    "titre": "La Ville Thébault vue du ciel",
+    "lieu": "ville-thebault",
+    "images": {
+      "hier": "ciel/ville-thebault-hier.webp",
+      "aujourdhui": "ciel/ville-thebault-aujourdhui.webp",
+      "largeur": 1100,
+      "hauteur": 825
+    },
+    "vignette": "vignettes/ciel-ville-thebault.webp",
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "Faites glisser. À gauche, entre 1950 et 1965 : des haies, des petits champs, des arbres en lignes, sans doute des pommiers à cidre. À droite, aujourd'hui.",
+    "note": "À gauche, entre 1950 et 1965 : des haies, des petits champs, des arbres en lignes, sans doute des pommiers à cidre. À droite, aujourd'hui. L'image fait 640 mètres de large.",
+    "source": { "texte": "IGN, photographies aériennes, Géoplateforme" }
+  },
+  {
+    "id": "ciel-gaufetiere",
+    "genre": "vue-du-ciel",
+    "annee": 1955,
+    "date": "1950-1965 et aujourd’hui",
+    "titre": "La Gaufetière vue du ciel",
+    "lieu": "gaufetiere",
+    "images": {
+      "hier": "ciel/gaufetiere-hier.webp",
+      "aujourdhui": "ciel/gaufetiere-aujourdhui.webp",
+      "largeur": 1100,
+      "hauteur": 825
+    },
+    "vignette": "vignettes/ciel-gaufetiere.webp",
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "Faites glisser. À gauche, entre 1950 et 1965 : des haies, des petits champs, des arbres en lignes, sans doute des pommiers à cidre. À droite, aujourd'hui.",
+    "note": "À gauche, entre 1950 et 1965 : des haies, des petits champs, des arbres en lignes, sans doute des pommiers à cidre. À droite, aujourd'hui. L'image fait 640 mètres de large.",
+    "source": { "texte": "IGN, photographies aériennes, Géoplateforme" }
+  },
+  {
+    "id": "ciel-champ-au-merle",
+    "genre": "vue-du-ciel",
+    "annee": 1955,
+    "date": "1950-1965 et aujourd’hui",
+    "titre": "Le Champ-au-Merle vu du ciel",
+    "lieu": "champ-au-merle",
+    "images": {
+      "hier": "ciel/champ-au-merle-hier.webp",
+      "aujourdhui": "ciel/champ-au-merle-aujourdhui.webp",
+      "largeur": 1100,
+      "hauteur": 825
+    },
+    "vignette": "vignettes/ciel-champ-au-merle.webp",
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "Faites glisser. À gauche, entre 1950 et 1965 : des haies, des petits champs, des arbres en lignes, sans doute des pommiers à cidre. À droite, aujourd'hui.",
+    "note": "À gauche, entre 1950 et 1965 : des haies, des petits champs, des arbres en lignes, sans doute des pommiers à cidre. À droite, aujourd'hui. L'image fait 640 mètres de large.",
+    "source": { "texte": "IGN, photographies aériennes, Géoplateforme" }
+  },
+  {
+    "id": "ciel-haut-epinay",
+    "genre": "vue-du-ciel",
+    "annee": 1955,
+    "date": "1950-1965 et aujourd’hui",
+    "titre": "Le Haut-Épinay vu du ciel",
+    "lieu": "haut-epinay",
+    "images": {
+      "hier": "ciel/haut-epinay-hier.webp",
+      "aujourdhui": "ciel/haut-epinay-aujourdhui.webp",
+      "largeur": 1100,
+      "hauteur": 825
+    },
+    "vignette": "vignettes/ciel-haut-epinay.webp",
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "Faites glisser. À gauche, entre 1950 et 1965 : des haies, des petits champs, des arbres en lignes, sans doute des pommiers à cidre. À droite, aujourd'hui.",
+    "note": "À gauche, entre 1950 et 1965 : des haies, des petits champs, des arbres en lignes, sans doute des pommiers à cidre. À droite, aujourd'hui. L'image fait 640 mètres de large.",
+    "source": { "texte": "IGN, photographies aériennes, Géoplateforme" }
+  },
+  {
+    "id": "ciel-ville-pean",
+    "genre": "vue-du-ciel",
+    "annee": 1955,
+    "date": "1950-1965 et aujourd’hui",
+    "titre": "La Ville Péan vue du ciel",
+    "lieu": "ville-pean",
+    "images": {
+      "hier": "ciel/ville-pean-hier.webp",
+      "aujourdhui": "ciel/ville-pean-aujourdhui.webp",
+      "largeur": 1100,
+      "hauteur": 825
+    },
+    "vignette": "vignettes/ciel-ville-pean.webp",
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "Faites glisser. À gauche, entre 1950 et 1965 : des haies, des petits champs, des arbres en lignes, sans doute des pommiers à cidre. À droite, aujourd'hui.",
+    "note": "À gauche, entre 1950 et 1965 : des haies, des petits champs, des arbres en lignes, sans doute des pommiers à cidre. À droite, aujourd'hui. L'image fait 640 mètres de large.",
+    "source": { "texte": "IGN, photographies aériennes, Géoplateforme" }
+  },
+  {
+    "id": "ciel-callouet",
+    "genre": "vue-du-ciel",
+    "annee": 1955,
+    "date": "1950-1965 et aujourd’hui",
+    "titre": "Callouët vu du ciel",
+    "lieu": "callouet",
+    "images": {
+      "hier": "ciel/callouet-hier.webp",
+      "aujourdhui": "ciel/callouet-aujourdhui.webp",
+      "largeur": 1100,
+      "hauteur": 825
+    },
+    "vignette": "vignettes/ciel-callouet.webp",
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "Faites glisser. À gauche, entre 1950 et 1965 : des haies, des petits champs, des arbres en lignes, sans doute des pommiers à cidre. À droite, aujourd'hui.",
+    "note": "À gauche, entre 1950 et 1965 : des haies, des petits champs, des arbres en lignes, sans doute des pommiers à cidre. À droite, aujourd'hui. L'image fait 640 mètres de large.",
+    "source": { "texte": "IGN, photographies aériennes, Géoplateforme" }
+  },
+  {
+    "id": "ciel-flechais",
+    "genre": "vue-du-ciel",
+    "annee": 1955,
+    "date": "1950-1965 et aujourd’hui",
+    "titre": "La Fléchais vue du ciel",
+    "lieu": "flechais",
+    "images": {
+      "hier": "ciel/flechais-hier.webp",
+      "aujourdhui": "ciel/flechais-aujourdhui.webp",
+      "largeur": 1100,
+      "hauteur": 825
+    },
+    "vignette": "vignettes/ciel-flechais.webp",
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "Faites glisser. À gauche, entre 1950 et 1965 : des haies, des petits champs, des arbres en lignes, sans doute des pommiers à cidre. À droite, aujourd'hui.",
+    "note": "À gauche, entre 1950 et 1965 : des haies, des petits champs, des arbres en lignes, sans doute des pommiers à cidre. À droite, aujourd'hui. L'image fait 640 mètres de large.",
+    "source": { "texte": "IGN, photographies aériennes, Géoplateforme" }
+  },
+  {
+    "id": "ciel-planche",
+    "genre": "vue-du-ciel",
+    "annee": 1955,
+    "date": "1950-1965 et aujourd’hui",
+    "titre": "La Planche vue du ciel",
+    "lieu": "planche",
+    "images": {
+      "hier": "ciel/planche-hier.webp",
+      "aujourdhui": "ciel/planche-aujourdhui.webp",
+      "largeur": 1100,
+      "hauteur": 825
+    },
+    "vignette": "vignettes/ciel-planche.webp",
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "Faites glisser. À gauche, entre 1950 et 1965 : des haies, des petits champs, des arbres en lignes, sans doute des pommiers à cidre. À droite, aujourd'hui.",
+    "note": "À gauche, entre 1950 et 1965 : des haies, des petits champs, des arbres en lignes, sans doute des pommiers à cidre. À droite, aujourd'hui. L'image fait 640 mètres de large.",
+    "source": { "texte": "IGN, photographies aériennes, Géoplateforme" }
+  },
+  {
+    "id": "carte-cassini",
+    "genre": "carte",
+    "annee": 1760,
+    "date": "XVIIIe siècle",
+    "titre": "La carte de Cassini",
+    "fond": "cassini",
+    "vignette": "vignettes/carte-cassini.webp",
+    "note": "Au temps de Jean Héry. Dessinée à pied et au clocher, elle peut décaler un hameau de quelques centaines de mètres.",
+    "source": { "texte": "BnF et IGN, Géoplateforme" }
+  },
+  {
+    "id": "carte-em",
+    "genre": "carte",
+    "annee": 1850,
+    "date": "1820-1866",
+    "titre": "La carte d’état-major",
+    "fond": "em",
+    "vignette": "vignettes/carte-em.webp",
+    "note": "Au temps de Jean François et de Pierre. Les chemins, les prés et chaque hameau y sont.",
+    "source": { "texte": "IGN, Géoplateforme" }
+  },
+  {
+    "id": "carte-s50",
+    "genre": "carte",
+    "annee": 1950,
+    "date": "vers 1950",
+    "titre": "La carte de 1950",
+    "fond": "s50",
+    "vignette": "vignettes/carte-s50.webp",
+    "note": "Au temps de François et d'Anna.",
+    "source": { "texte": "IGN, Géoplateforme" }
+  },
+  {
+    "id": "1754",
+    "genre": "acte",
+    "annee": 1754,
+    "date": "31 juillet 1754",
+    "titre": "Le baptême de l'abbé Tostivint",
+    "lieu": "camas",
+    "familles": ["gerard"],
+    "personnes": ["francoise-gougeon-1697"],
+    "image": { "fichier": "actes/1754.webp", "largeur": 1480, "hauteur": 500 },
+    "vignette": "vignettes/1754.webp",
+    "texte": "Le trente et un de juillet 1754 a été Baptisé jan Baptiste françois marie tostivint né de ce jour fils d'h. h. jan tostivint Et d'h. fe … anne tostivint son Epouse De La camas, a été parrain Le sieur jean tostivint Et marainne h. fe françoise gougeon, qui ont declaré signer avec nous et autres.",
+    "aujourdhui": "Le 31 juillet 1754 a été baptisé Jean Baptiste François Marie Tostivint, né ce jour, fils d'honorable homme Jean Tostivint et d'honorable femme Anne Tostivint, son épouse, de la Camas. Le parrain a été le sieur Jean Tostivint, et la marraine honorable femme Françoise Gougeon. Ils ont déclaré signer avec nous et d'autres.",
+    "note": "Quarante ans plus tard, cet enfant sera guillotiné à Rennes. Sa marraine porte le nom d'une ancêtre des Gérard, [[personne:francoise-gougeon-1697|Françoise Gougeon]], veuve d'un Tostivint. C'est la grand-tante de l'enfant : sa sœur [[personne:perrine-gougeon-1699|Perrine]] a épousé le père d'Anne Tostivint.",
+    "mots": [
+      {
+        "cadre": [905, 68, 450, 60],
+        "mot": "jan Baptiste",
+        "explication": "Le curé écrit souvent « jan » pour Jean. Devant ses juges, l'abbé se nommera Jean Tostivint."
+      },
+      {
+        "cadre": [860, 125, 75, 50],
+        "mot": "d'h. h.",
+        "explication": "Honorable homme. Un titre donné aux paysans aisés et aux marchands."
+      },
+      {
+        "cadre": [935, 185, 275, 50],
+        "mot": "De La camas",
+        "explication": "Un hameau de Landujan. On écrit aujourd'hui Cammas."
+      },
+      {
+        "cadre": [120, 335, 910, 75],
+        "mot": "françoise gougeon",
+        "explication": "La marraine signe elle-même, en grosses lettres."
+      }
+    ],
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 154, vue 6",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 154",
+      "vue": "6",
+      "page": "droite",
+      "rang": 5,
+      "fichier": "FRAD35_80_10NUM_35143_00154_0006",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297527&idfic=339683&ref=297527&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1731",
+    "genre": "acte",
+    "annee": 1731,
+    "date": "27 novembre 1731",
+    "titre": "François Gérard épouse Marie Thomas",
+    "lieu": "landujan",
+    "familles": ["gerard"],
+    "personnes": ["francois-gerard-1685", "marie-thomas", "francois-gerard-1670", "anne-frostin-d1758"],
+    "image": { "fichier": "actes/1731.webp", "largeur": 1014, "hauteur": 440 },
+    "vignette": "vignettes/1731.webp",
+    "texte": "Jay ce jour administré la benediction nuptiale à francois gerard fils francois et d'anne frotin et a marie thomas apres les trois bans de leur futur Mariage canoniquement faits sans oppoon venue à nostre connoissance en presance dudit francois pere et autres soussignants ce 27e 9bre 1731",
+    "aujourdhui": "J'ai aujourd'hui donné la bénédiction nuptiale à François Gérard, fils de François et d'Anne Frotin, et à Marie Thomas, après les trois bans de leur futur mariage, faits selon la règle et sans opposition venue à notre connaissance, en présence dudit François, le père, et d'autres qui signent, ce 27 novembre 1731.",
+    "note": "Le père et le fils portent le même prénom. Au-dessous, deux « François Gérard » ont signé.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 87, vue 13",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 87",
+      "vue": "13",
+      "page": "droite",
+      "rang": 2,
+      "fichier": "FRAD35_80_10NUM_35143_00087_0013",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297460&idfic=339616&ref=297460&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1745",
+    "genre": "acte",
+    "annee": 1745,
+    "date": "6 juillet 1745",
+    "titre": "René Rolland épouse Julienne Rioche",
+    "lieu": "saint-pern",
+    "familles": ["henry", "gerard"],
+    "personnes": ["rene-rolland-1721", "julienne-rioche-d1774", "genievre-guero-1694"],
+    "image": { "fichier": "actes/1745.webp", "largeur": 990, "hauteur": 585 },
+    "vignette": "vignettes/1745.webp",
+    "texte": "apres trois proclamaons faites sans oppoon du Mariage espéré entre René Rolland et julienne Rioche tous les deux de cette passe, et vu les decrets de Mariage cy dessus referés aux fiancés, j'ay receu le mutuel consentement dudit René Rolland et de la ditte julienne Rioche le 6e juillet 1745, et leur ay administré la benediction nuptiale en presence de henry Rolland, olive piquel, pierre gernigon, et du consentement de genevieve guero mere dudit Rolland suivant ce qu'elle m'a atesté, jan fleuré, Maitre jan Busnel et le tout par permission de Mr. le prieur",
+    "aujourdhui": "Après trois proclamations, faites sans opposition, du mariage prévu entre René Rolland et Julienne Rioche, tous les deux de cette paroisse, et vu les décrets de mariage cités plus haut, j'ai reçu le consentement des deux époux le 6 juillet 1745. Je leur ai donné la bénédiction nuptiale en présence de Henri Rolland, Olive Piquel, Pierre Gernigon, et avec le consentement de Geneviève Guéro, mère dudit Rolland, comme elle me l'a attesté, de Jean Fleuré et de maître Jean Busnel, le tout avec la permission de monsieur le prieur.",
+    "note": "D'après l'arbre, ce couple est l'ancêtre des Henry par sa fille [[personne:julienne-rolland-1751|Julienne]], et des Gérard par sa fille [[personne:simone-rolland-1760|Simone]]. René signe en grosses lettres.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35307 89, vue 6",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35307 89",
+      "vue": "6",
+      "page": "gauche",
+      "rang": 1,
+      "fichier": "FRAD35_80_10NUM_35307_00089_0006",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=228151&idfic=269749&ref=228151&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1762",
+    "genre": "acte",
+    "annee": 1762,
+    "date": "25 novembre 1762",
+    "titre": "Joseph Gérard épouse Marie Bedel",
+    "lieu": "landujan",
+    "familles": ["gerard"],
+    "personnes": [
+      "joseph-gerard-1713",
+      "marie-bedel-1740",
+      "francois-gerard-1685",
+      "marie-thomas",
+      "michel-bedel-1700",
+      "julienne-gourga-1702"
+    ],
+    "image": { "fichier": "actes/1762.webp", "largeur": 968, "hauteur": 445 },
+    "vignette": "vignettes/1762.webp",
+    "texte": "j'ai administré la benediction nuptiale à joseph gerard fils majeur de deffunt francois gerard et de marie thomas de cette paroisse, et a marie bedel fille mineure de deffunt michel bedel et de defunte jullienne gourga, originaire de la chapelle du lous et domiciliée de celle cy apres les trois bannies canoniquement faites sans opposition et avoir vu le decret de mariage en bonne forme du 19 8bre 1762 au rapport de ruault commis du gref du boisherme etoient presents h. g. augustin Thomas vincent collet, Mathurin gaignet, joseph gourga, ce vingt cinq novembre 1762",
+    "aujourdhui": "J'ai donné la bénédiction nuptiale à Joseph Gérard, fils majeur de feu François Gérard et de Marie Thomas, de cette paroisse, et à Marie Bedel, fille mineure de feu Michel Bedel et de feue Julienne Gourga, originaire de la Chapelle-du-Lou et habitant celle-ci, après les trois bans faits sans opposition, et après avoir vu le décret de mariage en bonne forme du 19 octobre 1762, établi par Ruault, commis du greffe du Bois-Hermès. Étaient présents Augustin Thomas, Vincent Collet, Mathurin Gaignet et Joseph Gourga, ce 25 novembre 1762.",
+    "note": "Marie est mineure et n'a plus ses parents : il lui faut un décret de justice pour se marier.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 103, vue 14",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 103",
+      "vue": "14",
+      "page": "gauche",
+      "rang": 4,
+      "fichier": "FRAD35_80_10NUM_35143_00103_0014",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297476&idfic=339632&ref=297476&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1781",
+    "genre": "acte",
+    "annee": 1781,
+    "date": "30 janvier 1781",
+    "titre": "François Coudray épouse Julienne Rolland",
+    "lieu": "saint-pern",
+    "familles": ["henry"],
+    "personnes": [
+      "francois-coudray-1749",
+      "julienne-rolland-1751",
+      "guillaume-coudray-1716",
+      "marie-pellan-1722",
+      "rene-rolland-1721",
+      "julienne-rioche-d1774"
+    ],
+    "image": { "fichier": "actes/1781.webp", "largeur": 1070, "hauteur": 635 },
+    "vignette": "vignettes/1781.webp",
+    "texte": "Le 30e janv 1781, j'ai administré la benediction nuptiale à françois coudray fils majeur de guillaume, et de marie pellan domlié de ploüane, et à julienne Rolland fille de rené et de deffunte julienne rioche, domliée de cette psse, apres leur fiançailles et les proclamations de leur mariage faites sans opposition par trois dimanches consecutifs à prône de grande messe tant ici qu'a ploüane suivant le certificat du sr … recteur, leur mutuel consentement entendu exprimé par paroles du present et ce en presence de francois saudrais jan labbé rené rolland, guillaume coudray",
+    "aujourdhui": "Le 30 janvier 1781, j'ai donné la bénédiction nuptiale à François Coudray, fils majeur de Guillaume et de Marie Pellan, habitant Plouasne, et à Julienne Rolland, fille de René et de feue Julienne Rioche, habitant cette paroisse. Leur mariage avait été annoncé sans opposition trois dimanches de suite à la grand-messe, ici et à Plouasne, d'après le certificat du recteur. Leur consentement a été entendu de vive voix, en présence de François Saudrais, Jean Labbé, René Rolland et Guillaume Coudray.",
+    "note": "Les deux pères sont présents. Le mot en points est le nom du recteur de Plouasne, que nous n'avons pas su lire.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35307 20, vue 4",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35307 20",
+      "vue": "4",
+      "page": "gauche",
+      "rang": 1,
+      "fichier": "FRAD35_80_10NUM_35307_00020_0004",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=228082&idfic=269680&ref=228082&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "1799-anne-tostivint",
+    "genre": "acte",
+    "annee": 1799,
+    "date": "19 nivôse an VII, 8 janvier 1799",
+    "titre": "Le décès d'Anne, la mère de l'abbé",
+    "lieu": "camas",
+    "familles": ["gerard"],
+    "personnes": ["anne-tostivint-1724"],
+    "image": { "fichier": "actes/1799-anne-tostivint.webp", "largeur": 1190, "hauteur": 798 },
+    "vignette": "vignettes/1799-anne-tostivint.webp",
+    "texte": "aujourdhuy dixneuf nivose an sept dela Republique française, devant nous joseph tostivint agent Municipal de La Commune de Landujan, Canton de Becherel, departement d'ille et villaine, sont comparus Les Citoyens anne tostivint, femme de labour, agée de trente neuf ans. assistée de perinne tostivint fille delabour, agée detrente huit ans, demeurant à Lacammas en cette Commune et La premiere demeurant à la chrétienne Commune d'yrodouais, toutes les deux Canton et departement susdits, toutes les deux aussi filles Legitimes d'anne tostivint agée de soixante quatorse ans demeurant au Lieu dela Cammas en cette ditte Commune, epouse de feu jan tostivint, Lesquels m'ont declarés qu'anne tostivint susditte est morte d'hier environ Les deux heures du matin en son domicile susdit […]",
+    "aujourdhui": "Aujourd'hui 19 nivôse an VII de la République française, devant nous, Joseph Tostivint, agent municipal de la commune de Landujan, canton de Bécherel, département d'Ille-et-Vilaine, ont comparu les citoyennes Anne Tostivint, cultivatrice, 39 ans, et Perrine Tostivint, cultivatrice, 38 ans. Perrine demeure à la Cammas, dans cette commune, et Anne à la Chrétienne, commune d'Irodouër. Toutes deux sont filles légitimes d'Anne Tostivint, 74 ans, demeurant à la Cammas, veuve de Jean Tostivint. Elles ont déclaré que leur mère est morte hier, vers deux heures du matin, chez elle […]",
+    "note": "Quatre ans et demi après l'exécution de son fils. Ses filles Anne et Perrine, les sœurs de l'abbé, déclarent le décès.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 296, vue 4",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "10 NUM 35143 296",
+      "vue": "4",
+      "page": "droite",
+      "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297669&idfic=339825&ref=297669&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+    }
+  },
+  {
+    "id": "ciel-moulin-tizon",
+    "genre": "vue-du-ciel",
+    "annee": 1955,
+    "date": "1950-1965 et aujourd’hui",
+    "titre": "Le Moulin-Tizon vu du ciel",
+    "lieu": "moulin-tizon",
+    "familles": ["gerard"],
+    "images": {
+      "hier": "ciel/moulin-tizon-hier.webp",
+      "aujourdhui": "ciel/moulin-tizon-aujourdhui.webp",
+      "largeur": 1100,
+      "hauteur": 825
+    },
+    "vignette": "vignettes/ciel-moulin-tizon.webp",
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "Le lieu-dit Tizon, entre 1950 et 1965, puis aujourd'hui.",
+    "note": "Le lieu-dit Tizon, entre 1950 et 1965, puis aujourd'hui. L'image fait 640 mètres de large.",
+    "source": { "texte": "IGN, photographies aériennes, Géoplateforme" },
+    "personnes": []
+  },
+  {
+    "id": "ciel-camas",
+    "genre": "vue-du-ciel",
+    "annee": 1955,
+    "date": "1950-1965 et aujourd’hui",
+    "titre": "La Basse Cammas vue du ciel",
+    "lieu": "camas",
+    "familles": ["gerard"],
+    "images": {
+      "hier": "ciel/camas-hier.webp",
+      "aujourdhui": "ciel/camas-aujourdhui.webp",
+      "largeur": 1100,
+      "hauteur": 825
+    },
+    "vignette": "vignettes/ciel-camas.webp",
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "Entre 1950 et 1965, puis aujourd'hui.",
+    "note": "Entre 1950 et 1965, puis aujourd'hui. L'image fait 640 mètres de large.",
+    "source": { "texte": "IGN, photographies aériennes, Géoplateforme" },
+    "personnes": []
+  },
+  {
+    "id": "ciel-chateau-du-lou",
+    "genre": "vue-du-ciel",
+    "annee": 1955,
+    "date": "1950-1965 et aujourd’hui",
+    "titre": "Le château du Lou vu du ciel",
+    "lieu": "chateau-du-lou",
+    "familles": ["gerard"],
+    "images": {
+      "hier": "ciel/chateau-du-lou-hier.webp",
+      "aujourdhui": "ciel/chateau-du-lou-aujourdhui.webp",
+      "largeur": 1100,
+      "hauteur": 825
+    },
+    "vignette": "vignettes/ciel-chateau-du-lou.webp",
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "Le château, son parc et l'étang, entre 1950 et 1965, puis aujourd'hui.",
+    "note": "Le château, son parc et l'étang, entre 1950 et 1965, puis aujourd'hui. L'image fait 640 mètres de large.",
+    "source": { "texte": "IGN, photographies aériennes, Géoplateforme" },
+    "personnes": []
+  },
+  {
+    "id": "vue-place-du-palais",
+    "genre": "vue",
+    "annee": 1789,
+    "date": "vers 1789",
+    "titre": "La place du Palais, à Rennes",
+    "lieu": "rennes",
+    "familles": ["gerard"],
+    "image": { "fichier": "vues/place-du-palais.webp", "largeur": 1280, "hauteur": 606 },
+    "vignette": "vignettes/vue-place-du-palais.webp",
+    "note": "La Révolution l'appelle place de l'Égalité. C'est aujourd'hui la place du Parlement-de-Bretagne.",
+    "source": {
+      "texte": "Gravure éditée par Jacques Chereau, rue Saint-Jacques, à Paris. Domaine public, Wikimedia Commons",
+      "lien": "https://commons.wikimedia.org/wiki/File:Vue_perspective_de_la_nouvelle_Place_du_Palais_de_Rennes.jpg"
+    },
+    "personnes": []
+  }
+]

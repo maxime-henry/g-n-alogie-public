@@ -1,0 +1,672 @@
+[
+  {
+    "annee": 1609,
+    "date": "21 décembre 1609",
+    "titre": "Baptême d'un petit Guillaume",
+    "texte": "Un lundi, après midi. C'est sans doute le mari de Raouline Perdriel.",
+    "personnes": ["guillaume-henry-1609", "julien-henri", "helaine-le-vacher"],
+    "lieu": "plouasne",
+    "document": "1609",
+    "extrait": { "document": "1609", "cadre": [160, 14, 1040, 92] },
+    "preuve": "lien-a-prouver"
+  },
+  {
+    "annee": 1647,
+    "date": "2 juin 1647",
+    "titre": "Guillaume et Raouline peuvent se marier",
+    "texte": "Le curé de Plouasne leur en donne la permission. Il a sans doute 37 ans.",
+    "personnes": ["guillaume-henry-1609", "raouline-perdriel"],
+    "lieu": "plouasne",
+    "document": "1647",
+    "extrait": { "document": "1647", "cadre": [20, 15, 800, 140] },
+    "preuve": "lien-a-prouver"
+  },
+  {
+    "annee": 1652,
+    "date": "26 septembre 1652",
+    "titre": "Baptême d'une petite Ollive",
+    "texte": "Son parrain est écuyer. C'est sans doute la mère de Julienne Pellan.",
+    "personnes": ["olive-bouttier-1652", "guillaume-bouttier", "ollive-commereuc-x-bouttier"],
+    "lieu": "plouasne",
+    "document": "1652",
+    "extrait": { "document": "1652", "cadre": [25, 25, 1150, 120] },
+    "preuve": "lien-a-prouver"
+  },
+  {
+    "annee": 1654,
+    "date": "23 novembre 1654",
+    "titre": "Michel épouse Charlotte à Guitté",
+    "texte": "Un lundi matin, dans la chapelle des Touches. Ce sont sans doute les parents d'Étiennette.",
+    "personnes": ["michel-reslou", "charlotte-robert"],
+    "lieu": "guitte",
+    "document": "1654",
+    "extrait": { "document": "1654", "cadre": [360, 76, 1100, 88] },
+    "preuve": "lien-a-prouver"
+  },
+  {
+    "annee": 1658,
+    "date": "19 mai 1658",
+    "titre": "Baptême de Guillaume, le fils",
+    "texte": "Son parrain est prêtre, et il écrit l'acte lui-même.",
+    "personnes": ["guillaume-henry-1658", "guillaume-henry-1609", "raouline-perdriel"],
+    "lieu": "plouasne",
+    "document": "1658",
+    "extrait": { "document": "1658", "cadre": [430, 0, 800, 82] },
+    "preuve": "lien-a-prouver"
+  },
+  {
+    "annee": 1660,
+    "date": "27 mars 1660",
+    "titre": "Baptême d'une petite Étiennette",
+    "texte": "La veille de Pâques, vers sept heures du soir. C'est sans doute la mariée de 1683.",
+    "personnes": ["etiennette-reslou", "michel-reslou", "charlotte-robert"],
+    "lieu": "guitte",
+    "document": "1660",
+    "extrait": { "document": "1660", "cadre": [160, 12, 1130, 172] },
+    "preuve": "lien-a-prouver"
+  },
+  {
+    "annee": 1671,
+    "titre": "Mort de Guillaume, le père",
+    "personnes": ["guillaume-henry-1609"],
+    "preuve": "arbre-en-ligne"
+  },
+  {
+    "annee": 1683,
+    "date": "20 février 1683",
+    "titre": "Guillaume épouse Étiennette à Guitté",
+    "texte": "La mère de la mariée s'appelle Charlotte. Une tache a effacé son nom de famille.",
+    "personnes": ["guillaume-henry-1658", "etiennette-reslou", "charlotte-robert"],
+    "lieu": "guitte",
+    "document": "1683",
+    "extrait": { "document": "1683", "cadre": [30, 232, 840, 175] },
+    "preuve": "lien-a-prouver"
+  },
+  {
+    "annee": 1692,
+    "date": "8 août 1692",
+    "titre": "Baptême de Julienne Pellan",
+    "texte": "Sans doute la future femme de Jean Henry.",
+    "personnes": ["julienne-pellan-1692", "olivier-pellan-1654", "olive-bouttier-1652"],
+    "lieu": "plouasne",
+    "document": "1692",
+    "extrait": { "document": "1692", "cadre": [15, 25, 1140, 95] },
+    "preuve": "lien-a-prouver"
+  },
+  {
+    "annee": 1693,
+    "titre": "Naissance de Charlotte",
+    "texte": "Guillaume et Étiennette donnent à leur fille le prénom de sa grand-mère. Elle épousera Guillaume Pellan.",
+    "personnes": ["guillaume-henry-1658", "etiennette-reslou", "charlotte-robert"],
+    "preuve": "arbre-en-ligne"
+  },
+  {
+    "annee": 1696,
+    "titre": "Naissance de Jean",
+    "personnes": ["jean-henry-1696", "guillaume-henry-1658", "etiennette-reslou"],
+    "preuve": "arbre-en-ligne"
+  },
+  {
+    "annee": 1702,
+    "titre": "Mort de Guillaume, le fils",
+    "personnes": ["guillaume-henry-1658"],
+    "preuve": "arbre-en-ligne"
+  },
+  {
+    "annee": 1717,
+    "date": "21 septembre 1717",
+    "titre": "Jean se fiance avec une veuve",
+    "texte": "Julienne Pellan a perdu son premier mari, Guillaume Saudrais. La mère de Jean est là.",
+    "personnes": ["jean-henry-1696", "julienne-pellan-1692", "etiennette-reslou"],
+    "lieu": "plouasne",
+    "document": "1717",
+    "extrait": { "document": "1717", "cadre": [190, 62, 740, 145] },
+    "preuve": "lien-a-prouver"
+  },
+  {
+    "annee": 1718,
+    "titre": "Françoise naît à la Planche",
+    "texte": "C'est le premier enfant de Jean et Julienne.",
+    "personnes": ["jean-henry-1696", "julienne-pellan-1692"],
+    "lieu": "planche",
+    "preuve": "lien-a-prouver"
+  },
+  {
+    "annee": 1721,
+    "date": "26 mars 1721",
+    "titre": "Baptême d'un petit Jean",
+    "texte": "Il est sans doute notre Jean Héry.",
+    "personnes": ["jean-hery-1721", "jean-henry-1696", "julienne-pellan-1692"],
+    "lieu": "flechais",
+    "document": "1721",
+    "extrait": { "document": "1721", "cadre": [90, 10, 840, 150] },
+    "preuve": "lien-a-prouver"
+  },
+  {
+    "annee": 1725,
+    "date": "13 avril 1725",
+    "titre": "Mort de Julienne Pellan",
+    "texte": "On l'enterre à Plouasne. Elle avait trente-deux ans et vivait à la Fléchais. C'est sans doute la mère du petit Jean, qui a quatre ans.",
+    "personnes": ["julienne-pellan-1692", "jean-henry-1696", "jean-hery-1721"],
+    "lieu": "flechais",
+    "document": "1725s",
+    "extrait": { "document": "1725s", "cadre": [152, 2, 700, 130] },
+    "preuve": "lien-a-prouver"
+  },
+  {
+    "annee": 1725,
+    "date": "14 novembre 1725",
+    "titre": "Jean épouse une autre Julienne",
+    "texte": "Julienne Boulanger. On la retrouve à Saint-Pern en 1743.",
+    "personnes": ["jean-henry-1696"],
+    "lieu": "plouasne",
+    "document": "1725",
+    "extrait": { "document": "1725", "cadre": [440, 80, 780, 140] },
+    "preuve": "lien-a-prouver"
+  },
+  {
+    "annee": 1727,
+    "date": "20 février 1727",
+    "titre": "Olivier est baptisé",
+    "texte": "La famille vit à Callouët.",
+    "personnes": ["jean-henry-1696"],
+    "lieu": "callouet",
+    "document": "1727",
+    "extrait": { "document": "1727", "cadre": [180, 20, 700, 170] },
+    "preuve": "lien-a-prouver"
+  },
+  {
+    "annee": 1744,
+    "date": "10 septembre 1744",
+    "titre": "Mort de Jean Henry, le père",
+    "texte": "À Saint-Pern, à la maison noble des Fontaines. Vingt mois plus tôt, sa seconde femme y mettait au monde un petit François.",
+    "personnes": ["jean-henry-1696", "jean-hery-1721"],
+    "lieu": "fontaines",
+    "document": "1744",
+    "extrait": { "document": "1744", "cadre": [105, 12, 800, 145] },
+    "preuve": "lien-a-prouver"
+  },
+  {
+    "annee": 1747,
+    "date": "21 septembre 1747",
+    "titre": "La promesse de Jean et Perrine",
+    "texte": "À Saint-Pern, devant la mère de Perrine.",
+    "personnes": ["jean-hery-1721", "perrine-le-sage-1716", "helene-giclais-1683"],
+    "lieu": "saint-pern",
+    "document": "1747f"
+  },
+  {
+    "annee": 1747,
+    "date": "26 octobre 1747",
+    "titre": "Jean Héry épouse Perrine Le Sage",
+    "texte": "Un témoin signe tout en capitales : Eustache Delahais.",
+    "personnes": ["jean-hery-1721", "perrine-le-sage-1716"],
+    "lieu": "saint-pern",
+    "document": "1747",
+    "extrait": { "document": "1747", "cadre": [585, 75, 515, 75] }
+  },
+  {
+    "annee": 1748,
+    "date": "5 novembre 1748",
+    "titre": "Naissance de Julien",
+    "texte": "Sa marraine s'appelle Julienne Boulanger. Il ne vit qu'un mois.",
+    "personnes": ["julien-hery-1748", "jean-hery-1721", "perrine-le-sage-1716"],
+    "lieu": "saint-pern",
+    "document": "1748",
+    "extrait": { "document": "1748", "cadre": [85, 60, 560, 65] }
+  },
+  {
+    "annee": 1750,
+    "date": "31 juillet 1750",
+    "titre": "Jean naît au Haut-Épinay",
+    "texte": "Baptisé le jour même, sur du papier taxé deux sols.",
+    "personnes": ["jean-henry-1750", "jean-hery-1721", "perrine-le-sage-1716"],
+    "lieu": "haut-epinay",
+    "document": "1750",
+    "extrait": { "document": "1750", "cadre": [90, 12, 900, 235] }
+  },
+  {
+    "annee": 1754,
+    "date": "31 juillet 1754",
+    "titre": "Naissance de Jean-Baptiste Tostivint",
+    "texte": "À la Camas, à Landujan. Il sera prêtre, puis guillotiné sous la Terreur. Sa mère est cousine germaine de Joseph Tostivint, un ancêtre des Gérard.",
+    "personnes": ["francoise-gougeon-1697"],
+    "familles": ["gerard"],
+    "lieu": "camas",
+    "document": "1754",
+    "extrait": { "document": "1754", "cadre": [0, 60, 1400, 130] }
+  },
+  {
+    "annee": 1757,
+    "date": "3 juin 1757",
+    "titre": "Julienne naît à la Gaufetière",
+    "texte": "C'est le premier acte qui montre la famille à Landujan.",
+    "personnes": ["julienne-henry-1757", "jean-hery-1721", "perrine-le-sage-1716", "jean-henry-1750"],
+    "lieu": "gaufetiere",
+    "document": "1757",
+    "extrait": { "document": "1757", "cadre": [25, 8, 940, 122] }
+  },
+  {
+    "annee": 1758,
+    "date": "31 janvier 1758",
+    "titre": "Un Guillaume Héry se marie à Saint-Pern",
+    "texte": "« Fils majeur de feu jean ». Sans doute le demi-frère de Jean, né à Plouasne en 1728.",
+    "personnes": ["jean-hery-1721"],
+    "lieu": "saint-pern",
+    "preuve": "lien-a-prouver"
+  },
+  {
+    "annee": 1767,
+    "date": "24 novembre 1767",
+    "titre": "Jean se remarie",
+    "texte": "Perrine Le Sage est morte dans l'année. Mathurine Charnal vient d'Évran.",
+    "personnes": ["jean-hery-1721", "mathurine-charnal", "jean-henry-1750"],
+    "lieu": "landujan",
+    "document": "1767",
+    "extrait": { "document": "1767", "cadre": [60, 160, 860, 95] }
+  },
+  {
+    "annee": 1768,
+    "date": "26 janvier 1768",
+    "titre": "Anne naît, son frère signe",
+    "texte": "Jean a 17 ans. Il est le parrain de sa demi-sœur. C'est la plus ancienne signature connue de la famille.",
+    "personnes": ["anne-henry-1768", "jean-hery-1721", "mathurine-charnal", "jean-henry-1750"],
+    "lieu": "gaufetiere",
+    "document": "1768",
+    "extrait": { "document": "1768", "cadre": [20, 165, 640, 72] }
+  },
+  {
+    "annee": 1778,
+    "date": "17 février 1778",
+    "titre": "Jean épouse Anne Guerro",
+    "texte": "Il est « originaire de Saint-Pern et domicilié à Landujan ».",
+    "personnes": ["jean-henry-1750", "anne-guerro-1753", "julien-guerro-1729", "francoise-gerniguen-1727"],
+    "lieu": "saint-pern",
+    "document": "1778",
+    "extrait": { "document": "1778", "cadre": [300, 105, 600, 90] }
+  },
+  {
+    "annee": 1780,
+    "date": "26 février 1780",
+    "titre": "François, le dernier enfant connu",
+    "texte": "Son parrain s'appelle François Héry. Avant lui, il y a eu Guillaume en 1775 et Olivier en 1777 : les prénoms des trois demi-frères probables de Jean Héry.",
+    "personnes": ["francois-joseph-henry-1780", "jean-hery-1721", "mathurine-charnal"],
+    "lieu": "gaufetiere",
+    "document": "1780",
+    "extrait": { "document": "1780", "cadre": [20, 12, 1090, 165] }
+  },
+  {
+    "annee": 1782,
+    "date": "19 août 1782",
+    "titre": "Une petite voisine naît à l'Aubriais",
+    "texte": "Marie Gabrielle Brindegeon. La ferme n'est pas encore celle des Henry.",
+    "lieu": "aubriais",
+    "document": "1782b",
+    "extrait": { "document": "1782b", "cadre": [20, 112, 700, 75] }
+  },
+  {
+    "annee": 1782,
+    "date": "20 août 1782",
+    "titre": "Le lendemain, Jean François naît",
+    "texte": "À la Ville-ès-Hamon. On l'appellera Jean.",
+    "personnes": ["jean-francois-henry-1782", "jean-henry-1750", "anne-guerro-1753"],
+    "lieu": "ville-es-hamon",
+    "document": "1782",
+    "extrait": { "document": "1782", "cadre": [40, 18, 500, 155] }
+  },
+  {
+    "annee": 1787,
+    "date": "13 février 1787",
+    "titre": "Anne se marie, deux invités signent",
+    "texte": "François Henry et Pierre Bunel viennent sans doute de Saint-Pern, de chez Guillaume, le demi-frère probable de Jean Héry.",
+    "personnes": ["anne-henry-1768", "jean-hery-1721", "mathurine-charnal"],
+    "lieu": "landujan",
+    "document": "1787",
+    "extrait": { "document": "1787", "cadre": [60, 500, 1040, 165] }
+  },
+  {
+    "annee": 1791,
+    "titre": "L'abbé Tostivint refuse le serment",
+    "texte": "La loi demande aux prêtres de jurer fidélité à la Constitution civile du clergé. Vicaire à Évran, il ne le fait pas.",
+    "familles": ["gerard"]
+  },
+  {
+    "annee": 1794,
+    "date": "14 juillet 1794",
+    "titre": "Le prêtre dans les choux",
+    "texte": "À l'aube, les soldats cernent le manoir du Moulin-Tizon. Ils trouvent l'abbé Tostivint caché dans le potager.",
+    "familles": ["gerard"],
+    "lieu": "moulin-tizon"
+  },
+  {
+    "annee": 1794,
+    "date": "26 juillet 1794",
+    "titre": "L'abbé Tostivint est guillotiné à Rennes",
+    "texte": "Avec lui meurent Alexis de Bédée et sa femme Françoise Brunet, qui l'avaient caché, et l'abbé Michel Chilou. Robespierre tombe le lendemain.",
+    "familles": ["gerard"]
+  },
+  {
+    "annee": 1795,
+    "date": "27 septembre 1795",
+    "titre": "Naissance de Marie Julienne Rosty",
+    "texte": "À Miniac, le 5 vendémiaire an 4 du calendrier de la Révolution.",
+    "personnes": ["marie-julienne-rosty-1795", "mathurin-rosty-d1802", "julienne-dinge-1759"],
+    "lieu": "miniac"
+  },
+  {
+    "annee": 1799,
+    "date": "15 août 1799",
+    "titre": "Mort de Jean Héry",
+    "texte": "Deux de ses fils signent : Olivier, 22 ans, et Jean, 49 ans.",
+    "personnes": ["jean-hery-1721", "jean-henry-1750", "olivier-pierre-henry-1777"],
+    "lieu": "gaufetiere",
+    "document": "1799",
+    "extrait": { "document": "1799", "cadre": [30, 140, 950, 262] }
+  },
+  {
+    "annee": 1802,
+    "date": "13 novembre 1802",
+    "titre": "Mort de Mathurin Rosty",
+    "texte": "Au Vieux Four. Sa fille Marie Julienne a 7 ans.",
+    "personnes": ["mathurin-rosty-d1802", "marie-julienne-rosty-1795"],
+    "lieu": "vieux-four"
+  },
+  {
+    "annee": 1811,
+    "date": "29 mars 1811",
+    "titre": "Mort de Julienne Dingé",
+    "texte": "Au Vieux Four aussi. Marie Julienne est orpheline à 15 ans.",
+    "personnes": ["julienne-dinge-1759", "marie-julienne-rosty-1795"],
+    "lieu": "vieux-four"
+  },
+  {
+    "annee": 1813,
+    "date": "16 février 1813",
+    "titre": "Jean François épouse l'orpheline",
+    "texte": "Un conseil de famille a donné son accord. La mariée signe « Marie rosty », d'une main sûre.",
+    "personnes": ["jean-francois-henry-1782", "marie-julienne-rosty-1795", "jean-henry-1750", "anne-guerro-1753"],
+    "lieu": "irodouer",
+    "document": "1813s",
+    "extrait": { "document": "1813s", "cadre": [30, 36, 800, 85] }
+  },
+  {
+    "annee": 1815,
+    "date": "17 juillet 1815",
+    "titre": "Jean Marie naît au Champ-au-Merle",
+    "texte": "Le registre était muet depuis huit semaines.",
+    "personnes": ["jean-marie-henry-1815", "jean-francois-henry-1782", "marie-julienne-rosty-1795"],
+    "lieu": "champ-au-merle",
+    "document": "1815",
+    "extrait": { "document": "1815", "cadre": [175, 280, 1135, 160] }
+  },
+  {
+    "annee": 1816,
+    "date": "4 novembre 1816",
+    "titre": "Anne meurt au Chalonge",
+    "texte": "À 48 ans, l'automne où Landujan enterre une centaine de personnes.",
+    "personnes": ["anne-henry-1768"],
+    "lieu": "landujan",
+    "document": "1816d",
+    "extrait": { "document": "1816d", "cadre": [155, 365, 1100, 110] }
+  },
+  {
+    "annee": 1816,
+    "date": "25 novembre 1816",
+    "titre": "Marie meurt à Treglodé",
+    "texte": "Trois semaines après sa demi-sœur Anne. Elle a environ 55 ans.",
+    "personnes": ["marie-henry-1761"],
+    "lieu": "landujan"
+  },
+  {
+    "annee": 1816,
+    "date": "9 décembre 1816",
+    "titre": "Marie naît au Champ-au-Merle",
+    "texte": "Les enterrements viennent presque de cesser.",
+    "personnes": ["marie-henry-1816", "jean-francois-henry-1782", "marie-julienne-rosty-1795"],
+    "lieu": "champ-au-merle",
+    "document": "1816",
+    "extrait": { "document": "1816", "cadre": [105, 125, 1200, 140] }
+  },
+  { "annee": 1818, "titre": "Mort d'Anne Guerro", "personnes": ["anne-guerro-1753"] },
+  {
+    "annee": 1819,
+    "date": "8 janvier 1819",
+    "titre": "Jean Baptiste meurt à dix-neuf jours",
+    "texte": "Vers six heures du soir.",
+    "personnes": ["jean-baptiste-henry-1818", "jean-francois-henry-1782", "marie-julienne-rosty-1795"],
+    "lieu": "champ-au-merle",
+    "document": "1819",
+    "extrait": { "document": "1819", "cadre": [120, 440, 1190, 240] }
+  },
+  {
+    "annee": 1822,
+    "date": "1er juillet 1822",
+    "titre": "Mort de Jean, à 71 ans",
+    "personnes": ["jean-henry-1750"]
+  },
+  {
+    "annee": 1826,
+    "date": "7 août 1826",
+    "titre": "Pierre naît au Champ-au-Merle",
+    "texte": "Son père le présente au maire le lendemain, à dix heures.",
+    "personnes": ["pierre-henry-1826", "jean-francois-henry-1782", "marie-julienne-rosty-1795"],
+    "lieu": "champ-au-merle",
+    "document": "1826",
+    "extrait": { "document": "1826", "cadre": [150, 150, 560, 110] }
+  },
+  { "annee": 1835, "titre": "Mort de Marie Julienne Rosty", "personnes": ["marie-julienne-rosty-1795"] },
+  {
+    "annee": 1853,
+    "date": "17 octobre 1853",
+    "titre": "Pierre épouse Marguerite Gernigon",
+    "texte": "À La Chapelle-du-Lou.",
+    "personnes": ["pierre-henry-1826", "marguerite-gernigon-1827"],
+    "lieu": "chapelle-du-lou",
+    "document": "1853",
+    "extrait": { "document": "1853", "cadre": [520, 2, 480, 97] }
+  },
+  {
+    "annee": 1860,
+    "date": "4 février 1860",
+    "titre": "Jean Marie François naît à La Chapelle-du-Lou",
+    "personnes": ["jean-marie-francois-henry-1860", "pierre-henry-1826", "marguerite-gernigon-1827"],
+    "lieu": "chapelle-du-lou"
+  },
+  {
+    "annee": 1862,
+    "date": "11 avril 1862",
+    "titre": "Julien naît à Irodouër",
+    "personnes": ["julien-henry-1862", "pierre-henry-1826", "marguerite-gernigon-1827"],
+    "lieu": "irodouer"
+  },
+  {
+    "annee": 1863,
+    "date": "29 mai 1863",
+    "titre": "François Marie naît à la Ville Péan",
+    "texte": "À six heures et demie du matin, tout près du Vieux Four.",
+    "personnes": ["francois-marie-henry-1863", "pierre-henry-1826", "marguerite-gernigon-1827"],
+    "lieu": "ville-pean",
+    "document": "1863",
+    "extrait": { "document": "1863", "cadre": [560, 105, 540, 130] }
+  },
+  {
+    "annee": 1865,
+    "date": "17 septembre 1865",
+    "titre": "Mort de Jean François, à 83 ans",
+    "texte": "Né sous Louis XVI, il meurt sous Napoléon III.",
+    "personnes": ["jean-francois-henry-1782"]
+  },
+  {
+    "annee": 1871,
+    "date": "15 mars 1871",
+    "titre": "Naissance de François Lesvier",
+    "texte": "Le futur père d'Anna.",
+    "personnes": ["francois-lesvier-1871"],
+    "lieu": "landujan",
+    "document": "1891"
+  },
+  {
+    "annee": 1881,
+    "date": "14 novembre 1881",
+    "titre": "Jean Marie François part pour quatre ans",
+    "texte": "Il a tiré le n° 9. Il rentre le 24 septembre 1885.",
+    "personnes": ["jean-marie-francois-henry-1860"],
+    "lieu": "becherel",
+    "document": "1880",
+    "extrait": { "document": "1880", "cadre": [30, 535, 870, 200] }
+  },
+  {
+    "annee": 1883,
+    "titre": "Julien est dispensé de service",
+    "texte": "Un frère est déjà soldat. Celui-ci reste à la ferme.",
+    "personnes": ["julien-henry-1862"],
+    "lieu": "becherel",
+    "document": "1882",
+    "extrait": { "document": "1882", "cadre": [165, 460, 860, 270] }
+  },
+  {
+    "annee": 1885,
+    "date": "27 novembre 1885",
+    "titre": "François Marie part à l'armée",
+    "texte": "Dix mois au 41e régiment d'infanterie, celui de Rennes. Sa fiche garde son portrait en mots.",
+    "personnes": ["francois-marie-henry-1863"],
+    "document": "1883",
+    "extrait": { "document": "1883", "cadre": [782, 221, 446, 174] }
+  },
+  {
+    "annee": 1892,
+    "date": "23 novembre 1892",
+    "titre": "François Marie perd sa première femme",
+    "texte": "Léonie Buan meurt à Miniac. Il a 29 ans.",
+    "personnes": ["francois-marie-henry-1863"],
+    "lieu": "miniac",
+    "demeure": true
+  },
+  {
+    "annee": 1895,
+    "date": "13 février 1895",
+    "titre": "François Marie épouse Eugénie Lefeuvre",
+    "texte": "Les quatre parents des mariés sont là.",
+    "personnes": [
+      "francois-marie-henry-1863",
+      "eugenie-lefeuvre-1866",
+      "pierre-henry-1826",
+      "marguerite-gernigon-1827",
+      "isidore-lefeuvre-1830",
+      "agathe-coudray-1832"
+    ],
+    "lieu": "saint-pern",
+    "document": "1895",
+    "extrait": { "document": "1895", "cadre": [300, 5, 678, 165] }
+  },
+  {
+    "annee": 1896,
+    "date": "1er décembre 1896",
+    "titre": "François Marie et Eugénie à Plouasne",
+    "texte": "Ils vivent dans la commune des plus anciens Henry. Mary y naîtra en 1901.",
+    "personnes": ["francois-marie-henry-1863", "eugenie-lefeuvre-1866"],
+    "lieu": "plouasne",
+    "demeure": true,
+    "document": "1883",
+    "extrait": { "document": "1883", "cadre": [775, 1112, 436, 234] }
+  },
+  {
+    "annee": 1900,
+    "date": "23 octobre 1900",
+    "titre": "Mort de Julien",
+    "texte": "À Rennes, à 38 ans.",
+    "personnes": ["julien-henry-1862"]
+  },
+  {
+    "annee": 1905,
+    "date": "15 janvier 1905",
+    "titre": "Retour à Landujan",
+    "texte": "L'armée note leur changement d'adresse.",
+    "personnes": ["francois-marie-henry-1863", "eugenie-lefeuvre-1866"],
+    "lieu": "landujan",
+    "demeure": true
+  },
+  {
+    "annee": 1907,
+    "titre": "Naissance d'Anna Lesvier",
+    "texte": "À Landujan.",
+    "personnes": ["anna-lesvier-1907"],
+    "lieu": "landujan"
+  },
+  {
+    "annee": 1908,
+    "date": "juillet 1908",
+    "titre": "François naît à la Ville Thébault",
+    "texte": "Son père signe l'acte : « Henry ».",
+    "personnes": ["francois-henry-1908", "francois-marie-henry-1863", "eugenie-lefeuvre-1866"],
+    "lieu": "ville-thebault",
+    "document": "1908",
+    "extrait": { "document": "1908", "cadre": [0, 62, 740, 172] }
+  },
+  {
+    "annee": 1911,
+    "titre": "Cinq à la Ville Thébault",
+    "texte": "Les parents, Mary, Joseph et François, deux ans.",
+    "personnes": ["francois-marie-henry-1863", "eugenie-lefeuvre-1866", "francois-henry-1908"],
+    "lieu": "ville-thebault",
+    "document": "1911",
+    "extrait": { "document": "1911", "cadre": [462, 2, 1010, 487] }
+  },
+  {
+    "annee": 1914,
+    "date": "2 août 1914",
+    "titre": "Le père d'Anna est mobilisé",
+    "texte": "Il a 43 ans. On le renvoie le 29 août, puis on le rappelle le 1er mars 1915.",
+    "personnes": ["francois-lesvier-1871", "anna-lesvier-1907"],
+    "lieu": "landujan",
+    "document": "1914",
+    "extrait": { "document": "1914", "cadre": [20, 20, 780, 115] }
+  },
+  {
+    "annee": 1917,
+    "date": "4 septembre 1917",
+    "titre": "L'armée rend François Lesvier à sa ferme",
+    "texte": "Il est « détaché agricole dans ses foyers ».",
+    "personnes": ["francois-lesvier-1871", "anna-lesvier-1907"],
+    "lieu": "landujan",
+    "document": "1914",
+    "extrait": { "document": "1914", "cadre": [45, 330, 700, 55] }
+  },
+  {
+    "annee": 1921,
+    "titre": "Anna, domestique à l'Aubriais",
+    "texte": "Elle a 13 ou 14 ans. C'est très probablement elle, dix ans avant son mariage.",
+    "personnes": ["anna-lesvier-1907"],
+    "lieu": "aubriais",
+    "document": "1921",
+    "extrait": { "document": "1921", "cadre": [225, 205, 900, 95] },
+    "preuve": "lien-a-prouver"
+  },
+  {
+    "annee": 1931,
+    "date": "mars 1931",
+    "titre": "Le père et le fils à la Ville Thébault",
+    "texte": "François, 22 ans, est chef de ménage. Son père en a 67. On le note encore cultivateur.",
+    "personnes": ["francois-henry-1908", "francois-marie-henry-1863"],
+    "lieu": "ville-thebault",
+    "document": "1931",
+    "extrait": { "document": "1931", "cadre": [1200, 0, 761, 190] }
+  },
+  {
+    "annee": 1931,
+    "date": "10 novembre 1931",
+    "titre": "François épouse Anna",
+    "personnes": ["francois-henry-1908", "anna-lesvier-1907"]
+  },
+  {
+    "annee": 1936,
+    "titre": "François et Anna à l'Aubriais",
+    "texte": "Le recensement note son métier à lui, cultivateur, et à elle : la même chose.",
+    "personnes": ["francois-henry-1908", "anna-lesvier-1907"],
+    "lieu": "aubriais",
+    "document": "1936",
+    "extrait": { "document": "1936", "cadre": [0, 0, 1420, 174] }
+  },
+  { "annee": 1989, "titre": "Mort d'Anna", "personnes": ["anna-lesvier-1907"] },
+  { "annee": 1990, "titre": "Mort de François", "personnes": ["francois-henry-1908"] }
+]

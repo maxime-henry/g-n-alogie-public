@@ -1,0 +1,301 @@
+{
+  "aubriais": {
+    "nom": "l'Aubriais",
+    "commune": "Landujan",
+    "genre": "hameau",
+    "lat": 48.23688,
+    "lon": -1.99352,
+    "maison": ["henry"],
+    "familles": ["henry"],
+    "texte": "La ferme de [[personne:francois-henry-1908|François]] et [[personne:anna-lesvier-1907|Anna]] en 1936. Une terre noble nommée « Laubriaye », sans doute la même, est citée en 1440. En 1836, la ferme compte 14 hectares et appartient à Eugène Ferron, de Saint-Samson. De 1909 à 1933 au moins, elle est à Victor de Penguern, de Rennes. Les Geffrouais la cultivent de 1876 à 1931 au moins. [[document:1921|En 1921]], leur domestique est très probablement Anna. L'ancienne maison est notée démolie en 1905, une nouvelle en 1907. Le nom s'écrit Loubriais sur la carte de Cassini, L'aubriais dans un baptême de 1782, Laubriais [[document:1835|sur le plan de 1835]]. Les Henry y sont toujours."
+  },
+  "ville-thebault": {
+    "nom": "la Ville Thébault",
+    "commune": "Landujan",
+    "genre": "hameau",
+    "lat": 48.23637,
+    "lon": -1.99918,
+    "maison": ["henry"],
+    "familles": ["henry"],
+    "texte": "[[personne:francois-henry-1908|François]] y naît en juillet 1908. En 1911, ils sont [[document:1911|cinq dans la maison]]. En 1931, le père et le fils [[document:1931|y vivent à deux]]. L'Aubriais, où il travaillera, est à 400 mètres."
+  },
+  "gaufetiere": {
+    "nom": "la Gaufetière",
+    "commune": "Landujan",
+    "genre": "hameau",
+    "lat": 48.26213,
+    "lon": -1.99738,
+    "maison": ["henry"],
+    "familles": ["henry"],
+    "texte": "C'est ici que les Henry sont restés le plus longtemps : on les y trouve de 1757 à 1813. [[personne:jean-hery-1721|Jean Héry]] y meurt en 1799. Huit au moins de ses enfants y sont nés. Le château du Plessis-Coudray est à 200 mètres."
+  },
+  "ville-es-hamon": {
+    "nom": "la Ville-ès-Hamon",
+    "commune": "Landujan",
+    "genre": "hameau",
+    "lat": 48.2624,
+    "lon": -1.99924,
+    "familles": ["henry"],
+    "texte": "[[personne:jean-francois-henry-1782|Jean François]] y naît le 20 août 1782, à 140 mètres de la Gaufetière. Dans les noms de lieux d'ici, « ville » veut dire ferme ou hameau."
+  },
+  "champ-au-merle": {
+    "nom": "le Champ-au-Merle",
+    "commune": "Landujan",
+    "genre": "hameau",
+    "lat": 48.26434,
+    "lon": -1.98998,
+    "maison": ["henry"],
+    "familles": ["henry"],
+    "texte": "[[personne:jean-francois-henry-1782|Jean François]] et [[personne:marie-julienne-rosty-1795|Marie Julienne]] y vivent dès juillet 1815. Ils ont quitté la Gaufetière, à 700 mètres. Jean Marie y naît en 1815, Marie en 1816, [[personne:pierre-henry-1826|Pierre]] en 1826. Jean Baptiste y meurt en 1819, à dix-neuf jours."
+  },
+  "landujan": {
+    "nom": "Landujan",
+    "commune": "Landujan",
+    "genre": "bourg",
+    "lat": 48.2508,
+    "lon": -1.9963,
+    "familles": ["henry"],
+    "texte": "Le bourg, son église et ses registres. Depuis 1757, l'histoire de la famille passe presque toujours par ici. En octobre et novembre 1816, on y enterre [[document:1816t|près de 90 personnes]]."
+  },
+  "haut-epinay": {
+    "nom": "le Haut-Épinay",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.29038,
+    "lon": -1.96983,
+    "maison": ["henry"],
+    "familles": ["henry"],
+    "texte": "[[personne:jean-henry-1750|Jean]] y naît le 31 juillet 1750. Le curé écrit « haut lepinay »."
+  },
+  "saint-pern": {
+    "nom": "Saint-Pern",
+    "commune": "Saint-Pern",
+    "genre": "bourg",
+    "lat": 48.2886,
+    "lon": -1.988,
+    "familles": ["henry"],
+    "texte": "Trois mariages de la lignée s'y célèbrent : en 1747, en 1778 et en 1895. [[personne:jean-henry-1696|Jean Henry]], sans doute le père de Jean Héry, est enterré dans l'église en 1744. Il est mort tout près, [[lieu:fontaines|aux Fontaines]]."
+  },
+  "fontaines": {
+    "nom": "les Fontaines",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.2884,
+    "lon": -1.9769,
+    "maison": ["henry"],
+    "familles": ["henry"],
+    "texte": "Julienne Boulanger, la seconde femme de Jean Henry, y accouche en janvier 1743. [[personne:jean-henry-1696|Jean]], sans doute le père de Jean Héry, y meurt le 10 septembre 1744. Le curé écrit « la metayrie », puis « la maison noble des fontaines ». Les trois cartes anciennes ont un lieu « les Fontaines » à 800 mètres du clocher : ce doit être là. Le [[lieu:haut-epinay|Haut-Épinay]], où vit Jean Héry en 1750, est à 600 mètres environ."
+  },
+  "ville-pean": {
+    "nom": "la Ville Péan",
+    "commune": "Irodouër",
+    "genre": "hameau",
+    "lat": 48.247,
+    "lon": -1.9144,
+    "maison": ["henry"],
+    "familles": ["henry"],
+    "texte": "[[personne:francois-marie-henry-1863|François Marie]] y naît le 29 mai 1863. La lecture du nom dans l'acte est probable, et la carte d'état-major montre bien la Ville Péan à cet endroit. Le Vieux Four est à 130 mètres."
+  },
+  "vieux-four": {
+    "nom": "le Vieux Four",
+    "commune": "Irodouër",
+    "genre": "hameau",
+    "lat": 48.24683,
+    "lon": -1.91271,
+    "familles": ["henry"],
+    "texte": "[[personne:mathurin-rosty-d1802|Mathurin Rosty]] y meurt en 1802, sa femme [[personne:julienne-dinge-1759|Julienne Dingé]] en 1811. Cinquante ans plus tard, leur arrière-petit-fils François Marie naît à 130 mètres de là."
+  },
+  "perron": {
+    "nom": "le Perron",
+    "commune": "Irodouër",
+    "genre": "hameau",
+    "lat": 48.25366,
+    "lon": -1.94662,
+    "familles": ["henry"],
+    "texte": "En 1813, [[personne:marie-julienne-rosty-1795|Marie Julienne Rosty]], orpheline, vit ici. L'acte écrit « uperon »."
+  },
+  "irodouer": {
+    "nom": "Irodouër",
+    "commune": "Irodouër",
+    "genre": "bourg",
+    "lat": 48.2496,
+    "lon": -1.9497,
+    "familles": ["henry"],
+    "texte": "Jean François et Marie Julienne s'y marient en 1813. Leur fils [[personne:pierre-henry-1826|Pierre]] vit dans la commune en 1863 et encore en 1895."
+  },
+  "callouet": {
+    "nom": "Callouët",
+    "commune": "Plouasne",
+    "genre": "hameau",
+    "lat": 48.30355,
+    "lon": -2.04587,
+    "maison": ["henry"],
+    "familles": ["henry"],
+    "texte": "Olivier, fils de [[personne:jean-henry-1696|Jean]], y est baptisé en février 1727. Charlotte, la sœur de Jean, y vivait déjà en 1721."
+  },
+  "flechais": {
+    "nom": "la Fléchais",
+    "commune": "Plouasne",
+    "genre": "hameau",
+    "lat": 48.30317,
+    "lon": -2.03605,
+    "maison": ["henry"],
+    "familles": ["henry"],
+    "texte": "Le petit Jean de 1721 est « du village de la flechais ». Sa mère, [[personne:julienne-pellan-1692|Julienne Pellan]], y vit sans doute encore quand elle meurt, en avril 1725. Le hameau doit être la Filachais d'aujourd'hui, à 700 mètres de Callouët."
+  },
+  "planche": {
+    "nom": "la Planche",
+    "commune": "Plouasne",
+    "genre": "hameau",
+    "lat": 48.29967,
+    "lon": -2.03032,
+    "maison": ["henry"],
+    "familles": ["henry"],
+    "texte": "Françoise, premier enfant de [[personne:jean-henry-1696|Jean]] et [[personne:julienne-pellan-1692|Julienne]], y naît en 1718."
+  },
+  "plouasne": {
+    "nom": "Plouasne",
+    "commune": "Plouasne",
+    "genre": "bourg",
+    "lat": 48.3009,
+    "lon": -2.007,
+    "familles": ["henry"],
+    "texte": "Les plus anciennes traces de la lignée sont dans ses registres : une permission de mariage du 2 juin 1647 et, sans doute, un baptême du 21 décembre 1609. Deux siècles et demi plus tard, [[personne:francois-marie-henry-1863|François Marie]] et Eugénie reviennent vivre dans la commune, de 1896 à 1905."
+  },
+  "guitte": {
+    "nom": "Guitté",
+    "commune": "Guitté",
+    "genre": "bourg",
+    "lat": 48.2972,
+    "lon": -2.0955,
+    "familles": ["henry"],
+    "texte": "[[personne:guillaume-henry-1658|Guillaume]] y épouse [[personne:etiennette-reslou|Étiennette Reslou]] le 20 février 1683. Une famille Henry noble y vit à la même époque. Rien ne les relie pour l'instant."
+  },
+  "chapelle-du-lou": {
+    "nom": "La Chapelle-du-Lou",
+    "commune": "La Chapelle-du-Lou",
+    "genre": "bourg",
+    "lat": 48.2125,
+    "lon": -1.9913,
+    "familles": ["henry"],
+    "texte": "[[personne:pierre-henry-1826|Pierre]] et [[personne:marguerite-gernigon-1827|Marguerite]] s'y marient le 17 octobre 1853. Leur fils [[personne:jean-marie-francois-henry-1860|Jean Marie François]] y naît en 1860."
+  },
+  "miniac": {
+    "nom": "Miniac-sous-Bécherel",
+    "commune": "Miniac-sous-Bécherel",
+    "genre": "bourg",
+    "lat": 48.2848,
+    "lon": -1.931,
+    "familles": ["henry"],
+    "texte": "[[personne:marie-julienne-rosty-1795|Marie Julienne Rosty]] y naît en 1795. Un siècle plus tard, son petit-fils [[personne:francois-marie-henry-1863|François Marie]] y est cultivateur."
+  },
+  "becherel": {
+    "nom": "Bécherel",
+    "commune": "Bécherel",
+    "genre": "bourg",
+    "lat": 48.2949,
+    "lon": -1.9438,
+    "familles": ["henry"],
+    "texte": "Le juge de paix du canton y siégeait. Le 21 janvier 1813, il réunit le conseil de famille qui autorise le mariage de [[personne:marie-julienne-rosty-1795|Marie Julienne]]. C'est aussi là qu'on tirait au sort les futurs soldats : [[document:1880|le n° 9]] pour Jean Marie François, [[document:1882|le n° 67]] pour Julien."
+  },
+  "evran": {
+    "nom": "Évran",
+    "commune": "Évran",
+    "genre": "bourg",
+    "lat": 48.3822,
+    "lon": -1.9801,
+    "familles": ["henry", "gerard"],
+    "texte": "Le pays de Mathurine Charnal, seconde femme de [[personne:jean-hery-1721|Jean Héry]]. L'abbé Tostivint y est vicaire de 1783 à 1792."
+  },
+  "plessis": {
+    "nom": "le Plessis-Coudray",
+    "commune": "Landujan",
+    "genre": "chateau",
+    "lat": 48.26344,
+    "lon": -1.99555,
+    "familles": ["henry"],
+    "texte": "Le château voisin de la Gaufetière et de la Ville-ès-Hamon. Les Henry ont vécu à 200 mètres de ses murs."
+  },
+  "leauville": {
+    "nom": "Léauville",
+    "commune": "Landujan",
+    "genre": "chateau",
+    "lat": 48.25966,
+    "lon": -1.98358,
+    "familles": ["henry"],
+    "texte": "L'autre château de la commune, à un kilomètre de la Gaufetière."
+  },
+  "camas": {
+    "nom": "la Camas",
+    "commune": "Landujan",
+    "genre": "hameau",
+    "lat": 48.26176,
+    "lon": -1.9881,
+    "familles": ["gerard"],
+    "texte": "Le hameau des parents de l'abbé Tostivint, en 1754. En 1757, un acte les dit à la Haute Cammas. Le repère est posé sur la Basse Cammas, toute proche."
+  },
+  "placis-guillouet": {
+    "nom": "le Placis-Guillouet",
+    "commune": "Landujan",
+    "genre": "hameau",
+    "lat": 48.23044,
+    "lon": -2.01973,
+    "familles": ["henry"],
+    "texte": "À l'automne 1816, Pierre Texier et Rose Rioche y perdent trois enfants en un mois : Joseph, 6 ans, Bernabé, 3 ans, et Rose, deux ans et demi. Le registre écrit « plaisix guillouet »."
+  },
+  "ville-jouanin": {
+    "nom": "la Ville Jouanin",
+    "commune": "Landujan",
+    "genre": "hameau",
+    "lat": 48.24162,
+    "lon": -2.02196,
+    "familles": ["henry"],
+    "texte": "Les 23 et 24 octobre 1816, Mathurin Frabot, marchand, vient déclarer la mort de deux de ses fils, un jour après l'autre."
+  },
+  "moulin-tizon": {
+    "nom": "le Moulin-Tizon",
+    "commune": "Landujan",
+    "genre": "chateau",
+    "lat": 48.24372,
+    "lon": -2.01095,
+    "familles": ["gerard", "henry"],
+    "texte": "Le manoir des Bédée. L'abbé Tostivint y fait la classe à leurs enfants vers 1780. Il y est arrêté le 14 juillet 1794. Le repère est posé au lieu-dit Tizon. Les Henry vivent alors à [[lieu:gaufetiere|la Gaufetière]], dans la même commune."
+  },
+  "chateau-du-lou": {
+    "nom": "le château du Lou",
+    "commune": "La Chapelle-du-Lou",
+    "genre": "chateau",
+    "lat": 48.20922,
+    "lon": -1.9907,
+    "familles": ["henry", "gerard"],
+    "texte": "Pendant la Révolution, l'abbé Tostivint y conduit en secret, de nuit, la procession de la Fête-Dieu dans le parc."
+  },
+  "montauban": {
+    "nom": "Montauban",
+    "commune": "Montauban-de-Bretagne",
+    "genre": "bourg",
+    "lat": 48.1972,
+    "lon": -2.0436,
+    "familles": ["gerard"],
+    "texte": "La garnison qui arrête l'abbé Tostivint vient d'ici. Le juge de paix l'y interroge le jour même, le 14 juillet 1794."
+  },
+  "montfort": {
+    "nom": "Montfort",
+    "commune": "Montfort-sur-Meu",
+    "genre": "bourg",
+    "lat": 48.1383,
+    "lon": -1.9561,
+    "familles": ["gerard"],
+    "texte": "Le chef-lieu du district. L'abbé Tostivint et Alexis de Bédée y sont interrogés le 15 juillet 1794, puis envoyés à Rennes."
+  },
+  "rennes": {
+    "nom": "la place du Palais",
+    "commune": "Rennes",
+    "genre": "bourg",
+    "precision": "Rennes",
+    "lat": 48.11204,
+    "lon": -1.67758,
+    "familles": ["gerard"],
+    "texte": "Place de l'Égalité sous la Révolution, place du Parlement-de-Bretagne aujourd'hui. L'abbé Tostivint y est guillotiné le 26 juillet 1794."
+  }
+}

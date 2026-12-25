@@ -1,0 +1,98 @@
+{
+  "titre": "Le défi du curé",
+  "chapeau": "Dix mots écrits il y a longtemps. Saurez-vous les lire ?",
+  "image": { "document": "1747", "cadre": [400, 300, 500, 100] },
+  "resultats": [
+    { "des": 10, "texte": "Sans faute. Le recteur de Plouasne peut vous confier son registre." },
+    {
+      "des": 5,
+      "texte": "Bien lu. Encore un peu d’entraînement et vous lirez « ne scavoir signer » les yeux fermés."
+    },
+    {
+      "des": 0,
+      "texte": "Les curés écrivaient vite et mal. Ouvrez un acte et touchez les mots : ça vient avec l’habitude."
+    }
+  ],
+  "questions": [
+    {
+      "famille": "henry",
+      "document": "1717",
+      "cadre": [140, 28, 400, 62],
+      "question": "Le curé date son acte. Quel mois est-ce ?",
+      "reponses": ["Septembre", "Juillet", "Décembre"],
+      "explication": "Le 21 7bre 1717. « 7bre » se lit « sept-embre »."
+    },
+    {
+      "famille": "henry",
+      "document": "1747",
+      "cadre": [400, 300, 500, 100],
+      "question": "Ce témoin signe en capitales. Comment s'appelle-t-il ?",
+      "reponses": ["Eustache Delahais", "Auguste Delahaye", "Ernest Delahais"],
+      "explication": "Il écrit EUSTACHE DELAHAIS. Le curé, lui, écrit « de la haye »."
+    },
+    {
+      "famille": "henry",
+      "document": "1750",
+      "cadre": [430, 8, 290, 240],
+      "question": "Que fait ce dessin au milieu d'un baptême ?",
+      "reponses": ["C'est un impôt sur le papier", "C'est la marque du curé", "C'est le blason du parrain"],
+      "explication": "« Bretagne, deux sols » : le papier des registres était taxé, avec des hermines pour décor."
+    },
+    {
+      "famille": "henry",
+      "document": "1683",
+      "cadre": [430, 570, 600, 80],
+      "question": "Les témoins « ont déclaré »…",
+      "reponses": ["ne savoir signer", "ne servir aucun seigneur", "ne savoir soigner"],
+      "explication": "« ne scavoir signer ». On retrouve la formule pendant plus de deux siècles."
+    },
+    {
+      "famille": "henry",
+      "document": "1813s",
+      "cadre": [44, 40, 345, 64],
+      "question": "Ce nom est au bas d'un mariage de 1813, et déjà sous un acte de 1799. Qui l'a écrit ?",
+      "reponses": ["Le père du marié", "Le marié", "Le maire"],
+      "explication": "Sans doute Jean, 62 ans, le père. En 1853, son fils dira qu'il ne sait pas signer."
+    },
+    {
+      "famille": "henry",
+      "document": "1782b",
+      "cadre": [280, 118, 240, 66],
+      "question": "Dans quel hameau naît cette petite fille, en 1782 ?",
+      "reponses": ["L'Aubriais", "L'Auberge", "Landujan"],
+      "explication": "L'aubriais. François y sera cultivateur 154 ans plus tard."
+    },
+    {
+      "famille": "henry",
+      "document": "1767",
+      "cadre": [660, 0, 230, 46],
+      "question": "Et ce marié de 1767 ?",
+      "reponses": ["jan henri", "jan heri", "jean henry"],
+      "explication": "« jan henri ». Six lignes plus bas, le même curé écrit « jan heri »."
+    },
+    {
+      "famille": "henry",
+      "document": "1883",
+      "cadre": [784, 288, 190, 38],
+      "question": "L'armée décrit François Marie. De quelle couleur sont ses yeux ?",
+      "reponses": ["Noirs", "Bleus", "Gris"],
+      "explication": "« yeux noirs ». Et aussi : cheveux châtains, visage ovale, 1 m 61."
+    },
+    {
+      "famille": "henry",
+      "document": "1931",
+      "cadre": [1712, 40, 249, 130],
+      "question": "À côté du père de François, 67 ans, un mot est barré. Lequel ?",
+      "reponses": ["Néant", "Enfant", "Fermier"],
+      "explication": "« Néant » : sans métier. Le mot est barré, et remplacé par « cultivateur »."
+    },
+    {
+      "famille": "henry",
+      "document": "1936",
+      "cadre": [1740, 14, 190, 80],
+      "question": "Le métier de François, en 1936 ?",
+      "reponses": ["Cultivateur", "Couturier", "Curé"],
+      "explication": "« cultiv » : cultivateur, à l'Aubriais."
+    }
+  ]
+}

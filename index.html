@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Exploration généalogique</title>
+<meta name="claude:search" content="Enquêtes dans l'arbre de la famille Henry : les actes, la frise, la carte et les récits de huit branches autour de Landujan, en Bretagne, de 1555 à 2005. On y lit les registres mot à mot, et on suit les ancêtres année par année sur des cartes anciennes. Aucune personne vivante n'y figure.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preload" href="interface/polices/eb-garamond-italique.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="interface/style.css">
+<script type="module" src="interface/app.js"></script>
+</head>
+<body>
+
+<svg width="0" height="0" class="reserve" aria-hidden="true"><defs>
+  <symbol id="i-arbre" viewBox="0 0 24 24"><path d="M2.800 17.500a9.200 9.200 0 0 1 18.400 0M8 17.500a4 4 0 0 1 8 0M12 8.300v5.200M5.500 11l3.700 3.600M18.500 11l-3.700 3.600M2.800 17.500H8M16 17.500h5.200"/></symbol>
+  <symbol id="i-documents" viewBox="0 0 24 24"><path d="M7.500 3.500h6.300l4.700 4.700v10.300a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2zM13.500 3.800v4.700h4.700M8.800 12.500h6.400M8.800 16h4.400"/></symbol>
+  <symbol id="i-frise" viewBox="0 0 24 24"><path d="M6 3v18M11 6.500h9M11 12h6M11 17.500h9"/><circle cx="6" cy="6.500" r="1.900"/><circle cx="6" cy="12" r="1.900"/><circle cx="6" cy="17.500" r="1.900"/></symbol>
+  <symbol id="i-lieux" viewBox="0 0 24 24"><path d="M12 21c-4.400-4.700-6.700-8.200-6.700-11.200a6.700 6.700 0 0 1 13.400 0c0 3-2.300 6.500-6.700 11.200z"/><circle cx="12" cy="9.800" r="2.400"/></symbol>
+  <symbol id="i-vie" viewBox="0 0 24 24"><path d="M3.500 11.500L12 4.500l8.500 7M6 9.800V19.500h12V9.800M10 19.500v-5h4v5M16 5v2.500"/></symbol>
+  <symbol id="i-recit" viewBox="0 0 24 24"><path d="M12 6.600C10 5.100 7 4.600 3.500 5v13.300c3.300-.4 6.500.1 8.500 1.600 2-1.500 5.200-2 8.500-1.600V5C17 4.600 14 5.100 12 6.600zM12 6.600v13.300"/></symbol>
+  <symbol id="i-loupe" viewBox="0 0 24 24"><circle cx="10.800" cy="10.800" r="6.300"/><path d="M15.500 15.500l4.700 4.700"/></symbol>
+  <symbol id="i-personne" viewBox="0 0 24 24"><circle cx="12" cy="8.200" r="3.900"/><path d="M4.500 20c.9-3.800 3.800-5.700 7.500-5.700s6.600 1.900 7.500 5.700"/></symbol>
+  <symbol id="i-ferme" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></symbol>
+  <symbol id="i-retour" viewBox="0 0 24 24"><path d="M14.500 5.500L8 12l6.500 6.500"/></symbol>
+  <symbol id="i-suite" viewBox="0 0 24 24"><path d="M9.500 5.500L16 12l-6.500 6.500"/></symbol>
+  <symbol id="i-bas" viewBox="0 0 24 24"><path d="M6.500 9.500L12 15l5.500-5.500"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5.500v13M5.500 12h13"/></symbol>
+  <symbol id="i-moins" viewBox="0 0 24 24"><path d="M5.500 12h13"/></symbol>
+  <symbol id="i-entier" viewBox="0 0 24 24"><path d="M4.500 9V6a1.500 1.500 0 0 1 1.500-1.500h3M19.500 9V6A1.500 1.500 0 0 0 18 4.500h-3M4.500 15v3A1.500 1.500 0 0 0 6 19.500h3M19.500 15v3a1.500 1.500 0 0 1-1.500 1.500h-3"/></symbol>
+  <symbol id="i-monte" viewBox="0 0 24 24"><path d="M12 19.500v-14M6 11.300L12 5.300l6 6"/></symbol>
+  <symbol id="i-rejoint" viewBox="0 0 24 24"><path d="M6 4.500v2.500a6 6 0 0 0 6 6 6 6 0 0 0 6-6V4.500M12 13v7"/></symbol>
+  <symbol id="i-marche" viewBox="0 0 24 24"><circle cx="5.500" cy="18.500" r="2"/><circle cx="18.500" cy="5.500" r="2"/><path d="M7.500 18.500h7a3.250 3.250 0 0 0 0-6.500h-5a3.250 3.250 0 0 1 0-6.500h7"/></symbol>
+  <symbol id="i-reperes" viewBox="0 0 24 24"><path d="M2.800 12S6.200 6 12 6s9.200 6 9.200 6-3.400 6-9.200 6-9.200-6-9.200-6z"/><circle cx="12" cy="12" r="2.700"/></symbol>
+  <symbol id="i-joue" viewBox="0 0 24 24"><path d="M8.500 6.200v11.600a.6.6 0 0 0 .91.51l9.300-5.800a.6.6 0 0 0 0-1.020l-9.300-5.800a.6.6 0 0 0-.91.51z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8.700 6.500v11M15.300 6.500v11" stroke-width="3.400"/></symbol>
+  <symbol id="i-liste" viewBox="0 0 24 24"><path d="M9.500 6.500H20M9.500 12H20M9.500 17.500H20"/><circle cx="5" cy="6.500" r=".9"/><circle cx="5" cy="12" r=".9"/><circle cx="5" cy="17.500" r=".9"/></symbol>
+  <symbol id="i-hermine" viewBox="-7 -13 14 21"><path d="M0-7C.9-2.500 2.200 1.500 4.600 5.600 3 4.900 1.400 5.100 0 7.200-1.400 5.100-3 4.900-4.600 5.600-2.200 1.500-.9-2.500 0-7z"/><circle cy="-10" r="1.500"/><circle cx="-3.600" cy="-7.200" r="1.500"/><circle cx="3.600" cy="-7.200" r="1.500"/></symbol>
+</defs></svg>
+
+<header id="tete">
+  <h1><a id="enseigne" href="#accueil"><span id="titre">Exploration généalogique</span></a></h1>
+  <nav id="onglets" aria-label="Rubriques">
+    <a href="#arbre"><svg class="icone" aria-hidden="true"><use href="#i-arbre"/></svg><span>Arbre</span></a>
+    <a href="#frise"><svg class="icone" aria-hidden="true"><use href="#i-frise"/></svg><span>Frise</span></a>
+    <a href="#lieux"><svg class="icone" aria-hidden="true"><use href="#i-lieux"/></svg><span>Carte</span></a>
+    <a href="#documents"><svg class="icone" aria-hidden="true"><use href="#i-documents"/></svg><span>Archives</span></a>
+    <a href="#recit"><svg class="icone" aria-hidden="true"><use href="#i-recit"/></svg><span>Récits</span></a>
+    <a href="#branches"><svg class="icone" aria-hidden="true"><use href="#i-rejoint"/></svg><span>Branches</span></a>
+  </nav>
+  <div class="actions">
+    <a class="rond" href="#moi" aria-label="Qui êtes-vous dans la famille ?"><svg class="icone" aria-hidden="true"><use href="#i-personne"/></svg></a>
+    <button class="rond" id="ouvre-recherche" aria-label="Chercher"><svg class="icone" aria-hidden="true"><use href="#i-loupe"/></svg></button>
+  </div>
+</header>
+
+<main id="vues">
+  <section class="vue defile" id="v-accueil" aria-label="Accueil" hidden></section>
+  <section class="vue" id="v-arbre" aria-label="Arbre" hidden></section>
+  <section class="vue defile" id="v-documents" aria-label="Archives" hidden></section>
+  <section class="vue" id="v-frise" aria-label="Frise" hidden></section>
+  <section class="vue" id="v-lieux" aria-label="Carte" hidden></section>
+  <section class="vue defile" id="v-vie" aria-label="Vie quotidienne" hidden></section>
+  <section class="vue defile" id="v-curiosites" aria-label="Curiosités" hidden></section>
+  <section class="vue defile" id="v-recit" aria-label="Récits" hidden></section>
+  <section class="vue defile" id="v-branches" aria-label="Branches" hidden></section>
+  <p id="attente" role="status">Ouverture des registres…</p>
+</main>
+
+<aside id="fiche" role="dialog" aria-labelledby="fiche-titre" inert>
+  <div class="poignee">
+    <button class="rond doux" id="fiche-retour" aria-label="Revenir à la fiche précédente"><svg class="icone" aria-hidden="true"><use href="#i-retour"/></svg></button>
+    <button class="rond doux" id="fiche-ferme" aria-label="Fermer la fiche"><svg class="icone" aria-hidden="true"><use href="#i-ferme"/></svg></button>
+  </div>
+  <div class="corps"></div>
+</aside>
+
+<div id="visionneuse" role="dialog" aria-modal="true" aria-label="Document" hidden></div>
+<div id="recherche" role="dialog" aria-modal="true" aria-label="Chercher" hidden></div>
+
+<noscript><p class="panne">Cette page a besoin de JavaScript pour dessiner l'arbre et lire les fichiers de données.</p></noscript>
+</body>
+</html>

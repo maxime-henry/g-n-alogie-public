@@ -1,0 +1,369 @@
+{
+  "titre": "Le récit",
+  "court": "Les Henry",
+  "chapeau": "Trois siècles en douze chapitres. Les mots soulignés ouvrent une fiche, les images un document.",
+  "chapitres": [
+    {
+      "titre": "Douze kilomètres",
+      "blocs": [
+        { "type": "image", "document": "cp-landujan", "legende": "L'église de Landujan, au début du XXe siècle" },
+        {
+          "type": "texte",
+          "texte": "Toutes les maisons connues des Henry, de 1718 à 1936, tiennent dans un cercle de douze kilomètres de large. Le clocher de Saint-Pern n'est pas loin du milieu."
+        },
+        {
+          "type": "texte",
+          "texte": "La famille a déménagé souvent, et jamais loin. Mises bout à bout, toutes ses étapes font trente-cinq kilomètres. Voici ce que les registres en racontent."
+        }
+      ]
+    },
+    {
+      "titre": "Un mariage à Plouasne",
+      "date": "1609-1658",
+      "blocs": [
+        { "type": "extrait", "document": "1647", "cadre": [20, 15, 800, 140] },
+        {
+          "type": "texte",
+          "texte": "Le 2 juin 1647, le curé de Plouasne donne à [[personne:guillaume-henry-1609|Guillaume Henry]] et Raouline Perdriel la permission de se marier. Neuf ans plus tôt, la peste touchait la paroisse."
+        },
+        {
+          "type": "texte",
+          "texte": "D'où vient Guillaume ? Entre 1600 et 1641, un seul enfant de ce nom est baptisé à Plouasne. C'est un lundi, le 21 décembre 1609, après midi. Ses parents s'appellent [[personne:julien-henri|Julien Henri]] et [[personne:helaine-le-vacher|Hélaine Le Vacher]]. C'est sans doute lui. À son mariage, il aurait 37 ans."
+        },
+        { "type": "extrait", "document": "1609", "cadre": [160, 14, 1040, 92] },
+        {
+          "type": "texte",
+          "texte": "Leur fils [[personne:guillaume-henry-1658|Guillaume]] est baptisé en mai 1658. C'est sans doute lui qui épouse [[personne:etiennette-reslou|Étiennette Reslou]] à [[lieu:guitte|Guitté]], en février 1683. La mère de la mariée est là. Elle s'appelle Charlotte. Une tache a mangé son nom de famille. Dix ans plus tard, le couple appelle une fille Charlotte."
+        }
+      ]
+    },
+    {
+      "titre": "Jean et les deux Julienne",
+      "date": "1717-1744",
+      "blocs": [
+        { "type": "extrait", "document": "1717", "cadre": [190, 62, 740, 145] },
+        {
+          "type": "texte",
+          "texte": "En 1717, [[personne:jean-henry-1696|Jean]], fils de Guillaume et d'Étiennette, se fiance avec une veuve, [[personne:julienne-pellan-1692|Julienne Pellan]]. Ils vivent à la Planche, puis à la Fléchais. En mars 1721, ils font baptiser un petit Jean."
+        },
+        {
+          "type": "texte",
+          "texte": "En avril 1725, une Julienne Pellan de trente-deux ans, de la Fléchais, [[document:1725s|est enterrée]]. En novembre, un Jean Henry épouse une autre Julienne, Julienne Boulanger. C'est sans doute le même homme. Olivier naît à [[lieu:callouet|Callouët]] en 1727, Guillaume en 1728."
+        },
+        {
+          "type": "texte",
+          "texte": "On retrouve le couple à [[lieu:saint-pern|Saint-Pern]]. En janvier 1743, un petit François naît à la métairie des [[lieu:fontaines|Fontaines]]. Le 10 septembre 1744, un Jean Henry [[document:1744|meurt]] à la maison noble du même nom. C'est sans doute lui. On l'enterre dans l'église."
+        }
+      ]
+    },
+    {
+      "titre": "Un Héry à Saint-Pern",
+      "date": "1747-1750",
+      "blocs": [
+        { "type": "extrait", "document": "1747", "cadre": [585, 75, 515, 75] },
+        {
+          "type": "texte",
+          "texte": "En octobre 1747, dans la même église, un [[personne:jean-hery-1721|Jean Héry]] épouse [[personne:perrine-le-sage-1716|Perrine Le Sage]]. Est-ce l'enfant baptisé en 1721 ? L'année suivante, la marraine de leur premier fils s'appelle Julienne Boulanger."
+        },
+        {
+          "type": "texte",
+          "texte": "Leur fils [[personne:jean-henry-1750|Jean]] naît au [[lieu:haut-epinay|Haut-Épinay]] le 31 juillet 1750. Le curé a changé, l'orthographe aussi : le bébé est un « henri »."
+        }
+      ]
+    },
+    {
+      "titre": "La Gaufetière",
+      "date": "1757-1813",
+      "blocs": [
+        {
+          "type": "image",
+          "document": "cp-plessix",
+          "legende": "Le château du Plessis-Coudray, à 200 mètres de la Gaufetière"
+        },
+        {
+          "type": "texte",
+          "texte": "En juin 1757, la famille est à Landujan. Une petite [[personne:julienne-henry-1757|Julienne]] [[document:1757|y naît]], à [[lieu:gaufetiere|la Gaufetière]], à côté du château du Plessis-Coudray. Les Henry y restent plus de cinquante ans."
+        },
+        { "type": "extrait", "document": "1768", "cadre": [20, 165, 640, 72] },
+        {
+          "type": "texte",
+          "texte": "Perrine meurt en 1767. Avant la fin de l'année, Jean épouse [[personne:mathurine-charnal|Mathurine Charnal]]. Anne naît deux mois après la noce. Son grand frère [[personne:jean-henry-1750|Jean]], 17 ans, est le parrain, et il [[document:1768|signe]] : « jan hanry ». Ce sont les plus anciens mots écrits par un Henry de cette lignée que l'on ait retrouvés."
+        },
+        {
+          "type": "texte",
+          "texte": "Avec ses deux femmes, Jean Héry a eu douze enfants, et neuf au moins se sont mariés. Il meurt en août 1799, « âgé d'environ 80 ans ». Deux de ses fils [[document:1799|signent l'acte]] : « ollivier hanri », « jan hanry »."
+        }
+      ]
+    },
+    {
+      "titre": "L'orpheline du Vieux Four",
+      "date": "1802-1835",
+      "blocs": [
+        { "type": "extrait", "document": "1813s", "cadre": [30, 36, 800, 85] },
+        {
+          "type": "texte",
+          "texte": "[[personne:marie-julienne-rosty-1795|Marie Julienne Rosty]] a 7 ans quand son père meurt au [[lieu:vieux-four|Vieux Four]], à Irodouër. Elle en a 15 quand sa mère y meurt aussi."
+        },
+        {
+          "type": "texte",
+          "texte": "En février 1813, elle veut épouser [[personne:jean-francois-henry-1782|Jean François Henry]]. Elle est mineure. Il faut réunir un conseil de famille devant le juge de paix de Bécherel, publier les bans dans trois communes, puis se présenter à la mairie avec quatre témoins. Trois d'entre eux s'appellent Mathurin. Au bas de l'acte, elle signe « Marie rosty », d'une main sûre. Quarante ans plus tard, son mari dira qu'il ne sait pas écrire son nom."
+        }
+      ]
+    },
+    {
+      "titre": "L'automne 1816",
+      "date": "1815-1819",
+      "blocs": [
+        { "type": "extrait", "document": "1816t", "cadre": [52, 590, 370, 60] },
+        {
+          "type": "texte",
+          "texte": "Le jeune couple s'installe au [[lieu:champ-au-merle|Champ-au-Merle]]. [[personne:jean-marie-henry-1815|Jean Marie]] y naît le 17 juillet 1815, un mois après Waterloo. Le pays s'est soulevé contre Napoléon, et le registre de Landujan est resté muet pendant huit semaines. Est-ce la raison ? Personne ne l'a écrit."
+        },
+        {
+          "type": "texte",
+          "texte": "L'année suivante, tout bascule. En octobre 1816, le maire note une soixantaine de morts, puis vingt-huit en novembre. Il y a beaucoup d'enfants. Au [[lieu:placis-guillouet|Placis-Guillouet]], un couple en perd trois en un mois. Deux filles de Jean Héry meurent aussi : [[personne:anne-henry-1768|Anne]] le 4 novembre, [[personne:marie-henry-1761|Marie]] le 25."
+        },
+        {
+          "type": "texte",
+          "texte": "De quoi meurt-on ? L'acte ne le dit pas. Les récoltes de 1816 ont été mauvaises, mais la faim n'explique sans doute pas tout. Les morts tombent d'un coup, en deux mois, et l'année d'après, quand le pain est le plus cher, la commune n'en compte que treize. Cela ressemble à une épidémie. Un an plus tôt, la dysenterie frappait autour de Dinan, à une vingtaine de kilomètres."
+        },
+        { "type": "extrait", "document": "1819", "cadre": [120, 440, 1190, 240] },
+        {
+          "type": "texte",
+          "texte": "Le 9 décembre, au Champ-au-Merle, naît une petite [[personne:marie-henry-1816|Marie]]. Un frère, [[personne:jean-baptiste-henry-1818|Jean Baptiste]], vient deux ans plus tard. Il vit dix-neuf jours."
+        }
+      ]
+    },
+    {
+      "titre": "Retour au Vieux Four",
+      "date": "1826-1895",
+      "blocs": [
+        { "type": "extrait", "document": "1863", "cadre": [560, 105, 540, 130] },
+        {
+          "type": "texte",
+          "texte": "[[personne:pierre-henry-1826|Pierre]], leur fils, naît au [[lieu:champ-au-merle|Champ-au-Merle]] en 1826. Il ne sait pas signer. Il épouse [[personne:marguerite-gernigon-1827|Marguerite Gernigon]] et part vivre à Irodouër."
+        },
+        {
+          "type": "texte",
+          "texte": "En mai 1863, leur fils [[personne:francois-marie-henry-1863|François Marie]] naît à [[lieu:ville-pean|la Ville Péan]]. La maison est à 130 mètres du Vieux Four, où sa grand-mère était devenue orpheline."
+        }
+      ]
+    },
+    {
+      "titre": "Un portrait en mots",
+      "date": "1881-1905",
+      "blocs": [
+        { "type": "extrait", "document": "1882", "cadre": [165, 460, 860, 270] },
+        {
+          "type": "texte",
+          "texte": "À vingt ans, on tire un numéro à [[lieu:becherel|Bécherel]]. Les deux grands frères de François Marie y passent avant lui. [[personne:jean-marie-francois-henry-1860|Jean Marie François]] tire le 9 : il part presque quatre ans. [[personne:julien-henry-1862|Julien]] tire le 67 et reste à la ferme, « comme frère d'un militaire sous les drapeaux »."
+        },
+        { "type": "extrait", "document": "1883", "cadre": [782, 221, 446, 174] },
+        {
+          "type": "texte",
+          "texte": "Vient le tour de [[personne:francois-marie-henry-1863|François Marie]] vers ses vingt ans. L'armée le décrit : 1 m 61, cheveux châtains, yeux noirs, visage ovale, menton rond. Elle décrit ainsi tous les garçons de son âge. Il passe dix mois au 41e régiment d'infanterie, puis on le retrouve cultivateur à Miniac. Sa première femme, Léonie Buan, y meurt en novembre 1892."
+        },
+        {
+          "type": "texte",
+          "texte": "En février 1895, il épouse [[personne:eugenie-lefeuvre-1866|Eugénie Lefeuvre]] à Saint-Pern. Pierre et Marguerite, 68 et 67 ans, ont fait le chemin. Les parents d'Eugénie sont là aussi. L'année suivante, le couple s'installe à [[lieu:plouasne|Plouasne]], la commune des plus anciens Henry. Il y reste huit ans."
+        }
+      ]
+    },
+    {
+      "titre": "La Ville Thébault",
+      "date": "1905-1911",
+      "blocs": [
+        { "type": "extrait", "document": "1911", "cadre": [462, 2, 1010, 487] },
+        {
+          "type": "texte",
+          "texte": "En janvier 1905, la famille revient à Landujan. [[personne:francois-henry-1908|François]] naît à [[lieu:ville-thebault|la Ville Thébault]] en juillet 1908. Son père [[document:1908|signe l'acte]] : « Henry », comme la famille aujourd'hui."
+        },
+        {
+          "type": "texte",
+          "texte": "Au recensement de 1911, ils sont cinq dans la maison : les parents, Mary, née à Plouasne, Joseph et François, deux ans."
+        }
+      ]
+    },
+    {
+      "titre": "La guerre d'un père",
+      "date": "1914-1918",
+      "blocs": [
+        { "type": "extrait", "document": "1914", "cadre": [20, 20, 780, 115] },
+        {
+          "type": "texte",
+          "texte": "[[personne:anna-lesvier-1907|Anna Lesvier]], la future femme de François, a six ou sept ans en août 1914. Son père, [[personne:francois-lesvier-1871|François Lesvier]], laboureur à Landujan, en a 43. Il est mobilisé dès le premier jour, renvoyé avant la fin du mois, puis rappelé en mars 1915."
+        },
+        {
+          "type": "texte",
+          "texte": "Sa fiche ne dit pas s'il est allé au front. Il passe par l'infanterie, le train, un atelier de Rennes. En septembre 1917, l'armée le rend à la terre : « détaché agricole dans ses foyers ». Anna a dix ans."
+        }
+      ]
+    },
+    {
+      "titre": "L'Aubriais avant les Henry",
+      "date": "1440-1931",
+      "blocs": [
+        { "type": "image", "document": "1835", "legende": "« La ferme de Laubriais » sur le plan de 1835" },
+        {
+          "type": "texte",
+          "texte": "Dans la région, un nom en -ais veut souvent dire « chez ». [[lieu:aubriais|L'Aubriais]] serait donc « chez Aubri ». En 1440, deux nobles de Landujan sont dits « de Laubriaye ». C'est probablement le même lieu."
+        },
+        {
+          "type": "texte",
+          "texte": "En 1836, la ferme compte 14 hectares. Elle appartient à Eugène Ferron, qui habite Saint-Samson, dans les Côtes-du-Nord. D'autres la cultivent : les Collet, les Levacher, les Lemarchand, puis les Geffrouais, de 1876 à 1931 au moins."
+        },
+        {
+          "type": "texte",
+          "texte": "L'ancienne maison est notée démolie en 1905. Une « construction nouvelle » la remplace dans le registre de 1907. Deux ans plus tard, la ferme est à Victor de Penguern, de Rennes."
+        },
+        { "type": "extrait", "document": "1921", "cadre": [225, 205, 900, 95] },
+        {
+          "type": "texte",
+          "texte": "En 1921, les Geffrouais ont une domestique de 13 ou 14 ans, [[document:1921|Anna Lesvier]]. C'est très probablement [[personne:anna-lesvier-1907|la future femme de François]]."
+        }
+      ]
+    },
+    {
+      "titre": "L'Aubriais",
+      "date": "1931-1936",
+      "blocs": [
+        { "type": "extrait", "document": "1931", "cadre": [1200, 0, 761, 190] },
+        {
+          "type": "texte",
+          "texte": "En mars 1931, François a 22 ans. Il vit à la Ville Thébault, seul avec son père. À côté du nom du père, le recensement porte d'abord « néant » : pas de métier. Le mot est barré et remplacé par « cultivateur »."
+        },
+        {
+          "type": "texte",
+          "texte": "En novembre, François épouse [[personne:anna-lesvier-1907|Anna Lesvier]]. En 1936, [[document:1936|on les retrouve]] à [[lieu:aubriais|l'Aubriais]], à 400 mètres de là. Ils en sont sans doute les fermiers : en 1933, elle appartient encore à Victor de Penguern. La ferme existait déjà en 1782 : une petite voisine y naît, la veille du jour où naît Jean François. Leurs baptêmes sont [[document:1782b|sur la même page]]. Les Henry sont toujours à l'Aubriais."
+        },
+        {
+          "type": "vue-du-ciel",
+          "lieu": "aubriais",
+          "legende": "L'Aubriais entre 1950 et 1965, avec ses haies et ses rangs d'arbres. Et aujourd'hui."
+        }
+      ]
+    },
+    {
+      "titre": "L'enquête",
+      "date": "Jean Héry vient-il de Plouasne ?",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Le 26 octobre 1747, [[personne:jean-hery-1721|Jean Héry]] se marie à Saint-Pern. L'acte ne nomme pas ses parents. À Plouasne, un petit Jean Henry a été baptisé vingt-six ans plus tôt. Est-ce lui ? Huit indices le disent."
+        },
+        {
+          "type": "liste",
+          "points": [
+            {
+              "titre": "Le père",
+              "texte": "En janvier 1743, Julienne Boulanger, la seconde femme de Jean Henry, accouche à Saint-Pern, aux Fontaines. En septembre 1744, un Jean Henry y meurt. La famille de Plouasne vivait donc dans la paroisse trois ans avant la noce.",
+              "comparaison": [
+                { "document": "1725", "cadre": [440, 84, 420, 70], "legende": "1725, à Plouasne" },
+                { "document": "1744", "cadre": [100, 18, 420, 70], "legende": "1744, à Saint-Pern" }
+              ]
+            },
+            {
+              "titre": "Deux cousins",
+              "texte": "En 1747, Julien Pellan signe et Guillaume Coudray est là. À Plouasne, Charlotte, la sœur de Jean Henry, a épousé un Pellan. Leur aîné s'appelle Julien. Une de leurs filles a épousé un Guillaume Coudray en 1746.",
+              "comparaison": [
+                { "document": "1747", "cadre": [410, 262, 490, 62], "legende": "« Julien pelan, guillaume Coudray »" },
+                { "document": "1747", "cadre": [70, 322, 325, 62], "legende": "« julien pellan »" }
+              ]
+            },
+            {
+              "titre": "Un frère",
+              "texte": "En janvier 1758, un Guillaume Héry, « fils majeur de feu jean », se marie à Saint-Pern. À Plouasne, Jean Henry et Julienne Boulanger avaient eu un Guillaume en 1728."
+            },
+            {
+              "titre": "Deux invités",
+              "texte": "Le 13 février 1787, [[personne:anne-henry-1768|Anne]], une fille de Jean Héry, [[document:1787|se marie]] à Landujan. François Henry et Pierre Bunel signent. Ces mains, on les connaît : à Saint-Pern et à Plouasne, elles signent chez ce Guillaume Héry. François est son fils, Pierre son gendre. C'est l'indice le plus fort.",
+              "comparaison": [
+                { "document": "1787", "cadre": [108, 572, 452, 90], "legende": "1787, à Landujan" },
+                { "image": "mots/francois-henry-1791.webp", "largeur": 600, "hauteur": 120, "legende": "1791, à Plouasne" }
+              ]
+            },
+            {
+              "titre": "Trois parrains",
+              "texte": "À la Gaufetière, trois enfants de Jean Héry ont un parrain Henry : Guillaume [[document:1775|en 1775]], Olivier [[document:1777|en 1777]], François [[document:1780|en 1780]]. À Plouasne et à Saint-Pern, Jean Henry et Julienne Boulanger avaient eu trois fils avec ces prénoms.",
+              "comparaison": [
+                { "document": "1775", "cadre": [24, 178, 332, 76], "legende": "1775 : « guillaume herry »" },
+                { "document": "1777", "cadre": [68, 140, 300, 62], "legende": "1777 : « ollivier henri »" }
+              ]
+            },
+            {
+              "titre": "Le bon âge",
+              "texte": "En 1747, le marié est majeur : il a au moins 25 ans. Entre 1710 et 1722, dans tout le canton, un seul Jean Henry fils de Jean est baptisé. C'est celui de 1721."
+            },
+            {
+              "titre": "La marraine",
+              "texte": "En 1748, la marraine de son premier enfant s'appelle Julienne Boulanger. En 1757, elle est encore marraine d'une de ses filles. C'est le nom de la seconde femme de Jean Henry. Mais une autre Julienne Boulanger vivait à Saint-Pern : l'indice est faible.",
+              "comparaison": [
+                { "document": "1725", "cadre": [860, 95, 360, 60], "legende": "1725, à Plouasne" },
+                { "document": "1748", "cadre": [85, 165, 460, 60], "legende": "1748, à Saint-Pern" }
+              ]
+            },
+            {
+              "titre": "La distance",
+              "texte": "Les [[lieu:fontaines|Fontaines]], où la famille de Plouasne vit en 1743, sont à 600 mètres environ du [[lieu:haut-epinay|Haut-Épinay]], où Jean Héry a un fils en 1750. Et de là à Callouët, il n'y a que six kilomètres : une heure et quart de marche."
+            }
+          ]
+        },
+        {
+          "type": "encadre",
+          "titre": "Ce qui manque",
+          "textes": [
+            "Aucun acte ne dit que l'enfant de 1721 est le marié de 1747.",
+            "Tout repose aussi sur un seul Jean, mari des deux Julienne. La mort de la première, sept mois avant le second mariage, y fait penser. Le nom de Saudrais et le hameau de Callouët aussi. Un arbre en ligne propose un autre Jean, né la même année.",
+            "Le lien est donc probable, pas prouvé. Dans l'arbre, ces verres-là sont hachurés."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Avis de recherche",
+      "blocs": [
+        { "type": "texte", "texte": "Quelqu'un dans la famille a peut-être la réponse, au fond d'un tiroir." },
+        {
+          "type": "liste",
+          "points": [
+            {
+              "titre": "Un portrait de François et Anna",
+              "texte": "Cette page n'a aucune photo d'eux. De François Marie, elle n'a que les mots de l'armée."
+            },
+            {
+              "titre": "L'année de l'arrivée à l'Aubriais",
+              "texte": "C'est entre mars 1931 et 1936. Un bail, une date gravée, une histoire racontée à table ?"
+            },
+            {
+              "titre": "Comment François a rencontré Anna",
+              "texte": "En 1921, Anna est très probablement domestique à l'Aubriais. En 1926, les Henry vivent à 400 mètres. En 1931, un Mathurin Lesvier, né en 1904, travaille à son tour à l'Aubriais. Était-ce son frère ?"
+            },
+            {
+              "titre": "La mort de François Marie et d'Eugénie",
+              "texte": "Il vit encore en mars 1931. Elle vit encore en 1926, mais n'est plus sur la liste de 1931. Une date, un faire-part, une tombe."
+            },
+            { "titre": "Une photo de l'Aubriais ou de la Ville Thébault", "texte": "Avant 1960, si possible." },
+            {
+              "titre": "Le nom de famille de Charlotte",
+              "texte": "Celui-là, il faudra le chercher à Guitté, dans les registres d'avant 1683."
+            }
+          ]
+        },
+        { "type": "texte", "texte": "Une photo, une lettre, un souvenir ? Montrez-les à Maxime." }
+      ]
+    },
+    {
+      "titre": "D'où ça vient",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "La page s'arrête à François et Anna. Elle ne montre aucune personne vivante."
+        },
+        {
+          "type": "source",
+          "texte": "Registres, recensements, fiche militaire et cartes postales : Archives départementales d'Ille-et-Vilaine. Registres de Plouasne et de Guitté : Archives départementales des Côtes-d'Armor. Cartes et photos aériennes : IGN et BnF, Géoplateforme. Avant 1747 : index Corail du Centre généalogique des Côtes-d'Armor. Les ancêtres en verre pâle viennent d'arbres publiés sur Geneanet et ne sont pas vérifiés."
+        }
+      ]
+    }
+  ]
+}

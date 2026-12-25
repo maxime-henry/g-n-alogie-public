@@ -1,0 +1,45 @@
+[
+  {
+    "id": "landujan",
+    "nom": "Autour de Landujan",
+    "ouest": -2.135,
+    "est": -1.875,
+    "nord": 48.405,
+    "sud": 48.185,
+    "largeur": 1300,
+    "hauteur": 1653,
+    "tuiles": [4, 5],
+    "fondDepart": "em",
+    "fonds": [
+      {
+        "id": "cassini",
+        "nom": "Cassini",
+        "detail": "XVIIIe",
+        "avant": 1800,
+        "document": "carte-cassini",
+        "image": "cartes/landujan/cassini.webp",
+        "tuile": "cartes/landujan/cassini_{x}_{y}.webp",
+        "credit": "Carte : BnF, IGN"
+      },
+      {
+        "id": "em",
+        "nom": "État-major",
+        "detail": "1820-1866",
+        "avant": 1900,
+        "document": "carte-em",
+        "image": "cartes/landujan/em.webp",
+        "tuile": "cartes/landujan/em_{x}_{y}.webp",
+        "credit": "Carte : IGN"
+      },
+      {
+        "id": "s50",
+        "nom": "1950",
+        "detail": "au 1/50 000",
+        "document": "carte-s50",
+        "image": "cartes/landujan/s50.webp",
+        "tuile": "cartes/landujan/s50_{x}_{y}.webp",
+        "credit": "Carte : IGN"
+      }
+    ]
+  }
+]

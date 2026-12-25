@@ -1,0 +1,339 @@
+{
+  "titre": "La vie quotidienne",
+  "chapeau": "Ce que vivaient les Henry, les Gérard et leurs voisins, de 1600 à 1950. Les chiffres viennent de l'arbre. Les anecdotes viennent des registres de leurs paroisses : elles parlent souvent d'un voisin, pas d'un ancêtre.",
+  "chapitres": [
+    {
+      "id": "pays",
+      "court": "Le pays",
+      "titre": "Un pays grand comme une promenade",
+      "blocs": [
+        { "type": "image", "document": "cp-irodouer", "legende": "Le bourg d'Irodouër, vers 1905" },
+        {
+          "type": "texte",
+          "texte": "Presque tous vivent autour de Bécherel, entre Rennes et Dinan. On passe d'une paroisse à l'autre à pied. Les deux branches vivent côte à côte, des siècles avant de s'unir."
+        },
+        { "type": "calcul", "quoi": "communes" },
+        { "type": "calcul", "quoi": "partages" }
+      ]
+    },
+    {
+      "id": "naitre",
+      "titre": "Naître",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "On naît à la maison, avec une sage-femme ou une voisine. Le baptême a lieu le jour même ou le lendemain, car la mort guette : dans la France de cette époque, au moins un nourrisson sur quatre n'atteint pas un an. Quand l'enfant va trop mal, la sage-femme le baptise elle-même."
+        },
+        {
+          "type": "trouvaille",
+          "titre": "« Nota que c'est un garçon »",
+          "date": "26 juillet 1688, Plouasne",
+          "texte": "Le prêtre vient d'inscrire une petite Jullienne. Il s'est trompé. Il corrige à la plume, et prévient dans la marge.",
+          "source": "Baptêmes, mariages et sépultures de Plouasne, lot 1677-1692, vue 200. Archives départementales des Côtes-d'Armor",
+          "image": {
+            "fichier": "registres/garcon-1688.webp",
+            "largeur": 1568,
+            "hauteur": 315,
+            "legende": "Extrait du registre"
+          }
+        },
+        {
+          "type": "trouvaille",
+          "titre": "« Une fille de la mesme ventrée »",
+          "date": "8 septembre 1660, Guitté",
+          "texte": "Le recteur a presque fini d'écrire le baptême de Jullien Le Roy quand on lui apporte sa jumelle, Françoise. Il l'ajoute à la suite, dans la même phrase.",
+          "source": "Baptêmes de Guitté, lot 1632-1673, vue 213. Archives départementales des Côtes-d'Armor",
+          "image": {
+            "fichier": "registres/ventree-1660.webp",
+            "largeur": 990,
+            "hauteur": 450,
+            "legende": "Extrait du registre"
+          }
+        },
+        {
+          "type": "trouvaille",
+          "titre": "Perrine, du Grand Chemin",
+          "date": "30 avril 1741, Plouasne",
+          "texte": "Elle meurt à quatre ans chez son « nouricier ». L'acte ne lui connaît ni père ni mère. Son nom dit sans doute où on l'a trouvée.",
+          "source": "Baptêmes, mariages et sépultures de Plouasne, lot 1736-1741, vue 185. Archives départementales des Côtes-d'Armor",
+          "image": {
+            "fichier": "registres/grand-chemin-1741.webp",
+            "largeur": 1035,
+            "hauteur": 420,
+            "legende": "Extrait du registre"
+          }
+        },
+        { "type": "calcul", "quoi": "prenoms" },
+        {
+          "type": "source",
+          "texte": "Mortalité des nourrissons : Ined, Population et Sociétés, « À quel âge mouraient nos ancêtres ? »."
+        }
+      ]
+    },
+    {
+      "id": "marier",
+      "titre": "Se marier",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "On se marie tard, une fois qu'on a de quoi tenir une ferme. On choisit quelqu'un de tout près. Et l'on évite le carême et l'avent, où l'Église ne marie pas : alors on se presse juste avant. En janvier 1788, le curé de Landujan célèbre sept noces en trois jours. [[personne:marie-henry-1761|Marie Henry]] passe la dernière."
+        },
+        { "type": "calcul", "quoi": "noces" },
+        { "type": "calcul", "quoi": "distance" },
+        {
+          "type": "trouvaille",
+          "titre": "Reconnu le jour des noces",
+          "date": "1er décembre 1725, Plouasne",
+          "texte": "Au pied de l'autel, Pierre et Anne présentent un petit François de huit mois « qu'ils ont reconnu estre de leur fait et à eux deux ».",
+          "source": "Baptêmes, mariages et sépultures de Plouasne, lot 1717-1727, vue 194. Archives départementales des Côtes-d'Armor",
+          "image": {
+            "fichier": "registres/reconnu-1725.webp",
+            "largeur": 1325,
+            "hauteur": 560,
+            "legende": "Extrait du registre"
+          }
+        },
+        {
+          "type": "trouvaille",
+          "titre": "Parrain et marraine d'abord",
+          "date": "4 février 1746, Saint-Pern",
+          "texte": "[[personne:jean-hery-1721|Jean Héry]] et [[personne:perrine-le-sage-1716|Perrine Le Sage]] tiennent ensemble une petite fille sur les fonts. C'est la première fois qu'on les voit côte à côte. Ils se marient vingt mois plus tard.",
+          "source": "Registres de Saint-Pern, 10 NUM 35307 90, vue 2. Archives départementales d'Ille-et-Vilaine"
+        },
+        {
+          "type": "trouvaille",
+          "titre": "Il a dansé sur la gaillarde",
+          "date": "13 mars 1664, Plouasne",
+          "texte": "Un enfant naît hors mariage. Le recteur nomme la mère, puis « son ami », « qui a dancé sur la gaillart ». La gaillarde est une danse. La plaisanterie est claire.",
+          "source": "Baptêmes, mariages et sépultures de Plouasne, lot 1607-1668, vue 281. Archives départementales des Côtes-d'Armor",
+          "image": {
+            "fichier": "registres/gaillarde-1664.webp",
+            "largeur": 1548,
+            "hauteur": 350,
+            "legende": "Extrait du registre"
+          }
+        },
+        {
+          "type": "encadre",
+          "titre": "L'épreuve des jeunes mariés",
+          "textes": [
+            "À Bécherel, le lundi de Pâques, chaque marié de l'année devait courir à cheval, lance en main, contre un poteau aux armes du seigneur. S'il ne cassait pas sa lance en trois courses, il payait une amende."
+          ]
+        },
+        {
+          "type": "source",
+          "texte": "Mariages et carême : La Revue française de généalogie. Bécherel : infobretagne.com, d'après des aveux de 1504 et de 1680."
+        }
+      ]
+    },
+    {
+      "id": "travailler",
+      "titre": "Travailler",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Presque tous travaillent la terre. Mais l'arbre garde aussi un cabaretier, des meuniers, un marchand de beurre et une filandière."
+        },
+        { "type": "calcul", "quoi": "metiers" },
+        {
+          "type": "texte",
+          "texte": "L'hiver, beaucoup filent. Le lin et le chanvre poussent autour de la maison, et Bécherel tient dès le XVe siècle un marché au fil, chaque lundi. En 1698, l'intendant du roi note que le fil blanc des paroisses voisines part se faire teindre à Rennes. Aux Iffs, en 1836, on compte encore treize fileuses et six tisserands pour 480 habitants."
+        },
+        {
+          "type": "encadre",
+          "titre": "Ce qu'ils demandent au roi",
+          "textes": [
+            "En avril 1789, les hommes de Landujan écrivent leurs plaintes dans la sacristie. Ils veulent la fin des colombiers et des corvées, le droit d'avoir une arme pour protéger les récoltes, et celui de choisir leur moulin.",
+            "À Saint-Pern, on compte « vingt-deux colombiers » : les pigeons du seigneur mangent le grain des autres."
+          ]
+        },
+        {
+          "type": "source",
+          "texte": "Lin et chanvre : Inventaire du patrimoine de Bretagne, dossier sur l'histoire toilière des Iffs. Cahiers de doléances de Landujan et de Saint-Pern : infobretagne.com."
+        }
+      ]
+    },
+    {
+      "id": "maison",
+      "titre": "La maison et la table",
+      "blocs": [
+        {
+          "type": "vue-du-ciel",
+          "lieu": "gaufetiere",
+          "legende": "La Gaufetière, à Landujan. Les Henry y arrivent avant juin 1757."
+        },
+        {
+          "type": "texte",
+          "texte": "Les maisons les plus simples n'ont qu'une pièce avec un foyer, et un grenier par-dessus. À Hédé, tout près, l'inventaire du patrimoine a trouvé la même chose dans des fermes : une seule pièce chauffée, et l'étable sous le même toit. Les murs sont en granite, souvent complétés de terre crue."
+        },
+        {
+          "type": "texte",
+          "texte": "Dans les champs, il y a le blé noir. En 1562, pendant une grande disette, il coûte 60 % de moins que le seigle à Louvigné-de-Bais, de l'autre côté de Rennes. C'est lui qui fait tenir les pauvres."
+        },
+        {
+          "type": "trouvaille",
+          "titre": "Des patates dans le registre des mariages",
+          "date": "an V (1796-1797), Saint-Pern",
+          "texte": "Faute de papier, peut-être, le registre se ferme sur un tableau imprimé pour compter les récoltes : sarrasin, maïs, châtaignes, « Pommes de Terre ou Patates ».",
+          "source": "Registres de Saint-Pern, 10 NUM 35307 323, vue 6. Archives départementales d'Ille-et-Vilaine"
+        },
+        {
+          "type": "source",
+          "texte": "Maisons : Inventaire du patrimoine de Bretagne, dossier sur les fermes de Hédé-Bazouges. Blé noir : Bécédia, Bretagne Culture Diversité."
+        }
+      ]
+    },
+    {
+      "id": "croire",
+      "titre": "Croire, craindre, fêter",
+      "blocs": [
+        {
+          "type": "trouvaille",
+          "titre": "Le jour où le Soleil devint triste",
+          "date": "12 août 1654, Guitté",
+          "texte": "« Parut une eclipse de solleil » qui rendit « sa lumiere fort triste ». On fait des processions, de peur d'« accidents nuisibles ». Le calcul donne raison au recteur : ce matin-là, la Lune cachait environ les deux tiers du Soleil.",
+          "source": "Baptêmes de Guitté, lot 1632-1673, vue 91. Archives départementales des Côtes-d'Armor",
+          "image": {
+            "fichier": "registres/eclipse-1654.webp",
+            "largeur": 1262,
+            "hauteur": 540,
+            "legende": "Extrait du registre"
+          }
+        },
+        {
+          "type": "trouvaille",
+          "titre": "Une cloche qu'on baptise",
+          "date": "mars 1654, Guitté",
+          "texte": "On refond la grosse cloche, puis on la nomme comme un enfant, avec parrain et marraine : Magdelaine Françoise. Dans la marge, le recteur note le prix, sans compter « le disner de la fonte et du baptesme ».",
+          "source": "Baptêmes de Guitté, lot 1632-1673, vues 88 et 89. Archives départementales des Côtes-d'Armor",
+          "image": {
+            "fichier": "registres/cloche-1654.webp",
+            "largeur": 1058,
+            "hauteur": 550,
+            "legende": "Extrait du registre"
+          }
+        },
+        {
+          "type": "trouvaille",
+          "titre": "Né en revenant de Saint-Méen",
+          "date": "8 juin 1663, Plouasne",
+          "texte": "Un couple de Nantes rentre de pèlerinage. L'enfant n'attend pas. Deux habitants de Plouasne le tiennent sur les fonts et l'appellent Jan.",
+          "source": "Baptêmes, mariages et sépultures de Plouasne, lot 1607-1668, vue 272. Archives départementales des Côtes-d'Armor",
+          "image": {
+            "fichier": "registres/pelerins-1663.webp",
+            "largeur": 1440,
+            "hauteur": 470,
+            "legende": "Extrait du registre"
+          }
+        },
+        {
+          "type": "encadre",
+          "titre": "Au compte des cierges",
+          "textes": [
+            "Dans les années 1720, à Plouasne, on note en marge les cierges de chaque enterrement. Un seul pour un enfant. Quatre pour une famille plus à l'aise. En 1727 : « 2 cierges pauvre ». [[personne:etiennette-reslou|Étiennette Reslou]], en 1722, en a eu quatre."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parler",
+      "titre": "Parler, écrire, signer",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Ici, on ne parle pas breton. On est à l'est de la frontière des langues, en pays gallo : une langue romane, cousine du français et du normand. Mais les registres sont écrits en français, et parfois en latin."
+        },
+        {
+          "type": "texte",
+          "texte": "Peu savent écrire. Un prêtre inscrit donc les noms comme il les entend : Henry, Henri, Hanri, Hanry et Héry sont le même nom. En 1784, un François Henry signe « francia ». Douze ans plus tard, il signe « francias »."
+        },
+        {
+          "type": "trouvaille",
+          "titre": "« Robert Robert »",
+          "date": "13 octobre 1743, Saint-Pern",
+          "texte": "Tout le monde l'appelait ainsi, mais son vrai nom était Le Feuvre. Le curé s'en aperçoit à l'enterrement. Il ajoute trois lignes serrées pour dire que ses enfants ont été mal inscrits.",
+          "source": "Registres de Saint-Pern, 10 NUM 35307 87, vue 10. Archives départementales d'Ille-et-Vilaine",
+          "image": {
+            "fichier": "registres/robert-1743.webp",
+            "largeur": 1568,
+            "hauteur": 433,
+            "legende": "Extrait du registre"
+          }
+        },
+        {
+          "type": "trouvaille",
+          "titre": "« Je suis monsieur, monsieur, monsieur »",
+          "date": "vers 1702, Plouasne",
+          "texte": "Une page blanche, et quelqu'un essaie sa plume.",
+          "source": "Baptêmes, mariages et sépultures de Plouasne, lot 1700-1705, vue 62. Archives départementales des Côtes-d'Armor",
+          "image": {
+            "fichier": "registres/monsieur-1702.webp",
+            "largeur": 620,
+            "hauteur": 470,
+            "legende": "Extrait du registre"
+          }
+        },
+        {
+          "type": "trouvaille",
+          "titre": "Les serpentins du curé Sauton",
+          "date": "janvier 1746, Plouasne",
+          "texte": "Il reste une demi-page. Le curé la remplit de longs traits ondulés.",
+          "source": "Baptêmes, mariages et sépultures de Plouasne, lot 1741-1746, vue 195. Archives départementales des Côtes-d'Armor",
+          "image": {
+            "fichier": "registres/serpentins-1746.webp",
+            "largeur": 530,
+            "hauteur": 400,
+            "legende": "Extrait du registre"
+          }
+        },
+        { "type": "source", "texte": "Le gallo : Bécédia, Bretagne Culture Diversité." }
+      ]
+    },
+    {
+      "id": "mourir",
+      "titre": "Mourir",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "La mort vient par vagues. En 1741, le curé de Saint-Pern compte 44 baptêmes et 131 morts. À l'automne 1816, Landujan enterre une centaine de personnes, dont [[personne:anne-henry-1768|Anne]] et [[personne:marie-henry-1761|Marie Henry]], deux demi-sœurs."
+        },
+        {
+          "type": "trouvaille",
+          "titre": "« En cette année 44 baptemes 131 morts »",
+          "date": "1741, Saint-Pern",
+          "texte": "À la dernière page, le curé fait ses comptes. Le nombre des baptêmes se lit mal, celui des morts est sûr.",
+          "source": "Registres de Saint-Pern, 10 NUM 35307 85, vue 17. Archives départementales d'Ille-et-Vilaine",
+          "image": { "fichier": "registres/compte-1741.webp", "largeur": 870, "hauteur": 370, "legende": "Extrait du registre" }
+        },
+        {
+          "type": "trouvaille",
+          "titre": "Mort sous une muraille",
+          "date": "14 février 1742, Saint-Pern",
+          "texte": "Jan Coulombel, environ 30 ans. Le curé n'en dit pas plus.",
+          "source": "Registres de Saint-Pern, 10 NUM 35307 86, vue 3. Archives départementales d'Ille-et-Vilaine",
+          "image": {
+            "fichier": "registres/muraille-1742.webp",
+            "largeur": 925,
+            "hauteur": 150,
+            "legende": "Extrait du registre"
+          }
+        },
+        {
+          "type": "trouvaille",
+          "titre": "L'inconnu du Placis Boulard",
+          "date": "novembre 1750, Saint-Pern",
+          "texte": "Un mendiant meurt « sans nous avoir dit ni son nom » ni sa paroisse. Alors le recteur note ce qu'il voit : environ 55 ans, les cheveux noirs, cinq pieds trois pouces. Un mètre soixante-dix.",
+          "source": "Registres de Saint-Pern, 10 NUM 35307 134, vue 3. Archives départementales d'Ille-et-Vilaine",
+          "image": {
+            "fichier": "registres/inconnu-1750.webp",
+            "largeur": 550,
+            "hauteur": 230,
+            "legende": "Extrait du registre"
+          }
+        },
+        { "type": "texte", "texte": "Pourtant, ceux qui passaient l'enfance pouvaient vieillir." },
+        { "type": "calcul", "quoi": "anciens" }
+      ]
+    }
+  ]
+}

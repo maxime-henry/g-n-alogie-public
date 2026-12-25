@@ -1,0 +1,218 @@
+[
+  { "id": "commun", "reunit": ["henry", "gerard"] },
+  {
+    "id": "henry",
+    "titre": "Les Henry de Landujan",
+    "nom": "Henry",
+    "designation": "la lignée de Landujan",
+    "teinte": "bleu",
+    "racine": ["francois-henry-1908", "anna-lesvier-1907"],
+    "lignees": [
+      { "id": "lesvier", "nom": "Lesvier", "entree": "anna-lesvier-1907", "teinte": "corail" },
+      { "id": "lefeuvre", "nom": "Lefeuvre", "entree": "eugenie-lefeuvre-1866", "teinte": "grenat" },
+      { "id": "gernigon", "nom": "Gernigon", "entree": "marguerite-gernigon-1827", "teinte": "vert" },
+      { "id": "rosty", "nom": "Rosty", "entree": "marie-julienne-rosty-1795", "teinte": "or" },
+      { "id": "guerro", "nom": "Guerro", "entree": "anne-guerro-1753", "teinte": "violet" },
+      { "id": "lesage", "nom": "Le Sage", "entree": "perrine-le-sage-1716", "teinte": "canard" },
+      { "id": "pellan", "nom": "Pellan", "entree": "julienne-pellan-1692", "teinte": "orange" },
+      { "id": "reslou", "nom": "Reslou", "entree": "etiennette-reslou", "teinte": "rose" },
+      { "id": "perdriel", "nom": "Perdriel", "entree": "raouline-perdriel", "teinte": "olive" },
+      { "id": "le-vacher", "nom": "Le Vacher", "entree": "helaine-le-vacher", "teinte": "or" },
+      {
+        "id": "adrienne-journeaux-1876",
+        "nom": "Journeaux",
+        "entree": "adrienne-journeaux-1876",
+        "teinte": "indigo"
+      },
+      { "id": "agathe-coudray-1832", "nom": "Coudray", "entree": "agathe-coudray-1832", "teinte": "brun" },
+      {
+        "id": "anne-marie-gicquelais-1836",
+        "nom": "Gicquelais",
+        "entree": "anne-marie-gicquelais-1836",
+        "teinte": "ardoise"
+      }
+    ],
+    "recit": "recits/henry.json",
+    "carte": "landujan",
+    "regions": ["France", "Bretagne"],
+    "frise": { "depart": 1609 },
+    "etapes": [
+      {
+        "personne": "francois-henry-1908",
+        "titre": "François et Anna",
+        "dates": "1908-1990 et 1907-1989",
+        "texte": "On part d'eux. François naît en 1908 à la Ville Thébault, Anna en 1907. Ils se marient en 1931."
+      },
+      {
+        "personne": "francois-marie-henry-1863",
+        "titre": "François Marie",
+        "texte": "Pas de photo, mais l'armée l'a décrit : 1 m 61, cheveux châtains, yeux noirs. Veuf à 29 ans, il se remarie avec Eugénie Lefeuvre."
+      },
+      {
+        "personne": "pierre-henry-1826",
+        "titre": "Pierre",
+        "texte": "Né au Champ-au-Merle en 1826. Il ne sait pas signer. En 1895, il est encore là pour le remariage de son fils."
+      },
+      {
+        "personne": "jean-francois-henry-1782",
+        "titre": "Jean François",
+        "texte": "Il épouse une orpheline de 17 ans. Il vit jusqu'à 83 ans, sous quatre rois et deux empereurs."
+      },
+      {
+        "personne": "jean-henry-1750",
+        "titre": "Jean",
+        "texte": "Laboureur à la Gaufetière. Le premier de la lignée dont on connaît l'écriture."
+      },
+      {
+        "personne": "jean-hery-1721",
+        "titre": "Jean Héry",
+        "texte": "Le curé écrit « hery ». C'est lui qui amène la famille à Landujan, avant juin 1757. On lui connaît douze enfants."
+      },
+      {
+        "personne": "jean-henry-1696",
+        "titre": "Jean, de Plouasne",
+        "texte": "Ici commence une piste. Il meurt sans doute à Saint-Pern, trois ans avant la noce de Jean Héry. Le lien est probable, pas prouvé."
+      },
+      {
+        "personne": "guillaume-henry-1658",
+        "titre": "Guillaume",
+        "texte": "De Plouasne lui aussi, et sans doute baptisé en 1658. Il se marie à Guitté en février 1683."
+      },
+      {
+        "personne": "guillaume-henry-1609",
+        "titre": "Guillaume, le père",
+        "texte": "Le 2 juin 1647, le curé de Plouasne l'autorise à épouser Raouline Perdriel. Il a sans doute 37 ans."
+      },
+      {
+        "personne": "julien-henri",
+        "titre": "Julien et Hélaine",
+        "texte": "Sans doute les parents de Guillaume. Ils le font baptiser à Plouasne le 21 décembre 1609. On ne remonte pas plus haut."
+      }
+    ],
+    "chemin": [
+      {
+        "lieu": "guitte",
+        "annee": 1683,
+        "texte": "Guillaume, de Plouasne, épouse Étiennette Reslou à Guitté.",
+        "document": "1683",
+        "incertain": true
+      },
+      {
+        "lieu": "planche",
+        "annee": 1718,
+        "texte": "Leur fils Jean vit à la Planche. Françoise y naît.",
+        "incertain": true
+      },
+      {
+        "lieu": "flechais",
+        "annee": 1721,
+        "texte": "À 600 mètres de là. Un petit Jean est baptisé.",
+        "document": "1721",
+        "incertain": true
+      },
+      {
+        "lieu": "callouet",
+        "annee": 1727,
+        "texte": "Encore 700 mètres. Jean s'est remarié, et son fils Olivier est baptisé.",
+        "document": "1727",
+        "incertain": true
+      },
+      {
+        "lieu": "fontaines",
+        "annee": 1744,
+        "texte": "Cinq kilomètres à l'est, à Saint-Pern. Jean y meurt sans doute en septembre.",
+        "document": "1744",
+        "incertain": true
+      },
+      {
+        "lieu": "haut-epinay",
+        "annee": 1750,
+        "texte": "À 600 mètres environ des Fontaines. Jean Héry s'est marié à Saint-Pern en 1747. Son fils, encore un Jean, naît ici.",
+        "document": "1750"
+      },
+      {
+        "lieu": "gaufetiere",
+        "annee": 1757,
+        "texte": "La famille est à Landujan. Julienne naît à la Gaufetière. Les Henry y restent plus de cinquante ans.",
+        "document": "1757"
+      },
+      {
+        "lieu": "ville-es-hamon",
+        "annee": 1782,
+        "texte": "Jean François naît dans la maison d'à côté, à 140 mètres.",
+        "document": "1782"
+      },
+      {
+        "lieu": "champ-au-merle",
+        "annee": 1815,
+        "texte": "Marié à une orpheline d'Irodouër, il s'installe au Champ-au-Merle. Trois enfants y naissent avant Pierre, en 1826.",
+        "document": "1815"
+      },
+      {
+        "lieu": "ville-pean",
+        "annee": 1863,
+        "texte": "Pierre part à Irodouër, tout près de la maison où ses grands-parents Rosty sont morts.",
+        "document": "1863"
+      },
+      {
+        "lieu": "miniac",
+        "annee": 1892,
+        "texte": "François Marie est cultivateur à Miniac. Il y perd sa première femme.",
+        "document": "1895"
+      },
+      {
+        "lieu": "plouasne",
+        "annee": 1896,
+        "texte": "Remarié, il vit huit ans à Plouasne, la commune des plus anciens Henry. Le hameau reste à trouver.",
+        "document": "1883"
+      },
+      {
+        "lieu": "ville-thebault",
+        "annee": 1908,
+        "texte": "En janvier 1905, retour à Landujan. François naît à la Ville Thébault.",
+        "document": "1908"
+      },
+      {
+        "lieu": "aubriais",
+        "annee": 1936,
+        "texte": "François et Anna sont à l'Aubriais, 400 mètres plus loin. La ferme est toujours là.",
+        "document": "1936"
+      }
+    ],
+    "presences": [
+      { "personne": "guillaume-henry-1609", "nom": "Guillaume", "de": 1609, "a": 1671 },
+      { "personne": "guillaume-henry-1658", "nom": "Guillaume fils", "de": 1658, "a": 1702 },
+      { "personne": "jean-henry-1696", "nom": "Jean", "de": 1696, "a": 1744 },
+      { "personne": "julienne-pellan-1692", "nom": "Julienne", "de": 1692, "a": 1725 },
+      { "personne": "jean-hery-1721", "nom": "Jean Héry", "de": 1721, "a": 1799 },
+      { "personne": "perrine-le-sage-1716", "nom": "Perrine", "de": 1716, "a": 1767 },
+      { "personne": "jean-henry-1750", "nom": "Jean", "de": 1750, "a": 1822 },
+      { "personne": "anne-guerro-1753", "nom": "Anne", "de": 1753, "a": 1818 },
+      { "personne": "jean-francois-henry-1782", "nom": "Jean François", "de": 1782, "a": 1865 },
+      { "personne": "marie-julienne-rosty-1795", "nom": "Marie Julienne", "de": 1795, "a": 1835 },
+      { "personne": "pierre-henry-1826", "nom": "Pierre", "de": 1826, "a": 1895, "mortInconnue": true },
+      { "personne": "marguerite-gernigon-1827", "nom": "Marguerite", "de": 1827, "a": 1895, "mortInconnue": true },
+      {
+        "personne": "francois-marie-henry-1863",
+        "nom": "François Marie",
+        "de": 1863,
+        "a": 1931,
+        "mortInconnue": true
+      },
+      { "personne": "eugenie-lefeuvre-1866", "nom": "Eugénie", "de": 1866, "a": 1911, "mortInconnue": true },
+      { "personne": "francois-henry-1908", "nom": "François", "de": 1908, "a": 1990 },
+      { "personne": "anna-lesvier-1907", "nom": "Anna", "de": 1907, "a": 1989 }
+    ]
+  },
+  {
+    "id": "gerard",
+    "titre": "Les Gérard de Landujan",
+    "nom": "Gérard",
+    "designation": "la branche Gérard",
+    "teinte": "vert",
+    "racine": ["leon-mathurin-gerard-1906", "marie-elise-eugenie-delourme-1912"],
+    "carte": "landujan",
+    "regions": ["France", "Bretagne"],
+    "recit": "recits/gerard.json"
+  }
+]

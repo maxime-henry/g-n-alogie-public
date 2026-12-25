@@ -1,0 +1,481 @@
+{
+  "titre": "Curiosités",
+  "themes": [
+    ["ciel", "Ciel"],
+    ["naitre", "Naissances"],
+    ["plume", "Plume et papier"],
+    ["signer", "Signatures"],
+    ["noms", "Noms et âges"],
+    ["eglise", "Église"],
+    ["loi", "Loi et Révolution"],
+    ["mourir", "Morts"]
+  ],
+  "curiosites": [
+    {
+      "id": "touches",
+      "annee": 1654,
+      "date": "29 septembre 1654, Guitté",
+      "titre": "Un splendide dîner",
+      "theme": "eglise",
+      "qui": "Voisins",
+      "note": "On bénit la chapelle du manoir des Touches. Le recteur n'oublie pas de noter le repas. Huit semaines plus tard, [[personne:michel-reslou|Michel Reslou]] et Charlotte Robert s'y marient.",
+      "image": { "fichier": "curiosites/touches.webp", "largeur": 850, "hauteur": 900 },
+      "texte": "« […] Par grand affluance […] on a esté traictés splendidement au lieu des Tousches […] »",
+      "aujourdhui": "Beaucoup de monde est venu. Après la cérémonie, on a été reçu aux Touches par un repas splendide.",
+      "source": {
+        "texte": "Baptêmes de Guitté, 1632-1673, 5 MI 164, vue 93, page de gauche. Archives départementales des Côtes-d'Armor"
+      }
+    },
+    {
+      "id": "eclipse-de-lune",
+      "annee": 1656,
+      "date": "11 janvier 1656, Guitté",
+      "titre": "La Lune qui étonna le monde",
+      "theme": "ciel",
+      "qui": "Voisins",
+      "note": "Le recteur de Guitté, encore lui, dix-sept mois après [[vie:croire|l'éclipse de Soleil]]. Le calcul lui donne raison : vers huit heures et demie, la Lune était presque entièrement dans l'ombre.",
+      "image": { "fichier": "curiosites/lune.webp", "largeur": 555, "hauteur": 95 },
+      "page": { "fichier": "curiosites/page-lune.webp", "largeur": 1269, "hauteur": 952, "cadre": [90, 685, 555, 95] },
+      "texte": "« […] viron les 8 a 9 heures du soir parut une Eclipse de Lune qui estonna tout le Monde. »",
+      "aujourdhui": "Entre huit et neuf heures du soir, il y eut une éclipse de Lune qui frappa tout le monde.",
+      "autour": {
+        "titre": "On se cachait dans les caves",
+        "date": "1686",
+        "texte": "Trente-deux ans après l'éclipse de Soleil de 1654, Fontenelle s'en amuse encore : à Paris aussi, l'alarme fut grande, et des gens se réfugièrent dans les caves.",
+        "source": "Fontenelle, Entretiens sur la pluralité des mondes, 1686",
+        "lien": "https://gutenberg.org/files/66559/old/66559-h/66559-h.htm"
+      },
+      "source": {
+        "texte": "Baptêmes de Guitté, 1632-1673, 5 MI 164, vue 103, page de gauche. Archives départementales des Côtes-d'Armor"
+      }
+    },
+    {
+      "id": "jumeaux",
+      "annee": 1656,
+      "date": "13 mai 1656, Guitté",
+      "titre": "Le dernier né",
+      "theme": "naitre",
+      "qui": "Voisins",
+      "note": "Deux jumeaux Le Roy, Jullien et Mathurin. Le prêtre tient à écrire lequel est venu après l'autre, sur la parole de la sage-femme, Jullienne Lebreton.",
+      "image": { "fichier": "curiosites/jumeaux.webp", "largeur": 450, "hauteur": 310 },
+      "page": { "fichier": "curiosites/page-jumeaux.webp", "largeur": 1269, "hauteur": 952, "cadre": [560, 20, 450, 310] },
+      "texte": "« Il est entendu que Jullien Le Roy est le dernier né […] »",
+      "aujourdhui": "Il est établi que Jullien Le Roy est né le second.",
+      "source": {
+        "texte": "Baptêmes de Guitté, 1632-1673, 5 MI 164, vue 107, page de droite. Archives départementales des Côtes-d'Armor"
+      }
+    },
+    {
+      "id": "age-de-la-mere",
+      "annee": 1658,
+      "date": "23 novembre 1658, Guitté",
+      "titre": "Le recteur calcule",
+      "theme": "plume",
+      "qui": "Voisins",
+      "note": "Le recteur Levenel est le parrain de l'enfant, et celui de sa mère. Il sait donc son âge, chose rare, et pose l'opération dans l'acte : née le 22 janvier 1639, elle a vingt ans moins deux mois. Le compte est juste.",
+      "image": { "fichier": "curiosites/age.webp", "largeur": 470, "hauteur": 370 },
+      "page": { "fichier": "curiosites/page-age.webp", "largeur": 1269, "hauteur": 952, "cadre": [70, 250, 470, 370] },
+      "source": {
+        "texte": "Baptêmes de Guitté, 1632-1673, 5 MI 164, vue 201, page de gauche. Archives départementales des Côtes-d'Armor"
+      }
+    },
+    {
+      "id": "nota-deux",
+      "annee": 1663,
+      "date": "19 décembre 1663, Plouasne",
+      "titre": "« Nota que cy le 2 »",
+      "theme": "naitre",
+      "qui": "Voisins",
+      "note": "Un enfant naît hors mariage, le recteur nomme « l'ami » de la mère. Dans la marge, il tient ses comptes : c'est le deuxième.",
+      "image": { "fichier": "curiosites/nota-deux.webp", "largeur": 1480, "hauteur": 370 },
+      "source": {
+        "texte": "Registre de Plouasne, lot 1607-1668, vue 279, page de gauche. Archives départementales des Côtes-d'Armor"
+      }
+    },
+    {
+      "id": "annus",
+      "annee": 1671,
+      "date": "janvier 1671, Plouasne",
+      "titre": "Ici commence l'année",
+      "theme": "plume",
+      "qui": "Voisins",
+      "note": "Le même recteur ouvre l'année en latin et en capitales. Il manque une lettre : « ANNS » pour « ANNUS ». Il avait déjà fait la faute en 1659.",
+      "image": { "fichier": "curiosites/annus.webp", "largeur": 1568, "hauteur": 248 },
+      "texte": "HIC INCIPIT ANNS 1671",
+      "aujourdhui": "Ici commence l'année 1671.",
+      "source": { "texte": "Registre de Plouasne, lot 1668-1676, vue 71. Archives départementales des Côtes-d'Armor" }
+    },
+    {
+      "id": "doigts",
+      "annee": 1693,
+      "date": "registre de 1693, Plouasne",
+      "titre": "Les doigts du photographe",
+      "theme": "plume",
+      "qui": "Voisins",
+      "note": "Trois siècles après le recteur, une main tient la page pendant la prise de vue.",
+      "image": { "fichier": "curiosites/doigts.webp", "largeur": 419, "hauteur": 262 },
+      "page": { "fichier": "curiosites/page-doigts.webp", "largeur": 1269, "hauteur": 952, "cadre": [850, 690, 419, 262] },
+      "source": { "texte": "Registre de Plouasne, lot 1693-1699, vue 27. Archives départementales des Côtes-d'Armor" }
+    },
+    {
+      "id": "papier",
+      "annee": 1698,
+      "date": "mai 1698, Plouasne",
+      "titre": "On ne gâche pas le papier",
+      "theme": "plume",
+      "qui": "Voisins",
+      "note": "Le registre neuf est arrivé trop tard. Le recteur a continué sur l'ancien, et s'en explique.",
+      "image": { "fichier": "curiosites/papier.webp", "largeur": 1568, "hauteur": 500 },
+      "texte": "« Comme nous n'avons été saizi du present Registre que fort tard et qu'il nous restoit encore beaucoup de papier de celui de l'année precedente […] »",
+      "aujourdhui": "Nous avons reçu ce registre très tard, et il nous restait beaucoup de papier de l'année précédente.",
+      "source": {
+        "texte": "Registre de Plouasne, lot 1693-1699, vue 142, page de droite. Archives départementales des Côtes-d'Armor"
+      }
+    },
+    {
+      "id": "politesse",
+      "annee": 1709,
+      "date": "1709, Plouasne",
+      "titre": "Votre très humble serviteur",
+      "theme": "plume",
+      "qui": "Voisins",
+      "note": "En face du registre neuf, le recteur Guy de la Haye s'exerce à finir ses lettres. C'est lui qui a marié [[personne:jean-henry-1696|Jean Henry]] en 1717.",
+      "image": { "fichier": "curiosites/politesse.webp", "largeur": 325, "hauteur": 140 },
+      "page": { "fichier": "curiosites/page-politesse.webp", "largeur": 1268, "hauteur": 952, "cadre": [320, 710, 325, 140] },
+      "texte": "« Monsieur je suis avec respec votre tres humble et tres obeissant serviteur »",
+      "aujourdhui": "Monsieur, je suis avec respect votre très humble et très obéissant serviteur.",
+      "autour": {
+        "titre": "La page d'en face",
+        "date": "5 novembre 1708",
+        "texte": "Le registre est vendu imprimé, et numéroté à Rennes par l'agent d'un particulier. Celui-ci a acheté une part de l'office de contrôleur des registres : le roi vend jusqu'au droit de compter les pages.",
+        "source": "Registre de Plouasne, lot 1706-1710, vue 103, page de droite. Archives départementales des Côtes-d'Armor",
+        "image": { "fichier": "curiosites/registre-1709.webp", "largeur": 460, "hauteur": 590 }
+      },
+      "source": {
+        "texte": "Registre de Plouasne, lot 1706-1710, vue 103, page de gauche. Archives départementales des Côtes-d'Armor"
+      }
+    },
+    {
+      "id": "commandons",
+      "annee": 1725,
+      "date": "mai 1725, Plouasne",
+      "titre": "Commandons, commendons",
+      "theme": "plume",
+      "qui": "Voisins",
+      "note": "Une page blanche entre deux cahiers. Quelqu'un cherche son orthographe.",
+      "image": { "fichier": "curiosites/commandons.webp", "largeur": 1130, "hauteur": 480 },
+      "texte": "Commandons\nCommendons a mr le prieur\nCommendons",
+      "aujourdhui": "Trois essais du même mot. Le premier était le bon.",
+      "source": {
+        "texte": "Registre de Plouasne, lot 1717-1727, vue 182, page de gauche. Archives départementales des Côtes-d'Armor"
+      }
+    },
+    {
+      "id": "posthume",
+      "annee": 1742,
+      "date": "9 janvier 1742, Plouasne",
+      "titre": "Une fille Héri, un père Henri",
+      "theme": "noms",
+      "qui": "Des Henry, parenté inconnue",
+      "note": "En une ligne, la fille et le père ne portent plus le même nom. Le père est mort cinq semaines plus tôt. L'enfant vit quatre jours.",
+      "image": { "fichier": "curiosites/posthume.webp", "largeur": 1500, "hauteur": 470 },
+      "texte": "« Janne hèri fille legitime de deffunt Jan henri et de Janne Corvaisier […] »",
+      "aujourdhui": "Jeanne Henry, fille légitime de feu Jean Henry et de Jeanne Corvaisier.",
+      "source": {
+        "texte": "Registre de Plouasne, lot 1741-1746, vue 51, page de gauche. Archives départementales des Côtes-d'Armor"
+      }
+    },
+    {
+      "id": "callouet",
+      "annee": 1742,
+      "date": "1er avril 1742, Plouasne",
+      "titre": "Le frère et la sœur, le même jour",
+      "theme": "mourir",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["jean-henry-1696"],
+      "note": "Mathieu, six ans, et Janne, dix mois, enfants de [[personne:jean-henry-1696|Jean Henry]], meurent à Callouët et sont enterrés ensemble. L'acte ne dit pas de quoi. L'année suivante, la famille est à Saint-Pern.",
+      "image": { "fichier": "curiosites/callouet.webp", "largeur": 1268, "hauteur": 632 },
+      "texte": "« Mathieu henry agé de six ans, & Janne henry agée de dix mois decedes a Callouët ont êtés inhumés dans le cimetiere le premier avril 1742 en presence de jan henry & julienne Boullanger leurs pere & mere »",
+      "aujourdhui": "Mathieu Henry, six ans, et Jeanne Henry, dix mois, morts à Callouët, ont été enterrés au cimetière le 1er avril 1742, devant leurs parents, Jean Henry et Julienne Boulanger.",
+      "autour": {
+        "titre": "L'escadre de Brest",
+        "date": "1741",
+        "texte": "En 1741, l'escadre du marquis d'Antin rentre à Brest, pleine de malades. Typhus et dysenterie gagnent toute la Bretagne. L'intendant écrit à Paris les 7, 19 et 23 novembre pour compter les cantons touchés. Les estimations vont de 35 000 à 80 000 morts. Cette année-là, le curé de Saint-Pern en enterre 131.",
+        "source": "Intendance de Bretagne, C 1331, Archives départementales d'Ille-et-Vilaine, cité par Alain J. Lemaître, « La lutte contre les épidémies en Bretagne au XVIIIe siècle », Mémoires de la Société d'histoire et d'archéologie de Bretagne, 2021, p. 126",
+        "lien": "https://www.shabretagne.com/scripts/files/6810f6cb497042.53182978/2021_06.pdf"
+      },
+      "source": {
+        "texte": "Registre de Plouasne, lot 1741-1746, vue 60, page de droite. Archives départementales des Côtes-d'Armor"
+      }
+    },
+    {
+      "id": "nihil",
+      "annee": 1742,
+      "date": "décembre 1742, Saint-Pern",
+      "titre": "Rien",
+      "theme": "plume",
+      "qui": "Voisins",
+      "note": "Il reste une demi-page. Le curé écrit « nihil », rien, et l'entoure. Personne ne pourra y ajouter un acte.",
+      "image": { "fichier": "curiosites/nihil.webp", "largeur": 929, "hauteur": 372 },
+      "page": { "fichier": "curiosites/page-nihil.webp", "largeur": 1700, "hauteur": 1275, "cadre": [150, 851, 695, 278] },
+      "autour": {
+        "titre": "« Sans aucun blanc »",
+        "date": "9 avril 1736",
+        "texte": "Six ans plus tôt, le roi a ordonné d'inscrire les actes l'un à la suite de l'autre, sans laisser de vide.",
+        "source": "Déclaration du 9 avril 1736, article 3, dans Jurisprudence, tome I, p. 388, musée Teyler",
+        "lien": "https://beeld.teylersmuseum.nl/Digital_Library/Emags/66e_008/page_388.html"
+      },
+      "source": {
+        "texte": "Registre de Saint-Pern, 10 NUM 35307 86, vue 14, page de gauche. Archives départementales d'Ille-et-Vilaine",
+        "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=228148&idfic=269746&ref=228148&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+      }
+    },
+    {
+      "id": "pidou",
+      "annee": 1756,
+      "date": "30 août 1756, Saint-Pern",
+      "titre": "Il consent, et il l'écrit",
+      "theme": "signer",
+      "qui": "Voisins",
+      "note": "D'habitude, le curé écrit tout. Cette fois, Fleuri Pidou prend la plume pour laisser son fils Simon se marier.",
+      "image": { "fichier": "curiosites/pidou.webp", "largeur": 914, "hauteur": 201 },
+      "page": { "fichier": "curiosites/page-pidou.webp", "largeur": 1700, "hauteur": 1275, "cadre": [904, 620, 684, 150] },
+      "texte": "« je qui sousigne consent que mon fils simon pidou epouse jullienne pidou a st pern ce 30 aoust fleuri pidou »",
+      "aujourdhui": "Je soussigné consens que mon fils Simon Pidou épouse Julienne Pidou. À Saint-Pern, ce 30 août. Fleuri Pidou.",
+      "source": {
+        "texte": "Registre de Saint-Pern, 10 NUM 35307 11, vue 8, page de droite. Archives départementales d'Ille-et-Vilaine",
+        "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=228073&idfic=269671&ref=228073&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+      }
+    },
+    {
+      "id": "cloche-1757",
+      "annee": 1757,
+      "date": "13 septembre 1757, Saint-Pern",
+      "titre": "La cloche prend du poids",
+      "theme": "eglise",
+      "qui": "Voisins",
+      "note": "La grosse cloche est refondue, plus lourde de 342 livres. Comme [[vie:croire|celle de Guitté]] un siècle plus tôt, elle a un parrain et une marraine. Les dames de Saint-Pern signent à la file.",
+      "image": { "fichier": "curiosites/cloche-1757.webp", "largeur": 875, "hauteur": 666 },
+      "page": {
+        "fichier": "curiosites/page-cloche-1757.webp",
+        "largeur": 1700,
+        "hauteur": 1275,
+        "cadre": [168, 249, 655, 498]
+      },
+      "texte": "« Le 13e 7bre 1757 a été beniste par moy soussignant la grosse cloche elle a été augmentée de 342 livres son parain […] »",
+      "aujourdhui": "Le 13 septembre 1757, j'ai béni la grosse cloche. On y a ajouté 342 livres. Son parrain […]",
+      "source": {
+        "texte": "Registre de Saint-Pern, 10 NUM 35307 11, vue 17, page de gauche. Archives départementales d'Ille-et-Vilaine",
+        "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=228073&idfic=269671&ref=228073&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+      }
+    },
+    {
+      "id": "toucantocolan",
+      "annee": 1762,
+      "date": "9 novembre 1762, Saint-Pern",
+      "titre": "« toucantocolan »",
+      "theme": "signer",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["jean-henry-1696"],
+      "note": "C'est la signature de Toussaint Ecolan, à la noce de François Henry, fils de [[personne:jean-henry-1696|Jean]]. Le marié a dix-neuf ans : il a fallu l'accord de douze parents.",
+      "image": { "fichier": "curiosites/toucan.webp", "largeur": 805, "hauteur": 170 },
+      "page": { "fichier": "curiosites/page-toucan.webp", "largeur": 1700, "hauteur": 1275, "cadre": [921, 649, 602, 127] },
+      "source": {
+        "texte": "Registre de Saint-Pern, 10 NUM 35307 12, vue 35, page de droite. Archives départementales d'Ille-et-Vilaine",
+        "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=228074&idfic=269672&ref=228074&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+      }
+    },
+    {
+      "id": "avant-nee",
+      "annee": 1768,
+      "date": "23 février 1768, Landujan",
+      "titre": "Baptisée avant d'être née",
+      "theme": "naitre",
+      "qui": "Voisins",
+      "note": "Perrine Journeau craint le pire et baptise l'enfant pendant l'accouchement. La petite Gaultier vit. Le curé la baptise encore, au cas où la première fois ne compterait pas.",
+      "image": { "fichier": "curiosites/avant-nee.webp", "largeur": 929, "hauteur": 279 },
+      "page": { "fichier": "curiosites/page-avant-nee.webp", "largeur": 1700, "hauteur": 1275, "cadre": [168, 605, 695, 209] },
+      "texte": "« […] perinne journeau qui avoit baptisoit a la maison l'enfant avant qu'il fut tout a fait sorti du sein de la mere, c'est pourquoi je ne l'ai baptisé que sous condition ce vingt trois feuvrier 1768 »",
+      "aujourdhui": "Perrine Journeau avait baptisé l'enfant à la maison avant qu'il soit tout à fait sorti du sein de sa mère. Je ne l'ai donc baptisé que sous condition, ce 23 février 1768.",
+      "autour": {
+        "titre": "Un manuel pour les curés",
+        "date": "édition de 1774",
+        "texte": "L'abbé Dinouart adapte en français L'Embryologie sacrée, un traité sur les devoirs des prêtres, des médecins et des sages-femmes envers les enfants à naître.",
+        "source": "Dinouart, Abrégé de l'embryologie sacrée, d'après Cangiamila, Paris, Nyon, 1774. Wellcome Collection",
+        "lien": "https://wellcomecollection.org/works/um9ytm42"
+      },
+      "source": {
+        "texte": "Registre de Landujan, 10 NUM 35143 108, vue 4, page de gauche. Archives départementales d'Ille-et-Vilaine",
+        "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297481&idfic=339637&ref=297481&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+      }
+    },
+    {
+      "id": "rose",
+      "annee": 1769,
+      "date": "21 septembre 1769, Saint-Pern",
+      "titre": "« Qui ne signent »",
+      "theme": "signer",
+      "qui": "Des Henry, parenté inconnue",
+      "note": "Le curé écrit par habitude que personne ne signe. Juste après, la marraine signe : « rose hairy ».",
+      "image": { "fichier": "curiosites/rose.webp", "largeur": 929, "hauteur": 232 },
+      "page": { "fichier": "curiosites/page-rose.webp", "largeur": 1700, "hauteur": 1275, "cadre": [869, 533, 695, 174] },
+      "texte": "« […] parain andré bodin et roze henry la marainne presents nicole thomas et jeanne lhotelier qui ne signent »\nrose hairy",
+      "aujourdhui": "Le parrain est André Bodin, la marraine Rose Henry. Sont présentes Nicole Thomas et Jeanne Lhotelier, qui ne signent pas.\nRose Henry",
+      "source": {
+        "texte": "Registre de Saint-Pern, 10 NUM 35307 12, vue 75, page de droite. Archives départementales d'Ille-et-Vilaine",
+        "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=228074&idfic=269672&ref=228074&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+      }
+    },
+    {
+      "id": "timbre",
+      "annee": 1772,
+      "date": "janvier 1772, Landujan",
+      "titre": "L'impôt sur la page",
+      "theme": "loi",
+      "qui": "Voisins",
+      "note": "Pas de registre sans timbre : « Bretagne », en tête de feuille. Le curé écrit autour, au milieu d'un nom. Le [[document:1683|mariage de Guillaume Henry]], en 1683, porte déjà le même impôt.",
+      "image": { "fichier": "curiosites/timbre.webp", "largeur": 914, "hauteur": 302 },
+      "page": { "fichier": "curiosites/page-timbre.webp", "largeur": 1700, "hauteur": 1275, "cadre": [904, 34, 684, 226] },
+      "autour": {
+        "titre": "Rennes se soulève",
+        "date": "18 avril 1675",
+        "texte": "La foule pille le bureau du papier timbré, et ceux du tabac et du contrôle. Dix jours plus tard, le procureur général Huchet raconte tout à Colbert.",
+        "source": "Lettre du 28 avril 1675, BnF, Clairambault 796, publiée par Gauthier Aubert, « Un document inédit sur la révolte dite du papier timbré à Rennes »",
+        "lien": "https://www.shabretagne.com/scripts/files/69801d5cdc8af0.50114720/tala_17.pdf"
+      },
+      "source": {
+        "texte": "Registre de Landujan, 10 NUM 35143 112, vue 3, page de droite. Archives départementales d'Ille-et-Vilaine",
+        "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297485&idfic=339641&ref=297485&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+      }
+    },
+    {
+      "id": "sourd",
+      "annee": 1772,
+      "date": "18 janvier 1772, Landujan",
+      "titre": "Le marié sourd et le Parlement",
+      "theme": "loi",
+      "qui": "Voisins",
+      "note": "Grégoire Piquet veut épouser Jeanne Aubry. Ses deux frères envoient un huissier pour l'en empêcher.",
+      "image": { "fichier": "curiosites/sourd.webp", "largeur": 1022, "hauteur": 441 },
+      "page": { "fichier": "curiosites/page-sourd.webp", "largeur": 1700, "hauteur": 1275, "cadre": [58, 551, 765, 330] },
+      "texte": "« le 18me janvier 1772 julien piquet et pierre piquet freres de gregoire piquet ont mis oposition au bans et mariage de gregoire disant quil est sour et imbecille »",
+      "aujourdhui": "Le 18 janvier 1772, Julien et Pierre Piquet, frères de Grégoire, se sont opposés à son mariage. Ils disent qu'il est sourd et simple d'esprit.",
+      "autour": {
+        "titre": "Un mois plus tard",
+        "date": "17 février 1772",
+        "texte": "Le parlement de Bretagne a tranché le 4 : les bans reprennent. L'huissier l'a fait savoir au recteur le 9, « a 8 heures du matin ».",
+        "source": "Même registre, vue 4, page de gauche. Archives départementales d'Ille-et-Vilaine",
+        "image": { "fichier": "curiosites/sourd-arret.webp", "largeur": 1007, "hauteur": 379 }
+      },
+      "source": {
+        "texte": "Registre de Landujan, 10 NUM 35143 112, vue 3, page de gauche. Archives départementales d'Ille-et-Vilaine",
+        "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297485&idfic=339641&ref=297485&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+      }
+    },
+    {
+      "id": "peuple",
+      "annee": 1777,
+      "date": "6 janvier 1777, Landujan",
+      "titre": "Toute la paroisse pour témoin",
+      "theme": "mourir",
+      "qui": "Voisins",
+      "note": "Une enfant de deux jours est enterrée un jour de fête, à l'heure de la grand-messe. Inutile de choisir deux témoins.",
+      "image": { "fichier": "curiosites/peuple.webp", "largeur": 929, "hauteur": 147 },
+      "page": { "fichier": "curiosites/page-peuple.webp", "largeur": 1700, "hauteur": 1275, "cadre": [150, 614, 695, 110] },
+      "texte": "« […] et une multitude de peuple assemblé pour entendre la Grande messe »",
+      "aujourdhui": "Devant une foule de gens venus pour la grand-messe.",
+      "source": {
+        "texte": "Registre de Landujan, 10 NUM 35143 117, vue 3, page de gauche. Archives départementales d'Ille-et-Vilaine",
+        "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297490&idfic=339646&ref=297490&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+      }
+    },
+    {
+      "id": "pern",
+      "annee": 1794,
+      "date": "21 septembre 1794, Saint-Pern",
+      "titre": "Pern-les-Rochers",
+      "theme": "loi",
+      "qui": "Voisins",
+      "note": "La Révolution retire le saint du nom. Le registre s'ouvre pour « Pern les rochers », dans le district de « monfort la montagne ». Le nom ne tient pas : début novembre, on écrit de nouveau Saint-Pern.",
+      "image": { "fichier": "curiosites/pern.webp", "largeur": 1281, "hauteur": 909 },
+      "page": { "fichier": "curiosites/page-pern.webp", "largeur": 1275, "hauteur": 1700, "cadre": [293, 309, 958, 680] },
+      "texte": "« Le present registre contenant quarante rolles de papier timbré pour servir a inserer les Mariages des habitans de la commune de Pern les rochers pendant l'an 3e de la Republique francaise une et indivisible […] »",
+      "aujourdhui": "Ce registre de quarante feuilles de papier timbré servira aux mariages des habitants de Pern-les-Rochers, pour l'an III de la République.",
+      "autour": {
+        "titre": "Les saints effacés",
+        "date": "an II",
+        "texte": "Saint-Méen devient Méen-la-Forêt, Saint-Malo Port-Malo, Montfort Montfort-la-Montagne.",
+        "source": "Noms des communes d'Ille-et-Vilaine sous la Révolution, Geneawiki",
+        "lien": "https://fr.geneawiki.com/wiki/Noms_des_communes_d%27Ille-et-Vilaine_sous_la_R%C3%A9volution_fran%C3%A7aise"
+      },
+      "source": {
+        "texte": "Registre de Saint-Pern, 10 NUM 35307 103, vue 1, page de droite. Archives départementales d'Ille-et-Vilaine",
+        "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=228165&idfic=269763&ref=228165&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+      }
+    },
+    {
+      "id": "patates",
+      "annee": 1797,
+      "date": "an V, Saint-Pern",
+      "titre": "Pommes de terre ou patates",
+      "theme": "plume",
+      "qui": "Voisins",
+      "note": "Le registre des mariages se ferme sur un imprimé qui n'a rien à y faire : un tableau vide pour compter les récoltes. Le blé noir y a sa colonne, les patates aussi.",
+      "image": { "fichier": "curiosites/patates.webp", "largeur": 1053, "hauteur": 232 },
+      "page": { "fichier": "curiosites/page-patates.webp", "largeur": 1700, "hauteur": 1275, "cadre": [840, 215, 788, 174] },
+      "texte": "Grains et légumes récoltés\nSarrazin ou Bled noir. Bled de Turquie, Millet ou Maïs. Chataignes. Pommes de Terre ou Patates. Légumes secs.",
+      "aujourdhui": "Le sarrasin est le blé noir, le blé de Turquie est le maïs.",
+      "source": {
+        "texte": "Registre de Saint-Pern, 10 NUM 35307 323, vue 6, page de droite. Archives départementales d'Ille-et-Vilaine",
+        "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=228385&idfic=269983&ref=228385&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+      }
+    },
+    {
+      "id": "divorce",
+      "annee": 1797,
+      "date": "20 septembre 1797, Médréac",
+      "titre": "Un divorce, puis une noce",
+      "theme": "loi",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["pierre-henry-1772", "jean-hery-1721"],
+      "note": "Adélaïde du Rocher est libre : l'adjoint Ruault dissout son mariage avec Henry de la Motte-Fouquet. Au bas de la même page, il marie [[personne:pierre-henry-1772|Pierre Henry]], fils de [[personne:jean-hery-1721|Jean Héry]].",
+      "image": { "fichier": "curiosites/divorce.webp", "largeur": 844, "hauteur": 759 },
+      "page": { "fichier": "curiosites/page-divorce.webp", "largeur": 1700, "hauteur": 1275, "cadre": [203, 249, 632, 568] },
+      "texte": "« […] Jay declaré au nom de La Loi que le mariage entre les dits henry delamotte fouquet & adelaïde du Rocher est Dissoux et qu'ils sont Libres de leur personne comme ils l'étaient avant d'avoir contracté »",
+      "aujourdhui": "J'ai déclaré au nom de la loi que leur mariage est dissous. Ils sont libres, comme avant de l'avoir contracté.",
+      "autour": {
+        "titre": "Cinq ans sans nouvelles",
+        "date": "20 septembre 1792",
+        "texte": "La loi du divorce admet plusieurs motifs, dont l'absence sans nouvelles depuis cinq ans au moins. C'est celui de l'acte : le mari est absent « depuis plus de cinq ans ». La loi a cinq ans ce jour-là.",
+        "source": "Loi du 20 septembre 1792, article 4",
+        "lien": "https://fr.wikisource.org/wiki/Le_Divorce_(Gagneur)/Appendice/Loi_du_20_septembre_1792"
+      },
+      "source": {
+        "texte": "Registre de Médréac, 10 NUM 35171 259, vue 9, page de gauche. Archives départementales d'Ille-et-Vilaine",
+        "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=269570&idfic=311655&ref=269570&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+      }
+    },
+    {
+      "id": "trait",
+      "annee": 1798,
+      "date": "21 septembre 1798, Landujan",
+      "titre": "Vingt-trois ans d'un trait de plume",
+      "theme": "noms",
+      "qui": "Un ancêtre",
+      "famille": true,
+      "personnes": ["jean-hery-1721"],
+      "note": "Quel âge a [[personne:jean-hery-1721|Jean Héry]], le père de la mariée ? « Soixante », écrit l'agent municipal. Il raye, et met quatre-vingt-trois. S'il est bien l'enfant baptisé en 1721, il en a soixante-dix-sept.",
+      "image": { "fichier": "curiosites/trait.webp", "largeur": 883, "hauteur": 232 },
+      "page": { "fichier": "curiosites/page-trait.webp", "largeur": 1700, "hauteur": 1275, "cadre": [991, 145, 661, 174] },
+      "texte": "« […] accompagnés de jan henry père de la future agé de ~~soixante~~ quatrevingt trois ans […] »",
+      "aujourdhui": "Accompagnés de Jean Henry, père de la future, âgé de quatre-vingt-trois ans.",
+      "source": {
+        "texte": "Registre de Landujan, 10 NUM 35143 360, vue 9, page de droite. Archives départementales d'Ille-et-Vilaine",
+        "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297733&idfic=339889&ref=297733&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+      }
+    }
+  ]
+}

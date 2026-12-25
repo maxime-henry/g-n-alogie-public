@@ -1,0 +1,260 @@
+[
+  {
+    "annee": 1532,
+    "date": "août 1532",
+    "region": "Bretagne",
+    "titre": "La Bretagne est unie à la France",
+    "texte": "Le duché garde ses droits et ses impôts à part."
+  },
+  {
+    "annee": 1638,
+    "region": "Bretagne",
+    "titre": "La peste touche Plouasne",
+    "familles": { "henry": "Guillaume a 29 ans. Il s'y mariera neuf ans plus tard." }
+  },
+  {
+    "annee": 1654,
+    "date": "12 août 1654",
+    "region": "Bretagne",
+    "titre": "Le Soleil s'éteint à moitié",
+    "texte": "Vers neuf heures du matin, une éclipse fait peur à Guitté. On y répond par des processions."
+  },
+  {
+    "annee": 1667,
+    "region": "France",
+    "titre": "Les registres en double",
+    "texte": "Louis XIV oblige les curés à tenir deux exemplaires. Si l'un disparaît, il reste l'autre."
+  },
+  {
+    "annee": 1675,
+    "region": "Bretagne",
+    "titre": "La révolte du papier timbré",
+    "texte": "Rennes se soulève contre une nouvelle taxe.",
+    "familles": {
+      "henry": "On voit ce timbre sur les registres de la famille. Guillaume, le fils, a sans doute 17 ans."
+    }
+  },
+  {
+    "annee": 1685,
+    "region": "France",
+    "titre": "L'édit de Nantes est révoqué",
+    "texte": "Louis XIV interdit le culte protestant."
+  },
+  {
+    "annee": 1709,
+    "date": "janvier 1709",
+    "region": "France",
+    "titre": "Le Grand Hiver",
+    "texte": "Le froid tue les semences dans tout le royaume.",
+    "familles": { "henry": "Jean a douze ou treize ans." }
+  },
+  {
+    "annee": 1715,
+    "date": "1er septembre 1715",
+    "region": "France",
+    "titre": "Mort de Louis XIV",
+    "texte": "Il a régné soixante-douze ans."
+  },
+  {
+    "annee": 1720,
+    "date": "26 mars 1720",
+    "region": "Bretagne",
+    "titre": "Le marquis de Pontcallec est exécuté",
+    "texte": "À Nantes, avec trois autres nobles bretons, pour avoir conspiré contre le Régent."
+  },
+  {
+    "annee": 1720,
+    "date": "décembre 1720",
+    "region": "Bretagne",
+    "titre": "Rennes brûle",
+    "texte": "Le feu détruit le centre de la ville en une semaine.",
+    "familles": { "henry": "Trois mois plus tard, un petit Jean est baptisé à Plouasne." }
+  },
+  {
+    "annee": 1741,
+    "region": "Bretagne",
+    "titre": "L'année des 131 morts à Saint-Pern",
+    "texte": "Le curé en fait lui-même le compte. L'année d'après, il y en a 56."
+  },
+  {
+    "annee": 1758,
+    "date": "11 septembre 1758",
+    "region": "Bretagne",
+    "titre": "La bataille de Saint-Cast",
+    "texte": "Les Anglais, débarqués près de Saint-Malo, sont repoussés à la mer, à 40 kilomètres de Plouasne."
+  },
+  {
+    "annee": 1774,
+    "region": "France",
+    "titre": "Louis XVI devient roi",
+    "familles": { "henry": "Jean a 24 ans." }
+  },
+  {
+    "annee": 1789,
+    "date": "janvier 1789",
+    "region": "Bretagne",
+    "titre": "Bagarres à Rennes",
+    "texte": "Étudiants et partisans de la noblesse s'affrontent dans les rues. La Révolution commence tôt en Bretagne."
+  },
+  {
+    "annee": 1789,
+    "date": "juillet et août 1789",
+    "region": "France",
+    "titre": "La Révolution",
+    "texte": "La Bastille tombe, les privilèges sont abolis.",
+    "familles": { "henry": "Trois générations d'Henry vivent à Landujan : environ 68, 38 et 6 ans." }
+  },
+  {
+    "annee": 1789,
+    "date": "avril 1789",
+    "region": "Bretagne",
+    "titre": "Les villages écrivent au roi",
+    "texte": "À Landujan, on demande la fin des colombiers et des corvées, et le droit de choisir son moulin. À Saint-Pern, on compte vingt-deux colombiers, dont les pigeons mangent les récoltes.",
+    "familles": { "henry": "Aucun Henry n'est cité à Landujan. À Saint-Pern, un « Guillaume Hairi » est présent." }
+  },
+  {
+    "annee": 1790,
+    "region": "France",
+    "titre": "Les départements",
+    "familles": {
+      "henry": "Plouasne et Guitté passent dans les Côtes-du-Nord, Landujan et Saint-Pern en Ille-et-Vilaine. Les papiers de la famille sont coupés en deux."
+    }
+  },
+  {
+    "annee": 1792,
+    "date": "septembre 1792",
+    "region": "France",
+    "titre": "La République",
+    "texte": "Les maires remplacent les curés pour noter les naissances, les mariages et les décès."
+  },
+  {
+    "annee": 1794,
+    "region": "Bretagne",
+    "titre": "La chouannerie",
+    "texte": "Des paysans prennent les armes contre la République dans une partie des campagnes bretonnes."
+  },
+  {
+    "annee": 1794,
+    "date": "avril 1794",
+    "region": "Bretagne",
+    "titre": "Un canon à Plouasne",
+    "texte": "Deux cents hommes viennent de Dinan chercher les prêtres et les jeunes gens qui fuient l'armée. Ils trouvent « porte fermée ou maison vide »."
+  },
+  {
+    "annee": 1799,
+    "date": "9 novembre 1799",
+    "region": "France",
+    "titre": "Bonaparte prend le pouvoir",
+    "familles": { "henry": "Moins de trois mois après la mort de Jean Héry." }
+  },
+  {
+    "annee": 1815,
+    "date": "18 juin 1815",
+    "region": "France",
+    "titre": "Waterloo",
+    "texte": "C'est la fin de l'Empire.",
+    "familles": { "henry": "Jean François a 32 ans." }
+  },
+  {
+    "annee": 1815,
+    "date": "été 1815",
+    "region": "Bretagne",
+    "titre": "Les chouans des Cent-Jours",
+    "texte": "Des royalistes désarment Montauban et Bécherel. Entre le 24 mai et le 18 juillet, le registre de Landujan reste muet.",
+    "familles": { "henry": "Le premier fils connu de Jean François naît juste après." }
+  },
+  {
+    "annee": 1816,
+    "date": "automne 1816",
+    "region": "Bretagne",
+    "titre": "Landujan enterre une centaine de personnes",
+    "texte": "Sans doute une épidémie : 60 morts en octobre, 28 en novembre, beaucoup d'enfants. Un an plus tôt, la dysenterie frappait autour de Dinan. L'année 1816 est aussi celle des récoltes perdues.",
+    "familles": { "henry": "Anne, fille de Jean Héry, est parmi les morts." }
+  },
+  {
+    "annee": 1832,
+    "region": "Bretagne",
+    "titre": "Le canal d'Ille-et-Rance",
+    "texte": "Les bateaux vont de Rennes à Dinan et passent par Évran."
+  },
+  {
+    "annee": 1848,
+    "region": "France",
+    "titre": "Tous les hommes peuvent voter",
+    "familles": { "henry": "Pierre a 21 ans, l'âge qu'il faut." }
+  },
+  {
+    "annee": 1857,
+    "date": "26 avril 1857",
+    "region": "Bretagne",
+    "titre": "Le chemin de fer arrive à Rennes",
+    "familles": { "henry": "Pierre a 30 ans." }
+  },
+  {
+    "annee": 1870,
+    "region": "Bretagne",
+    "titre": "La guerre contre la Prusse",
+    "texte": "L'armée de Bretagne s'enlise dans la boue du camp de Conlie.",
+    "familles": { "henry": "François Marie a 7 ans." }
+  },
+  {
+    "annee": 1882,
+    "region": "France",
+    "titre": "L'école obligatoire",
+    "familles": { "henry": "François Marie a déjà 18 ans. Il saura quand même écrire son nom." }
+  },
+  {
+    "annee": 1899,
+    "date": "d'août à septembre 1899",
+    "region": "Bretagne",
+    "titre": "Dreyfus est rejugé à Rennes",
+    "texte": "Des journalistes du monde entier s'installent en ville."
+  },
+  { "annee": 1905, "region": "France", "titre": "L'Église et l'État se séparent" },
+  {
+    "annee": 1914,
+    "date": "août 1914",
+    "region": "France",
+    "titre": "La Grande Guerre",
+    "familles": { "henry": "François Marie a 51 ans, son fils François en a 6." }
+  },
+  {
+    "annee": 1936,
+    "region": "France",
+    "titre": "Les premiers congés payés",
+    "texte": "Quinze jours pour les salariés.",
+    "familles": { "henry": "Les cultivateurs comme François et Anna n'en ont pas." }
+  },
+  { "annee": 1940, "date": "18 juin 1940", "region": "Bretagne", "titre": "Les Allemands entrent dans Rennes" },
+  {
+    "annee": 1944,
+    "date": "4 août 1944",
+    "region": "Bretagne",
+    "titre": "Rennes est libérée",
+    "familles": { "henry": "François a 36 ans." }
+  },
+  {
+    "annee": 1945,
+    "date": "29 avril 1945",
+    "region": "France",
+    "titre": "Les femmes votent",
+    "familles": { "henry": "Anna, 37 ou 38 ans, le peut pour la première fois." }
+  },
+  { "annee": 1958, "region": "France", "titre": "La Cinquième République" },
+  {
+    "annee": 1961,
+    "date": "juin 1961",
+    "region": "Bretagne",
+    "titre": "La révolte des paysans bretons",
+    "texte": "Ils occupent la sous-préfecture de Morlaix.",
+    "familles": { "henry": "François a 52 ans." }
+  },
+  {
+    "annee": 1978,
+    "date": "mars 1978",
+    "region": "Bretagne",
+    "titre": "L'Amoco Cadiz",
+    "texte": "Le pétrolier s'échoue à Portsall et noircit la côte nord."
+  },
+  { "annee": 1989, "date": "septembre 1989", "region": "Bretagne", "titre": "Le TGV arrive à Rennes" }
+]

@@ -1,0 +1,350 @@
+{
+  "titre": "Le récit",
+  "court": "L'abbé Tostivint",
+  "chapeau": "Un prêtre de Landujan, caché pendant la Terreur. Les pièces du procès, les témoignages et les lieux.",
+  "chapitres": [
+    {
+      "titre": "Les lieux",
+      "date": "1754-1794",
+      "blocs": [
+        {
+          "type": "carte",
+          "image": { "fichier": "cartes/tostivint/cassini.webp", "largeur": 1400, "hauteur": 1269 },
+          "ouest": -2.21,
+          "est": -1.63,
+          "nord": 48.425,
+          "sud": 48.075,
+          "points": [
+            { "lieu": "evran", "nom": "Évran", "cote": "droite" },
+            { "lieu": "camas", "nom": "La Camas", "cote": "droite" },
+            { "lieu": "moulin-tizon", "nom": "Moulin-Tizon", "cote": "gauche" },
+            { "lieu": "chateau-du-lou", "nom": "Château du Lou", "cote": "droite" },
+            { "lieu": "montauban", "nom": "Montauban", "cote": "bas" },
+            { "lieu": "montfort", "nom": "Montfort", "cote": "droite" },
+            { "lieu": "rennes", "nom": "Rennes", "cote": "gauche" }
+          ],
+          "chemin": ["moulin-tizon", "montauban", "montfort", "rennes"],
+          "legende": "Carte de Cassini, XVIIIe siècle. En pointillé, son dernier trajet, à vol d'oiseau, du 14 au 26 juillet 1794. Touchez un lieu. Carte : BnF, IGN."
+        }
+      ]
+    },
+    {
+      "titre": "L'enfant de la Camas",
+      "date": "1754-1783",
+      "blocs": [
+        { "type": "extrait", "document": "1754", "cadre": [0, 0, 1420, 320] },
+        {
+          "type": "texte",
+          "texte": "Jean-Baptiste Tostivint naît le 31 juillet 1754 à [[lieu:camas|la Camas]], un hameau de Landujan. Ses deux parents s'appellent Tostivint. Ils sont cousins. Pour se marier, l'année d'avant, il leur a fallu une dispense."
+        },
+        {
+          "type": "piece",
+          "titre": "La dispense des parents",
+          "nature": "epoque",
+          "date": "février 1753",
+          "textes": [
+            "« En consequence de la dispense de l'empechement de consanguinité du troisieme au quatrieme degré qui se trouve entre jan tostivin et anne tostivin accordée par monseigneur l'eveque de saint malo le 26 janvier 1753 […] en presence de Raoul totivin pere de la fille, pierre totivin et rené tostivin ses freres et joseph totivin »"
+          ],
+          "source": "Registre de Landujan, Archives départementales d'Ille-et-Vilaine, 10 NUM 35143 153, vue 2",
+          "lien": "https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/FrmLotDocFrame.asp?idlot=297526&idfic=339682&ref=297526&appliCindoc=THOPDESC&resX=1600&resY=1200&init=1&visionneuseHTML5=true"
+        },
+        {
+          "type": "vue-du-ciel",
+          "lieu": "camas",
+          "legende": "La Basse Cammas. La famille vivait sans doute à la Haute Cammas, toute proche."
+        },
+        {
+          "type": "texte",
+          "texte": "Il étudie à Dinan, puis au séminaire de Saint-Méen. Ses maîtres jugent ses examens « passables », mais lui trouvent « de la voix ». Il devient prêtre en 1778. Pendant deux ans environ, il fait la classe aux enfants de Bédée, au manoir du [[lieu:moulin-tizon|Moulin-Tizon]]. En 1783, il est nommé vicaire à [[lieu:evran|Évran]]."
+        }
+      ]
+    },
+    {
+      "titre": "Le serment",
+      "date": "1791-1792",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "En 1791, la loi demande aux prêtres de jurer fidélité à la Constitution civile du clergé, que le pape condamne. Il refuse. Il dira plus tard à ses juges qu'il n'avait rien contre le nouveau régime."
+        },
+        {
+          "type": "texte",
+          "texte": "En 1792, une autre loi chasse de France les prêtres comme lui. Il part pour Jersey. L'abbé Carron, exilé dans l'île au même moment, raconte la suite."
+        },
+        {
+          "type": "piece",
+          "titre": "Deux mois à Jersey",
+          "nature": "temoignage",
+          "date": "publié en 1820",
+          "textes": [
+            "« A peine deux mois s'étaient-ils écoulés, qu'avisé des persécutions violentes qui arrachaient déjà tant de vertueux ministres aux autels et à la vie, il ne put résister au désir de rentrer dans sa patrie. Sa première tentative échoua. Il ne fut pas plutôt embarqué, que la tempête força les matelots de revenir à terre. Il se rembarqua quinze jours après, essuya beaucoup de fatigues et parvint enfin dans la paroisse de Landujan, le premier dimanche de l'Avent. »"
+          ],
+          "source": "Abbé Carron, Les Confesseurs de la foi, 1820, tome II. Cité dans la notice des Martyrs bretons",
+          "lien": "https://www.infobretagne.com/landujan-abbe-tostivint.htm"
+        }
+      ]
+    },
+    {
+      "titre": "Caché",
+      "date": "1793-1794",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Il vit caché autour de Landujan pendant un an et demi. Son frère, prêtre lui aussi, se cache de même. Une nuit, les prêtres cachés font la procession de la Fête-Dieu dans le parc du [[lieu:chateau-du-lou|château du Lou]]."
+        },
+        { "type": "vue-du-ciel", "lieu": "chateau-du-lou", "legende": "Le château du Lou, son parc et l'étang." },
+        {
+          "type": "piece",
+          "titre": "Les fidèles d'Évran",
+          "nature": "temoignage",
+          "date": "publié en 1820",
+          "textes": [
+            "« Ses enfants spirituels d'Evran venaient le trouver sur les confins de la paroisse de Plouasne, et là, leur saint ami leur procurait le bonheur d'approcher des sacrements. »"
+          ],
+          "source": "Abbé Carron, Les Confesseurs de la foi, 1820, tome II. Cité dans la notice des Martyrs bretons",
+          "lien": "https://www.infobretagne.com/landujan-abbe-tostivint.htm"
+        },
+        {
+          "type": "texte",
+          "texte": "Il a sur lui un passeport au nom de Julien André. Les Bédée lui ouvrent leur porte. C'est un crime puni de mort."
+        }
+      ]
+    },
+    {
+      "titre": "Le carré de choux",
+      "date": "14 juillet 1794",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Un soir de juillet, il revient de voir un malade. Il arrive vers dix heures au [[lieu:moulin-tizon|Moulin-Tizon]], confesse quelques personnes, puis se couche dans une cabane, au bas du jardin. Un homme l'a reconnu et l'a dénoncé. L'abbé lui avait fait faire sa première communion."
+        },
+        {
+          "type": "texte",
+          "texte": "À l'aube, les chiens aboient. Les soldats de [[lieu:montauban|Montauban]] entourent le manoir. Alexis de Bédée saute par une fenêtre, en chemise. L'abbé court se cacher dans un carré de choux, où un soldat le trouve."
+        },
+        { "type": "vue-du-ciel", "lieu": "moulin-tizon", "legende": "Le lieu-dit Tizon, à Landujan." },
+        {
+          "type": "piece",
+          "titre": "Ce qu'on trouve dans la cabane",
+          "nature": "epoque",
+          "date": "juillet 1794",
+          "textes": [
+            "« une veste dans laquelle était un bréviaire, et divers autres livres, une boëte en argent dans laquelle il y avait de l'huile et du cotton et sur laquelle était écrit Oleum infirmorum, un passeport au nom de Julien André, délivré à la Chapelle du Lou le 10 messidor, revêtu de plusieurs signatures »"
+          ],
+          "source": "Pièce du procès, citée dans la notice des Martyrs bretons",
+          "lien": "https://www.infobretagne.com/landujan-abbe-tostivint.htm"
+        }
+      ]
+    },
+    {
+      "titre": "Devant les juges",
+      "date": "juillet 1794",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "On l'interroge à Montauban, à [[lieu:montfort|Montfort]], puis à Rennes. Il ne nomme personne."
+        },
+        {
+          "type": "piece",
+          "titre": "Son signalement",
+          "nature": "epoque",
+          "date": "juillet 1794",
+          "textes": [
+            "« cinq pieds un pouce, cheveux, sourcils et barbe gris, nez long et gros, figure pleine et colorée, menton fourchu, bouche moyenne »",
+            "Cinq pieds un pouce font 1,65 mètre. Il a presque quarante ans."
+          ],
+          "source": "Procès-verbal d'un interrogatoire, cité par une notice sur Évran pendant la Révolution",
+          "lien": "https://www.infobretagne.com/evran-revolution.htm"
+        },
+        {
+          "type": "piece",
+          "titre": "L'interrogatoire",
+          "nature": "epoque",
+          "date": "juillet 1794, extraits",
+          "textes": [
+            "« Déclare se nommer Jean Tostivint, âgé de quarante ans, prêtre, originaire de la commune de Landujan, sans domicile fixe depuis deux ans et, avant ce temps, vicaire de la commune d'Evran. »"
+          ],
+          "source": "Tribunal criminel d'Ille-et-Vilaine, série B, dossier n° 257. Texte publié par l'abbé Lemasson, repris dans la notice des Martyrs bretons",
+          "lien": "https://www.infobretagne.com/landujan-abbe-tostivint.htm",
+          "dialogue": [
+            {
+              "question": "S'il a prêté le serment prescrit par la Loi, et notamment celui relatif à la Constitution civile du Clergé ?",
+              "reponse": "Répond qu'il a prêté deux sermens : le dernier il y a deux ans et demi, lorsqu'il fut nommé notable de sa commune, et l'autre auparavant, sans se rapeller l'époque ; […] que, quant au serment sur la Constitution civile du Clergé, il ne l'a pas prêté."
+            },
+            {
+              "question": "Dans quel lieu il a été arrêté et par qui ?",
+              "reponse": "Répond qu'il a été arrêté par la force armée dans le jardin du nommé Bedée, commune de Landujan, qu'il avait couché dans une loge située au bas du dit jardin."
+            },
+            {
+              "question": "Si plusieurs fois il n'a pas couché dans la maison du nommé Bedée et plusieurs fois dans la loge dont il vient de nous parler ?",
+              "reponse": "Répond que jamais il n'a couché dans la maison du nommé Bedée et qu'il n'avait couché dans cette loge que dans la nuit où il a été arrêté."
+            },
+            {
+              "question": "Si Bedée, sa femme, ses enfans ou ses aides, connaissaient qu'il fût couché dans la loge dont il vient de parler ?",
+              "reponse": "Répond que non."
+            },
+            {
+              "question": "Pourquoi il quitta la loge de nuit et qui l'obligeait à se lever si matin ?",
+              "reponse": "Répond qu'ayant été éveillé par le bruit que faisaient les chiens et ayant aperçu la force armée, il se leva et fut se cacher dans les choux."
+            },
+            {
+              "question": "Si, depuis qu'il a quitté ses fonctions de vicaire, il n'a pas dit la messe, administré les prétendus sacremens et en un mot exercé les fonctions curiales, en quelle commune et chez qui ?",
+              "reponse": "Répond que non."
+            },
+            {
+              "question": "Quels étoient ses moyens de subsistance depuis deux ans, que de son aveu il étoit vagabond, et quelles étaient les personnes qui lui procuraient des secours ?",
+              "reponse": "Répond qu'il mendiait son pain, qu'il a parcouru différentes communes où il n'étoit pas connu, et dont il ne se rappelle pas les noms."
+            },
+            {
+              "question": "Représenté à l'interrogé qu'il en impose à la justice en disant qu'il n'a administré aucun sacremens, puisqu'il a été arrêté saisi d'une boîte en argent dans laquelle il y avoit de l'huile […], sommé de répondre et de dire vérité ?",
+              "reponse": "Répond que, comptant passer en Angleterre et sachant qu'il n'y avoit point de ces huiles dans ce païs-là, il en emportait tant pour son propre soulagement, que pour celui de ses confrères."
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "texte": "Cela ne sauve personne. Le 25 juillet, le tribunal le condamne à mort avec Alexis de Bédée et sa femme, Françoise Brunet."
+        },
+        {
+          "type": "piece",
+          "titre": "Les motifs du jugement",
+          "nature": "epoque",
+          "date": "25 juillet 1794",
+          "textes": [
+            "Lui : « déclaré convaincu d'avoir été sujet à la déportation et d'être resté en France en contravention aux lois ».",
+            "Eux : « convaincus d'avoir recélé chez eux Jean Tostivint, prêtre réfractaire, sujet à la déportation »."
+          ],
+          "source": "Tribunal criminel d'Ille-et-Vilaine. Cité par une notice sur Évran pendant la Révolution",
+          "lien": "https://www.infobretagne.com/evran-revolution.htm"
+        },
+        {
+          "type": "piece",
+          "titre": "« Quarante ans ensemble »",
+          "nature": "temoignage",
+          "date": "souvenirs publiés après sa mort",
+          "textes": [
+            "« M. de Bédée se tourna vers la marquise, et lui dit avec autant de calme que de dignité : Nous avons vécu heureux quarante ans ensemble, Madame, et c'est la volonté de Dieu que nous ne soyons pas séparés à la mort. […] Je n'étais pas présent à ce jugement ; mais la scène me fut racontée en grands détails le jour même. »",
+            "« J'ai eu son neveu dans ma classe de théologie, lorsque je professais au Séminaire de Rennes, et il aimait à me parler de la mort de son bon oncle. »"
+          ],
+          "source": "Mgr Bruté, qui vivait à Rennes en 1794. Souvenirs de la persécution révolutionnaire à Rennes, Revue de Bretagne et de Vendée, tome IX",
+          "lien": "https://www.infobretagne.com/rennes-persecution-revolutionnaire.htm"
+        },
+        {
+          "type": "piece",
+          "titre": "La lettre au fils",
+          "nature": "temoignage",
+          "date": "publiée en 1820",
+          "textes": [
+            "« Quand vous recevrez ma lettre, vous n'aurez plus de père, de mère, de précepteur. On va vous prendre votre bien ; la grâce de Dieu vous restera, soyez-y fidèle. »"
+          ],
+          "source": "Alexis de Bédée à son fils, d'après l'abbé Carron. Texte de Tresvaux, 1845, tome II, p. 28. La lettre elle-même n'est pas retrouvée",
+          "lien": "https://archive.org/details/histoiredelapers02tres"
+        }
+      ]
+    },
+    {
+      "titre": "Le dernier",
+      "date": "26 juillet 1794",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "L'exécution a lieu à [[lieu:rennes|Rennes, place de l'Égalité]], vers quatre heures du soir."
+        },
+        {
+          "type": "image",
+          "document": "vue-place-du-palais",
+          "legende": "La place du Palais vers 1789, future place de l'Égalité. Gravure éditée par Jacques Chereau, domaine public."
+        },
+        {
+          "type": "piece",
+          "titre": "Au pied de l'échafaud",
+          "nature": "recit",
+          "date": "publié en 1845",
+          "textes": [
+            "« Arrivés au pied de l'échafaud, M. et madame de Bédée tombèrent dans la désolation et montrèrent une extrême frayeur à la vue de la guillotine. M. Tostivint, qui allait être exécuté le premier, demanda et obtint de l'être le dernier, afin de pouvoir encourager ses amis ; il les exhorta jusqu'à la fin, et, quelques instants après, il reçut lui-même le coup de la mort. »"
+          ],
+          "source": "Abbé Tresvaux, Histoire de la persécution révolutionnaire en Bretagne, tome II, p. 29. Il date l'exécution du 25 juillet, à tort",
+          "lien": "https://archive.org/details/histoiredelapers02tres"
+        },
+        {
+          "type": "piece",
+          "titre": "L'acte de décès",
+          "nature": "epoque",
+          "date": "8 thermidor an II, 26 juillet 1794",
+          "textes": [
+            "« Le 8 thermidor, l'an II de la République une et indivisible, quatre heures du soir, devant moi, officier public soussigné, a été reçue la déclaration par écrit de Le Grand, concierge des prisons de la Porte-Marat, du décès de Alexis Bedée, Toutivint, Michel Chilou et Françoise Brunet, femme du susdit Bedée, tous les quatre morts ce jour sur la place l'Egalité de cette ville. »"
+          ],
+          "source": "État civil de Rennes, d'après une copie en ligne. L'original n'a pas été relu",
+          "lien": "http://bretons.fr.free.fr/Tostiv4.htm"
+        },
+        {
+          "type": "texte",
+          "texte": "Michel Chilou était un prêtre de Romillé, jugé dans une autre affaire. Le lendemain, à Paris, Robespierre tombe."
+        },
+        {
+          "type": "piece",
+          "titre": "Le fils épargne un ennemi",
+          "nature": "recit",
+          "date": "publié en 1848",
+          "textes": [
+            "« Un jacobin du pays, appelé Jean Rolland, s'était installé dans la maison qu'ils n'avaient quittée que pour la prison et la mort. Cet homme fut saisi par les Chouans et amené devant le fils orphelin. Son compte est bon, se disaient-ils ; mais M. Bedée le renvoya sain et sauf. »"
+          ],
+          "source": "Théodore Muret, Histoire des guerres de l'Ouest, tome IV, p. 290",
+          "lien": "http://bretons.fr.free.fr/Tostiv4.htm"
+        },
+        {
+          "type": "texte",
+          "texte": "Anne, la mère de l'abbé, lui survit quatre ans et demi. Ses filles Anne et Perrine déclarent [[document:1799-anne-tostivint|son décès]]."
+        },
+        { "type": "extrait", "document": "1799-anne-tostivint", "cadre": [0, 0, 1190, 560] },
+        {
+          "type": "encadre",
+          "titre": "Était-il de la famille ?",
+          "textes": [
+            "Oui. Sa mère était la cousine germaine de [[personne:joseph-tostivint-1730|Joseph Tostivint]], un ancêtre des Gérard.",
+            "Dans la famille, on se souvient d'un prêtre guillotiné à Rennes, du côté Gérard. L'abbé s'appelait Tostivint. Les Gérard descendent de plusieurs Tostivint de la même paroisse.",
+            "Sa marraine, [[personne:francoise-gougeon-1697|Françoise Gougeon]], est une ancêtre des Gérard. Les registres d'Irodouër montrent qu'elle a une sœur, [[personne:perrine-gougeon-1699|Perrine]], mariée à [[personne:raoul-tostivint-1685|Raoul Tostivint]]. [[personne:anne-tostivint-1724|Anne]], la mère de l'abbé, est la fille de Raoul. Elle meurt en 1799, à 74 ans : elle est donc née vers 1724, quand Raoul était marié à Perrine. Françoise est la grand-tante de l'abbé. Le baptême d'Anne n'a pas été retrouvé : ce sont les dates qui désignent Perrine."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Les sources",
+      "blocs": [
+        {
+          "type": "sources",
+          "groupes": [
+            {
+              "titre": "Lu dans les registres",
+              "textes": [
+                "Registres de Landujan : dispense de 1753, baptême de 1754, décès d'Anne en 1799. Archives départementales d'Ille-et-Vilaine."
+              ]
+            },
+            {
+              "titre": "Pièces de 1794, lues dans des copies",
+              "textes": ["Interrogatoire, objets saisis, signalement, jugement, acte de décès de Rennes."]
+            },
+            {
+              "titre": "Témoignages",
+              "textes": [
+                "L'abbé Carron, exilé à Jersey en même temps que lui. Mgr Bruté, qui habitait Rennes et a connu son neveu."
+              ]
+            },
+            {
+              "titre": "Récits plus tardifs",
+              "textes": [
+                "Tresvaux, 1845. Muret, 1848. Guillotin de Corson, 1900. La dénonciation, la procession et la scène de l'échafaud ne sont connues que par des récits de prêtres."
+              ]
+            },
+            {
+              "titre": "Pas encore vu",
+              "textes": [
+                "Le dossier complet du tribunal, aux archives de Rennes. Le texte de la pétition de la municipalité de Landujan, signée entre autres par François et Antoine Tostivint. L'original de la lettre d'Alexis de Bédée. Une photo ancienne du manoir."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

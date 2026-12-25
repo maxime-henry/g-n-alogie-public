@@ -1,0 +1,119 @@
+{
+  "titre": "L'Aubriais",
+  "court": "L'Aubriais",
+  "chapeau": "Une ferme de Landujan, de 1440 à aujourd'hui : ses noms, ses propriétaires, ses fermiers.",
+  "chapitres": [
+    {
+      "titre": "Le nom",
+      "date": "1440-1782",
+      "blocs": [
+        {
+          "type": "vue-du-ciel",
+          "lieu": "aubriais",
+          "legende": "L'Aubriais entre 1950 et 1965, avec ses haies et ses rangs d'arbres. Et aujourd'hui."
+        },
+        {
+          "type": "texte",
+          "texte": "[[lieu:aubriais|L'Aubriais]] est à un kilomètre et demi au sud du bourg de Landujan. Dans la région, un nom en -ais veut souvent dire « chez ». Ce serait donc « chez Aubri ». Aucun texte lu ne nomme cet Aubri."
+        },
+        {
+          "type": "texte",
+          "texte": "En 1440, on recense les nobles de Landujan. Pierre Blanchet et un certain Legrenehome sont dits « de Laubriaye ». En 1513, Olivier le Jeune Home a « le lieu et métairie de Lauberie ». C'est probablement la même terre, mais ces listes ne sont connues que par une copie."
+        },
+        { "type": "extrait", "document": "1782b", "cadre": [0, 60, 1180, 130] },
+        {
+          "type": "texte",
+          "texte": "Le 19 août 1782, une petite fille, Marie Gabrielle Brindegeon, [[document:1782b|naît]] « au village de L'aubriais »."
+        }
+      ]
+    },
+    {
+      "titre": "Le premier plan",
+      "date": "1835-1836",
+      "blocs": [
+        { "type": "image", "document": "1835", "legende": "« La ferme de Laubriais » sur le plan de 1835" },
+        {
+          "type": "texte",
+          "texte": "Le plan montre une cour, des bâtiments sur deux côtés et un petit bâti à l'angle. La maison a trois ouvertures. Autour, chaque parcelle a son nom : le grand jardin, le petit jardin, le clos derrière, le courtil derrière la grange, les « vagues de Laubriais (douves et mares) »."
+        },
+        {
+          "type": "texte",
+          "texte": "Plus loin viennent le pré de Hirel, la prairie de la rabine, les défins, le clos des rodoirs, le Blossier. En tout, 14 hectares. Ils appartiennent à Eugène Ferron, qui habite Saint-Samson, dans les Côtes-du-Nord."
+        }
+      ]
+    },
+    {
+      "titre": "Les fermiers",
+      "date": "1846-1931",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Les recensements donnent les habitants, maison par maison. En 1846, Pierre Collet et sa femme Louise vivent là avec deux fils et cinq domestiques. En 1851 et 1856, ce sont les Levacher. En 1866, Joseph Lemarchand et Marie Geffrouais."
+        },
+        {
+          "type": "texte",
+          "texte": "En 1876, Marie est veuve. Son frère Louis Geffrouais, venu de Médréac, tient la ferme avec sa femme, Julienne Delaunay. En 1896, Julienne est veuve à son tour. Son fils Joseph lui succède, puis sa petite-fille Marie Louise avec son mari, Joseph Tostivint. Trois générations, de 1876 à 1931 au moins."
+        }
+      ]
+    },
+    {
+      "titre": "Une maison neuve",
+      "date": "1905-1909",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "L'ancienne maison est notée démolie en 1905. Une « construction nouvelle » est inscrite au même endroit en 1907. Ce sont les années du registre des impôts : les travaux peuvent dater d'un peu avant. On ne sait pas encore si c'est la maison d'aujourd'hui."
+        },
+        {
+          "type": "texte",
+          "texte": "En 1909, la ferme passe à Victor de Penguern, de Rennes. Il en est encore propriétaire en 1933, quand le registre s'arrête."
+        }
+      ]
+    },
+    {
+      "titre": "Anna, domestique",
+      "date": "1921",
+      "blocs": [
+        { "type": "extrait", "document": "1921", "cadre": [225, 205, 900, 95] },
+        {
+          "type": "texte",
+          "texte": "En 1921, les Geffrouais ont deux domestiques. L'une s'appelle [[document:1921|Anna Lesvier]] et a 13 ou 14 ans. C'est très probablement [[personne:anna-lesvier-1907|la future femme de François Henry]]. Ses parents vivent ailleurs dans la commune."
+        },
+        {
+          "type": "texte",
+          "texte": "En 1926, [[personne:francois-henry-1908|François]] habite avec ses parents à [[lieu:ville-thebault|la Ville Thébault]], à 400 mètres. En 1931, un Mathurin Lesvier, né en 1904, est à son tour domestique à l'Aubriais. Sa parenté avec Anna reste à trouver."
+        }
+      ]
+    },
+    {
+      "titre": "Les Henry",
+      "date": "Depuis 1936",
+      "blocs": [
+        { "type": "extrait", "document": "1936", "cadre": [0, 0, 1420, 174] },
+        {
+          "type": "texte",
+          "texte": "François épouse Anna le 10 novembre 1931. En 1936, [[document:1936|ils tiennent l'Aubriais]] : « cultivateur » pour lui, « id » pour elle. Ils sont sans doute fermiers, puisque Victor de Penguern était encore propriétaire en 1933."
+        },
+        { "type": "texte", "texte": "Les Henry y sont toujours." },
+        {
+          "type": "encadre",
+          "titre": "Ce qui manque",
+          "textes": [
+            "L'année de leur arrivée, entre 1931 et 1936.",
+            "L'année où la ferme a été achetée, si elle l'a été.",
+            "Un bail, un acte de vente ou une date gravée sur la maison répondrait."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "D'où ça vient",
+      "blocs": [
+        {
+          "type": "source",
+          "texte": "Archives départementales d'Ille-et-Vilaine : cadastre de Landujan, 3 P 5372, 3 P 1311, 3 P 1312 et 3 P 1314 à 1316 ; recensements, 11 NUM 35143 3 à 20. Nobles de 1440 et 1513 : copie de Des Salles, sur infobretagne.com. Sens du nom : d'après Gérard Cotto, Les lieux-dits du Verger."
+        }
+      ]
+    }
+  ]
+}
