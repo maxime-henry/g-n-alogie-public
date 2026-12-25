@@ -65,7 +65,7 @@
     "lon": -1.96983,
     "maison": ["henry"],
     "familles": ["henry"],
-    "texte": "[[personne:jean-henry-1750|Jean]] y naît le 31 juillet 1750. Le curé écrit « haut lepinay »."
+    "texte": "[[personne:jean-henry-1750|Jean]] y naît le 31 juillet 1750. Le curé écrit « haut lepinay ». En 1714, Léon Le Sage y habite : son fils Julien y naît. Le curé écrit alors « le hault espinay »."
   },
   "saint-pern": {
     "nom": "Saint-Pern",
@@ -297,5 +297,500 @@
     "lon": -1.67758,
     "familles": ["gerard"],
     "texte": "Place de l'Égalité sous la Révolution, place du Parlement-de-Bretagne aujourd'hui. L'abbé Tostivint y est guillotiné le 26 juillet 1794."
+  },
+  "beaucray": {
+    "nom": "Beaucray",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.2832,
+    "lon": -1.96545,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « beaucret » (1713)."
+  },
+  "belle-rabine": {
+    "nom": "Belle Rabine",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.26549,
+    "lon": -1.98317,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « belle rabinne » (1716) et « belle rabine » (1741)."
+  },
+  "chantecler": {
+    "nom": "Chantecler",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.27565,
+    "lon": -1.99608,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « champ de clair » (1741) et « champdeclair » (1741). C'est sans doute ce lieu, d'après le nom."
+  },
+  "clairville": {
+    "nom": "Clairville",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.28106,
+    "lon": -1.97577,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « clairville » (1713) et « clerville » (1716)."
+  },
+  "hac": {
+    "nom": "Hac",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.27981,
+    "lon": -1.98807,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « le moulin de hac » (1713) et « la maison de hac » (1716)."
+  },
+  "lifaut": {
+    "nom": "Lifaut",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.28682,
+    "lon": -1.97217,
+    "familles": ["henry"],
+    "texte": "[[personne:perrine-le-sage-1716|Perrine Le Sage]] y naît le 26 octobre 1716, et son père [[personne:leon-le-sage-1682|Léon]] y meurt le 5 avril 1741. Les registres écrivent « lisfaux » (1711), « liffault » (1713), « lyfaut » (1716), « lifaut » (1716 et 1741), « lis faut » (1716) et « elifaut » (1746)."
+  },
+  "ligouyer": {
+    "nom": "Ligouyer",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.27622,
+    "lon": -1.96186,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « le moulin de lygouyer » (1711), « la forge de lygouyer » (1716) et « la porte de lygouier, métairie » (1716)."
+  },
+  "louche": {
+    "nom": "Louche",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.28415,
+    "lon": -1.99606,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « louche » (1716 et 1741)."
+  },
+  "levry": {
+    "nom": "Lévry",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.2927,
+    "lon": -1.97436,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « levry » (1716) et « le moulin des livrets » (1716, lecture incertaine)."
+  },
+  "maubusson": {
+    "nom": "Maubusson",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.27782,
+    "lon": -2.00032,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « maubusson » (1716)."
+  },
+  "tredouillac": {
+    "nom": "Trédouillac",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.28468,
+    "lon": -1.9669,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « tredouial » (1713 et 1716)."
+  },
+  "trehoret": {
+    "nom": "Tréhoret",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.27809,
+    "lon": -1.97701,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « trehoret » (1713 et 1716), « trehorel ou trehoret » (1716) et « treforet » (1741)."
+  },
+  "epinay": {
+    "nom": "l'Épinay",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.29035,
+    "lon": -1.97167,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « lespinay » (1709 et 1716) et « lepinay » (1741)."
+  },
+  "epine-dausse": {
+    "nom": "l'Épine Daussé",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.28333,
+    "lon": -1.95611,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « lespine dauxe » (1711), « lespine dauxé » (1713) et « lepine dauce » (1716)."
+  },
+  "breteche": {
+    "nom": "la Bretèche",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.29719,
+    "lon": -1.97784,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la bertreche » (1711)."
+  },
+  "becelais": {
+    "nom": "la Bécelais",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.27542,
+    "lon": -2.00453,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la besselais » (1711 et 1741). C'est sans doute ce lieu, d'après le nom."
+  },
+  "croix-huves": {
+    "nom": "la Croix Huvès",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.285,
+    "lon": -1.99114,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la croix huvée » (1713 et 1716)."
+  },
+  "gelouardais": {
+    "nom": "la Gélouardais",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.27048,
+    "lon": -2.01019,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la gillouardais » (1711) et « la gillouarday » (1713 et 1716)."
+  },
+  "lande-du-breil": {
+    "nom": "la Lande du Breil",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.27244,
+    "lon": -1.98861,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la lande du breil » (1716)."
+  },
+  "martinais": {
+    "nom": "la Martinais",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.26986,
+    "lon": -1.9979,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la martinay » (1711)."
+  },
+  "piglais": {
+    "nom": "la Piglais",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.277,
+    "lon": -2.0137,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la piglay » (1713) et « la piguelais » (1741)."
+  },
+  "planche-saint-pern": {
+    "nom": "la Planche",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.27666,
+    "lon": -1.97197,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la planche » (1716)."
+  },
+  "rue-du-manche": {
+    "nom": "la Rue du Manche",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.28841,
+    "lon": -1.9814,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la rüe du manche » (1716)."
+  },
+  "ruelle-gouezel": {
+    "nom": "la Ruelle Gouëzel",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.28258,
+    "lon": -1.97565,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la ruette gouezel » (1713) et « la ruette » (1716)."
+  },
+  "stavaudiere": {
+    "nom": "la Stavaudière",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.2653,
+    "lon": -1.97896,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la stanvaudiere » (1713 et 1741)."
+  },
+  "tour": {
+    "nom": "la Tour",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.29467,
+    "lon": -1.98577,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la maison de la tour » (1713)."
+  },
+  "ville-auve": {
+    "nom": "la Ville Auvé",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.27138,
+    "lon": -2.00677,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la ville auvé » (1741)."
+  },
+  "ville-benoux": {
+    "nom": "la Ville Benoux",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.2805,
+    "lon": -1.97915,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la villebenou » (1716)."
+  },
+  "ville-gautier": {
+    "nom": "la Ville Gautier",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.28638,
+    "lon": -1.98535,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la ville gaultier » (1716)."
+  },
+  "ville-geloin": {
+    "nom": "la Ville Géloin",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.27441,
+    "lon": -2.0125,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la ville gillouait » (1716, lecture incertaine). C'est sans doute ce lieu, d'après le nom."
+  },
+  "ville-marque": {
+    "nom": "la Ville Marqué",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.28885,
+    "lon": -1.98601,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la ville marquer » (1716), « la haute ville marquer » (1716) et « la basse villemarquer » (1716)."
+  },
+  "ville-morin": {
+    "nom": "la Ville Morin",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.29168,
+    "lon": -1.99741,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la ville morin » (1713 et 1716)."
+  },
+  "ville-oger": {
+    "nom": "la Ville Oger",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.28626,
+    "lon": -1.99123,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la ville oger » (1713)."
+  },
+  "ville-olivoux": {
+    "nom": "la Ville Olivoux",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.27393,
+    "lon": -1.9856,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la ville olivou » (1711)."
+  },
+  "ville-renault": {
+    "nom": "la Ville Renault",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.2823,
+    "lon": -1.97292,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la ville renaut » (1713), « la ville renaud » (1716) et « la villerenaut » (1741)."
+  },
+  "ville-es-chartier": {
+    "nom": "la Ville ès Chartier",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.28889,
+    "lon": -1.99992,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la ville es chartiers » (1713)."
+  },
+  "ville-es-sage": {
+    "nom": "la Ville ès Sage",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.27879,
+    "lon": -1.99853,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la ville es sages » (1711, 1713 et 1716) et « la ville es saige » (1741)."
+  },
+  "breil-josselin": {
+    "nom": "le Breil Josselin",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.27536,
+    "lon": -1.98603,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « le breil joselin » (1713) et « le breil josselin » (1716)."
+  },
+  "noyer": {
+    "nom": "le Noyer",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.29656,
+    "lon": -1.98887,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « la métairie du noïer » (1711)."
+  },
+  "placis-boulay": {
+    "nom": "le Placis Boulay",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.28966,
+    "lon": -1.96705,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « le bas placy boulard » (1713, lecture incertaine) et « le bas placy boulard » (1714)."
+  },
+  "tregou": {
+    "nom": "le Trégou",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.29325,
+    "lon": -1.9677,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « le tregou villeneufve » (1714, lecture incertaine) et « tregou » (1716, lecture incertaine). C'est sans doute ce lieu, d'après le nom."
+  },
+  "champs": {
+    "nom": "les Champs",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.28743,
+    "lon": -1.99277,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « les champs » (1716) et « la métairie des champs » (1741)."
+  },
+  "guimbrieres": {
+    "nom": "les Guimbrières",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.28936,
+    "lon": -1.97607,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « les guimbergeres » (1716, lecture incertaine). C'est sans doute ce lieu, d'après le nom."
+  },
+  "naudieres": {
+    "nom": "les Naudières",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.30261,
+    "lon": -1.97899,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « les nauduere » (1716, lecture incertaine) et « les naudieres » (1741). C'est sans doute ce lieu, d'après le nom."
+  },
+  "ouchaux": {
+    "nom": "les Ouchaux",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.26973,
+    "lon": -2.01324,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « les ouchaux » (1741)."
+  },
+  "vaux": {
+    "nom": "les Vaux",
+    "commune": "Saint-Pern",
+    "genre": "hameau",
+    "lat": 48.28146,
+    "lon": -1.97094,
+    "familles": ["henry"],
+    "texte": "Les registres écrivent « lieu des vaux » (1716) et « lieu des veaux » (1716)."
+  },
+  "breil-irodouer": {
+    "nom": "le Breil",
+    "commune": "Irodouër",
+    "genre": "hameau",
+    "lat": 48.23841,
+    "lon": -1.92464,
+    "familles": ["gerard"],
+    "texte": "L'acte de sépulture de [[personne:benoit-mauny-1609|Benoît Mauny]], en 1644, écrit « du Breil » (lecture incertaine). C'est sans doute ce lieu, d'après le nom."
+  },
+  "ville-au-senechal": {
+    "nom": "la Ville au Sénéchal",
+    "commune": "Irodouër",
+    "genre": "hameau",
+    "lat": 48.25754,
+    "lon": -1.94425,
+    "familles": ["gerard"],
+    "texte": "Les registres écrivent « la Ville au Seneschal » (1643)."
+  },
+  "chasse": {
+    "nom": "la Chasse",
+    "commune": "Irodouër",
+    "genre": "hameau",
+    "lat": 48.25885,
+    "lon": -1.92336,
+    "familles": ["gerard"],
+    "texte": "Les registres écrivent « village de la Chasse » (1634)."
+  },
+  "laubriotiere": {
+    "nom": "Laubriotière",
+    "commune": "Irodouër",
+    "genre": "hameau",
+    "lat": 48.2334,
+    "lon": -1.97368,
+    "familles": ["gerard"],
+    "texte": "On se marie dans sa chapelle en 1644. Les registres écrivent « Lambriottiere » (1644) et « Laubriottiere » (1683)."
+  },
+  "clachet": {
+    "nom": "le Clachet",
+    "commune": "Irodouër",
+    "genre": "hameau",
+    "lat": 48.23517,
+    "lon": -1.96059,
+    "familles": ["gerard"],
+    "texte": "[[personne:jean-mauny-1645|Jean Mauny]] habite ici à son mariage, le 1er février 1670. L'acte écrit « village du Clachet » (lecture probable). C'est sans doute ce lieu, d'après le nom."
+  },
+  "bois-beau": {
+    "nom": "le Bois Beau",
+    "commune": "Irodouër",
+    "genre": "hameau",
+    "lat": 48.24744,
+    "lon": -1.93948,
+    "familles": ["gerard"],
+    "texte": "[[personne:peronnelle-piron-1641|Perrine Piron]] habite ici à son mariage avec [[personne:jean-mauny-1645|Jean Mauny]], le 1er février 1670. L'acte écrit « au Bois Beau »."
+  },
+  "quengo": {
+    "nom": "le Quengo",
+    "commune": "Irodouër",
+    "genre": "hameau",
+    "lat": 48.2423,
+    "lon": -1.93508,
+    "familles": ["gerard"],
+    "texte": "Un mariage noble se célèbre dans sa chapelle le 17 janvier 1683. L'acte écrit « chappelle du Quengo »."
+  },
+  "haye": {
+    "nom": "la Haye",
+    "commune": "Irodouër",
+    "genre": "hameau",
+    "lat": 48.25247,
+    "lon": -1.97177,
+    "familles": ["gerard"],
+    "texte": "Les registres écrivent « village de la Haye » (1683)."
+  },
+  "chapelles": {
+    "nom": "les Chapelles",
+    "commune": "Irodouër",
+    "genre": "hameau",
+    "lat": 48.23521,
+    "lon": -1.9402,
+    "familles": ["gerard"],
+    "texte": "Les registres écrivent « aux haultes Chappelles » (1683). C'est sans doute ce lieu, d'après le nom."
   }
 }
