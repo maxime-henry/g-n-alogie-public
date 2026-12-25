@@ -10,6 +10,7 @@
     "eugenie-marie-dubois-1885": "Mariage Dubois et Rolland, Plouasne, 1796 : acte à lire."
   },
   "recits": [
-    { "id": "aubriais", "recit": "recits/aubriais.json" }
+    { "id": "aubriais", "recit": "recits/aubriais.json" },
+    { "id": "landujan", "recit": "recits/landujan.json" }
   ]
 }

@@ -1,0 +1,264 @@
+{
+  "titre": "Landujan",
+  "court": "Landujan",
+  "chapeau": "Une paroisse de Haute-Bretagne, de 1181 à aujourd'hui : son nom, ses nobles, son église, ses plaintes et ses morts.",
+  "chapitres": [
+    {
+      "titre": "Le nom",
+      "date": "1181-1516",
+      "blocs": [
+        {
+          "type": "carte",
+          "image": { "fichier": "cartes/landujan-commune/cassini.webp", "largeur": 1538, "hauteur": 1478 },
+          "ouest": -2.045,
+          "est": -1.945,
+          "nord": 48.284,
+          "sud": 48.22,
+          "points": [
+            { "lieu": "landujan", "nom": "Le bourg", "cote": "droite" },
+            { "lieu": "gaufetiere", "nom": "La Gaufetière", "cote": "gauche" },
+            { "lieu": "leauville", "nom": "Léauville", "cote": "droite" },
+            { "lieu": "moulin-tizon", "nom": "Moulin-Tizon", "cote": "gauche" },
+            { "lieu": "aubriais", "nom": "L'Aubriais", "cote": "droite" }
+          ],
+          "legende": "Landujan et ses hameaux sur la carte de Cassini, XVIIIe siècle. Touchez un lieu. Carte : BnF, IGN."
+        },
+        {
+          "type": "texte",
+          "texte": "En 1181, le pape Luce III confirme au chapitre de Saint-Malo la possession de la paroisse. C'est la plus ancienne mention retrouvée ici. On écrit Landugen en 1427, Landugean en 1513, Landujan en 1516."
+        },
+        {
+          "type": "texte",
+          "texte": "« Lan » est un mot breton, fréquent dans les noms de paroisses. Il désigne un lieu consacré. La suite serait le nom d'un abbé breton, saint Tugen, ou Tujan. L'église, elle, honore saint Tudin, compagnon de saint Corentin. Les deux noms se ressemblent, et les sources ne disent pas s'il s'agit du même saint."
+        },
+        {
+          "type": "texte",
+          "texte": "La paroisse aurait été détachée de celle de Médréac. Ses premiers seigneurs connus sont ceux de Vitré, puis les Laval à partir de 1229."
+        }
+      ]
+    },
+    {
+      "titre": "Les nobles en armes",
+      "date": "1427-1513",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Au XVe siècle, le duc de Bretagne fait plusieurs fois compter ses nobles. Landujan en a beaucoup pour une paroisse de cette taille : quinze noms en 1440. Presque chacun est nommé avec sa terre."
+        },
+        {
+          "type": "liste",
+          "points": [
+            {
+              "titre": "Guillaume Tirecoq, 200 livres de revenu",
+              "texte": "Le plus riche en 1480. Il se présente en homme d'armes, l'équipement le plus complet."
+            },
+            {
+              "titre": "Jean Le Gac, de Pontelain, 140 livres",
+              "texte": "Il vient en archer, avec une brigandine : une veste doublée de plaques de fer."
+            },
+            {
+              "titre": "Jean Harel, 50 livres",
+              "texte": "Il arrive vêtu d'une robe, sans armes notées. Sa famille tient [[lieu:plessis|le Plessis-Coudray]]."
+            },
+            {
+              "titre": "Pierre Blanchet, 25 livres",
+              "texte": "Il a une brigandine et une jusarme, une lame au bout d'un long manche. En 1440, un Pierre Blanchet est dit « de Laubriaye », sans doute [[lieu:aubriais|l'Aubriais]]."
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "texte": "Des Blanchet figurent aussi dans l'arbre, à Médréac, au XVIIe siècle. Aucun acte ne les relie à ceux-là."
+        }
+      ]
+    },
+    {
+      "titre": "Les registres du curé",
+      "date": "1754-1788",
+      "blocs": [
+        {
+          "type": "extrait",
+          "document": "1757",
+          "cadre": [25, 8, 940, 122],
+          "legende": "3 juin 1757 : Julienne, fille de Jean Héry, naît à la Gaufetière"
+        },
+        {
+          "type": "texte",
+          "texte": "En juillet 1754, [[personne:perrine-le-sage-1716|Perrine Le Sage]], femme de [[personne:jean-hery-1721|Jean Héry]], est marraine à Landujan. C'est la plus ancienne trace connue des Henry dans la paroisse. En 1757, ils sont à [[lieu:gaufetiere|la Gaufetière]]. Ils y restent plus de cinquante ans."
+        },
+        {
+          "type": "texte",
+          "texte": "Les registres montrent aussi les autres : un marié sourd que ses frères veulent empêcher de se marier, en 1772. Une foule venue pour la grand-messe, qui sert de témoin à un enterrement, en 1777. Sept noces en trois jours, en janvier 1788. [[personne:marie-henry-1761|Marie Henry]] passe la dernière. La page « Curiosités » montre plusieurs de ces actes."
+        }
+      ]
+    },
+    {
+      "titre": "Dix-huit plaintes",
+      "date": "5 avril 1789",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Le dimanche 5 avril 1789, à deux heures de l'après-midi, les hommes de la paroisse se réunissent dans la sacristie. Vingt-deux sont nommés. Jean Perrouaut de la Morinière préside. Ils écrivent au roi, en dix-huit articles. La paroisse a alors près de 1 200 habitants."
+        },
+        {
+          "type": "piece",
+          "titre": "Le cahier de Landujan",
+          "nature": "epoque",
+          "date": "5 avril 1789, extraits",
+          "textes": [
+            "Tous les impôts : « répartis également entre les trois ordres ».",
+            "« Que toutes les fuies et colombiers soient supprimés ». Une fuie est un petit pigeonnier : les pigeons du seigneur mangent les grains.",
+            "« Que les corvées en nature soient supprimées ».",
+            "« Qu'il soit permis d'aller au moulin où l'on voudra »."
+          ],
+          "source": "Cahier de doléances de Landujan, d'après l'édition reprise par infobretagne.com. L'original n'a pas été relu",
+          "lien": "https://www.infobretagne.com/landujan-cahier-doleances.htm"
+        },
+        {
+          "type": "texte",
+          "texte": "Ils demandent aussi que la province achète ses miliciens, au lieu de les tirer au sort. Au tirage de 1781, sur 99 jeunes hommes, 87 avaient été exemptés ou réformés."
+        },
+        {
+          "type": "texte",
+          "texte": "Les deux députés choisis s'appellent tous deux Jean Gernigon, l'un de la Ville-Guérin, l'autre de Léauville. Un Mathurin Gernigon et un Tostivint sont là aussi. Ces noms sont dans l'arbre, mais le lien avec ces hommes-là n'est pas établi. Aucun Henry n'est cité."
+        }
+      ]
+    },
+    {
+      "titre": "Le matin du 14 juillet",
+      "date": "1794",
+      "blocs": [
+        {
+          "type": "vue-du-ciel",
+          "lieu": "moulin-tizon",
+          "legende": "Le Moulin-Tizon, entre 1950 et 1965, et aujourd'hui."
+        },
+        {
+          "type": "texte",
+          "texte": "L'abbé Jean-Baptiste Tostivint est né à [[lieu:camas|la Camas]] en 1754. Il a refusé le serment demandé aux prêtres et se cache autour de sa paroisse natale. Le 14 juillet 1794, à l'aube, des soldats venus de Montauban le prennent au [[lieu:moulin-tizon|Moulin-Tizon]], chez les Bédée."
+        },
+        {
+          "type": "texte",
+          "texte": "La municipalité signe une pétition dans l'affaire, le maire Perrouault en tête. Le 26 juillet, l'abbé et ses hôtes sont guillotinés à Rennes. Robespierre tombe le lendemain. Le récit « L'abbé Tostivint » raconte toute l'histoire, avec les pièces du procès."
+        }
+      ]
+    },
+    {
+      "titre": "L'automne 1816",
+      "date": "Octobre et novembre 1816",
+      "blocs": [
+        {
+          "type": "extrait",
+          "document": "1816t",
+          "cadre": [45, 560, 370, 100],
+          "legende": "La table des morts de 1816 : « hanry anne », « hanry Marie »"
+        },
+        {
+          "type": "texte",
+          "texte": "Le registre compte 101 morts en 1816, pour environ 1 200 habitants : un sur douze. Près de 90 meurent en octobre et novembre. L'année suivante, il y en a 13."
+        },
+        {
+          "type": "texte",
+          "texte": "Au [[lieu:placis-guillouet|Placis-Guillouet]], Pierre Texier et Rose Rioche perdent trois enfants en un mois. [[personne:anne-henry-1768|Anne]] et [[personne:marie-henry-1761|Marie Henry]], deux demi-sœurs, meurent à trois semaines d'écart. La cause n'est pas écrite. Une épidémie est l'explication la plus probable."
+        }
+      ]
+    },
+    {
+      "titre": "Deux châteaux",
+      "date": "XVIIe-XXe siècle",
+      "blocs": [
+        { "type": "image", "document": "cp-leauville", "legende": "Léauville, début du XXe siècle" },
+        {
+          "type": "texte",
+          "texte": "[[lieu:leauville|Léauville]] date du XVIIe siècle. Il a des douves et une chapelle dédiée à saint Yves. La terre a appartenu aux Pontelain, aux Ferron, puis aux Guéhéneuc."
+        },
+        { "type": "image", "document": "cp-plessix", "legende": "Le Plessis-Coudray, début du XXe siècle" },
+        {
+          "type": "texte",
+          "texte": "[[lieu:plessis|Le Plessis-Coudray]], tenu par les Harel au XVe siècle, a été rebâti au XIXe. Les Henry de la Gaufetière vivaient à 200 mètres."
+        }
+      ]
+    },
+    {
+      "titre": "Une église en deux morceaux",
+      "date": "1892-1913",
+      "blocs": [
+        { "type": "image", "document": "cp-landujan", "legende": "L'église de Landujan, début du XXe siècle" },
+        {
+          "type": "texte",
+          "texte": "L'église du XVIe ou du XVIIe siècle avait la forme d'une croix. En 1892, on lui donne un porche, un clocher de granite et de schiste, et le début d'une nef plus large. La suite n'a pas été bâtie. L'architecte serait Arthur Regnault, d'après le style : aucun papier ne le nomme."
+        },
+        {
+          "type": "texte",
+          "texte": "Une porte de la fin du XVe siècle, plus vieille que le reste, a été remontée dans l'édifice. On y garde un morceau de crâne attribué à saint Tudin. Derrière l'église, sa fontaine date de 1913."
+        },
+        { "type": "image", "document": "cp-landujan40", "legende": "La même église, dans les années 1940" }
+      ]
+    },
+    {
+      "titre": "Mille habitants, puis six cents",
+      "date": "1793-2022",
+      "blocs": [
+        {
+          "type": "liste",
+          "points": [
+            { "titre": "1886 : 1 123 habitants", "texte": "Le plus haut depuis les années 1830." },
+            {
+              "titre": "1911 : 1 036",
+              "texte": "[[personne:francois-henry-1908|François Henry]] a trois ans. Il vit à [[lieu:ville-thebault|la Ville Thébault]]."
+            },
+            {
+              "titre": "1921 : 922",
+              "texte": "114 de moins en dix ans, guerre comprise. [[personne:francois-lesvier-1871|François Lesvier]], mobilisé à 43 ans, en est revenu."
+            },
+            {
+              "titre": "1982 : 589",
+              "texte": "Le plus bas. La commune a perdu près de la moitié de ses habitants en un siècle."
+            },
+            { "titre": "2022 : 930", "texte": "Elle en a regagné plus de trois cents." }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Ce qui manque",
+      "blocs": [
+        {
+          "type": "encadre",
+          "titre": "À chercher",
+          "textes": [
+            "La cause des morts de 1816 : les rapports des médecins au préfet, à Rennes.",
+            "Le texte de la pétition de 1794.",
+            "Les noms du monument aux morts, l'histoire de l'école et la vie du bourg pendant l'Occupation."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "D'où ça vient",
+      "blocs": [
+        {
+          "type": "sources",
+          "groupes": [
+            {
+              "titre": "Lus dans l'original",
+              "textes": [
+                "Registres de Landujan, 1754 à 1816, Archives départementales d'Ille-et-Vilaine, 10 NUM 35143. Chaque extrait ouvre l'acte et sa cote.",
+                "Cartes postales : même dépôt, 6 Fi Landujan/2, 3, 5 et 10."
+              ]
+            },
+            {
+              "titre": "Lus chez d'autres",
+              "textes": [
+                "Nom, seigneurs, listes de nobles de 1427 à 1513, relique : notice sur Landujan, infobretagne.com, qui reprend Des Salles et les pouillés de Saint-Malo et de Rennes.",
+                "Cahier de 1789 et milice de 1781 : infobretagne.com.",
+                "Église : Isabelle Barbedor et Véronique Orain, Inventaire du patrimoine de Bretagne, dossier IA00130904, 1994.",
+                "Population : recensements repris par Geneawiki ; 2022, Insee, repris par Wikipédia. Fontaine : Wikipédia et infobretagne.com."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
