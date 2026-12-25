@@ -801,5 +801,50 @@
     "lon": -1.96717,
     "familles": ["gerard"],
     "texte": "[[personne:jean-mauny-1645|Jean Mauny]] vit sans doute ici à sa mort, le 27 mars 1683. L'acte de sépulture écrit « Lesnaudiere ». La carte de Cassini écrit « les Naudières », comme le cadastre d'aujourd'hui. En 1670, il habitait [[lieu:clachet|au Clachet]], à 500 mètres environ."
+  },
+  "medreac": {
+    "nom": "Médréac",
+    "commune": "Médréac",
+    "genre": "bourg",
+    "lat": 48.2679,
+    "lon": -2.067,
+    "familles": ["henry", "gerard"],
+    "texte": "[[personne:adrienne-journeaux-1876|Adrienne Journeaux]] y naît en 1876, et [[personne:rene-tostivint-1745|René Tostivint]] en 1745."
+  },
+  "bedee": {
+    "nom": "Bédée",
+    "commune": "Bédée",
+    "genre": "bourg",
+    "lat": 48.1798,
+    "lon": -1.9435,
+    "familles": ["henry", "gerard"],
+    "texte": "[[personne:jean-chesnel-1726|Jean Chesnel]] y naît en 1726, et [[personne:anne-mahe-1732|Anne Mahe]] en 1732."
+  },
+  "cardroc": {
+    "nom": "Cardroc",
+    "commune": "Cardroc",
+    "genre": "bourg",
+    "lat": 48.2851,
+    "lon": -1.889,
+    "familles": ["henry"],
+    "texte": "[[personne:julienne-dinge-1759|Julienne Dingé]] y naît en 1759. Son père, [[personne:pierre-dinge-1729|Pierre]], y meurt en 1788."
+  },
+  "longaulnay": {
+    "nom": "Longaulnay",
+    "commune": "Longaulnay",
+    "genre": "bourg",
+    "lat": 48.3097,
+    "lon": -1.9388,
+    "familles": ["gerard"],
+    "texte": "[[personne:julien-commereuc-1797|Julien Commereuc]] y naît en 1797 et y meurt en 1846."
+  },
+  "la-baussaine": {
+    "nom": "La Baussaine",
+    "commune": "La Baussaine",
+    "genre": "bourg",
+    "lat": 48.3132,
+    "lon": -1.8982,
+    "familles": ["henry"],
+    "texte": "[[personne:vincente-josse-1701|Vincente Josse]] y naît en 1701. Son père, [[personne:jean-josse-d1736|Jean Josse]], y meurt en 1736."
   }
 }

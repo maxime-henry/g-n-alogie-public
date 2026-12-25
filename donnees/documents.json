@@ -2464,6 +2464,456 @@
     }
   },
   {
+    "id": "cp-landujan-maroc",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "Le château du Maroc, à Landujan",
+    "lieu": "landujan",
+    "image": { "fichier": "cartes-postales/landujan-maroc.webp", "largeur": 1150, "hauteur": 725 },
+    "vignette": "vignettes/cp-landujan-maroc.webp",
+    "note": "Un nom inattendu pour un château de Landujan.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Landujan/8. J. Sorel, éditeur, Rennes, n° 7",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Landujan/8"
+    }
+  },
+  {
+    "id": "cp-landujan-leauville-chapelle",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "Léauville et sa chapelle",
+    "lieu": "leauville",
+    "image": { "fichier": "cartes-postales/landujan-leauville-chapelle.webp", "largeur": 1150, "hauteur": 729 },
+    "vignette": "vignettes/cp-landujan-leauville-chapelle.webp",
+    "note": "Le château sous un autre angle, avec sa chapelle à droite.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Landujan/7. A. Lamiré, éditeur, Rennes, n° 2921",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Landujan/7"
+    }
+  },
+  {
+    "id": "cp-irodouer-interieur",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "L’église d’Irodouër, à l’intérieur",
+    "lieu": "irodouer",
+    "image": { "fichier": "cartes-postales/irodouer-interieur.webp", "largeur": 1150, "hauteur": 749 },
+    "vignette": "vignettes/cp-irodouer-interieur.webp",
+    "note": "Une main a noté au dos : « Église actuelle date de 1827 ». Les mariages plus anciens de la famille se sont donc faits dans l'église d'avant.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Irodouër/3. Éditeur non indiqué",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Irodouër/3"
+    }
+  },
+  {
+    "id": "cp-irodouer-quengo",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "Le château du Quengo",
+    "lieu": "quengo",
+    "image": { "fichier": "cartes-postales/irodouer-quengo.webp", "largeur": 1150, "hauteur": 742 },
+    "vignette": "vignettes/cp-irodouer-quengo.webp",
+    "note": "À Irodouër. Sa chapelle est citée dans un acte de mariage de 1683.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Irodouër/8. A. Lamiré, éditeur, Rennes, n° 866",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Irodouër/8"
+    }
+  },
+  {
+    "id": "cp-irodouer-ville-au-senechal",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "La Ville-au-Sénéchal, côté étang",
+    "lieu": "ville-au-senechal",
+    "image": { "fichier": "cartes-postales/irodouer-ville-au-senechal.webp", "largeur": 1150, "hauteur": 740 },
+    "vignette": "vignettes/cp-irodouer-ville-au-senechal.webp",
+    "note": "Un château d'Irodouër, et son reflet.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Irodouër/14. A. Lamiré, éditeur, Rennes, n° 2920",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Irodouër/14"
+    }
+  },
+  {
+    "id": "cp-saint-pern-interieur",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "L’église de Saint-Pern, à l’intérieur",
+    "lieu": "saint-pern",
+    "image": { "fichier": "cartes-postales/saint-pern-interieur.webp", "largeur": 1150, "hauteur": 771 },
+    "vignette": "vignettes/cp-saint-pern-interieur.webp",
+    "note": "Une femme est assise, seule, dans les bancs de gauche.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Saint-Pern/2. E. Mary-Rousselière, éditeur, Rennes, n° 4002",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Saint-Pern/2"
+    }
+  },
+  {
+    "id": "cp-saint-pern-tour-saint-joseph",
+    "genre": "carte-postale",
+    "annee": 1915,
+    "date": "carte écrite en février 1915",
+    "titre": "La Tour Saint-Joseph",
+    "lieu": "tour",
+    "image": { "fichier": "cartes-postales/saint-pern-tour-saint-joseph.webp", "largeur": 1150, "hauteur": 741 },
+    "vignette": "vignettes/cp-saint-pern-tour-saint-joseph.webp",
+    "note": "La maison des Petites Sœurs des Pauvres, à Saint-Pern. Au dos, l'expéditeur écrit de l'hôpital 43 : « Certe on ne croyait pas à une si longue guerre. »",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Saint-Pern/10. J. Sorel, éditeur, Rennes, n° 4",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Saint-Pern/10"
+    }
+  },
+  {
+    "id": "cp-saint-pern-vue-de-becherel",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "Saint-Pern, vu des rochers de Bécherel",
+    "lieu": "saint-pern",
+    "image": { "fichier": "cartes-postales/saint-pern-vue-de-becherel.webp", "largeur": 1150, "hauteur": 758 },
+    "vignette": "vignettes/cp-saint-pern-vue-de-becherel.webp",
+    "note": "D'après la légende, on voit d'ici Saint-Pern, la Tour Saint-Joseph et Plouasne : le pays des Henry d'un seul regard.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Saint-Pern/16. Éditeur non indiqué",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Saint-Pern/16"
+    }
+  },
+  {
+    "id": "cp-medreac-ancienne-eglise",
+    "genre": "carte-postale",
+    "annee": 1908,
+    "date": "avant 1911",
+    "titre": "L’ancienne église de Médréac",
+    "lieu": "medreac",
+    "personnes": ["adrienne-journeaux-1876"],
+    "image": { "fichier": "cartes-postales/medreac-ancienne-eglise.webp", "largeur": 1150, "hauteur": 744 },
+    "vignette": "vignettes/cp-medreac-ancienne-eglise.webp",
+    "note": "Elle a disparu. D'après une note sur une autre carte des Archives (6 Fi Médréac/1), la première pierre de la nouvelle est posée le 26 octobre 1911.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Médréac/2. E. Mary-Rousselière, éditeur, Rennes, n° 2703",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Médréac/2"
+    }
+  },
+  {
+    "id": "cp-medreac-vue-generale",
+    "genre": "carte-postale",
+    "annee": 1908,
+    "date": "avant 1911",
+    "titre": "Médréac, vu de la gare",
+    "lieu": "medreac",
+    "personnes": ["adrienne-journeaux-1876"],
+    "image": { "fichier": "cartes-postales/medreac-vue-generale.webp", "largeur": 1150, "hauteur": 753 },
+    "vignette": "vignettes/cp-medreac-vue-generale.webp",
+    "note": "Le bourg, avec le clocher de l'ancienne église.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Médréac/11. E. Mary-Rousselière, éditeur, Rennes, n° 2702",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Médréac/11"
+    }
+  },
+  {
+    "id": "cp-medreac-neal",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "L’étang de Néal et la route de Plouasne",
+    "lieu": "medreac",
+    "image": { "fichier": "cartes-postales/medreac-neal.webp", "largeur": 1150, "hauteur": 744 },
+    "vignette": "vignettes/cp-medreac-neal.webp",
+    "note": "À Médréac. La route passe sur la digue.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Médréac/15. E. Mary-Rousselière, éditeur, Rennes, n° 2922",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Médréac/15"
+    }
+  },
+  {
+    "id": "cp-medreac-roche-carree",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "Le menhir de la Roche Carrée",
+    "lieu": "medreac",
+    "image": { "fichier": "cartes-postales/medreac-roche-carree.webp", "largeur": 839, "hauteur": 1304 },
+    "vignette": "vignettes/cp-medreac-roche-carree.webp",
+    "note": "À Médréac. La carte donne ses mesures : 5 mètres de haut, 1,80 mètre de large au pied.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Médréac/7. Éditeur non lu, n° 3236",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Médréac/7"
+    }
+  },
+  {
+    "id": "cp-becherel-eglise",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "L’église de Bécherel",
+    "lieu": "becherel",
+    "image": { "fichier": "cartes-postales/becherel-eglise.webp", "largeur": 862, "hauteur": 1304 },
+    "vignette": "vignettes/cp-becherel-eglise.webp",
+    "note": "Le clocher coiffé d'un dôme. D'autres cartes le montrent avec une flèche de pierre.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Bécherel/1. Éditeur non indiqué",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Bécherel/1"
+    }
+  },
+  {
+    "id": "cp-becherel-vue-generale",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "Bécherel sur sa colline",
+    "lieu": "becherel",
+    "image": { "fichier": "cartes-postales/becherel-vue-generale.webp", "largeur": 1150, "hauteur": 736 },
+    "vignette": "vignettes/cp-becherel-vue-generale.webp",
+    "note": "Au premier plan, quatre personnes dans un champ.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Bécherel/5. Éditeur non indiqué, n° 2648",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Bécherel/5"
+    }
+  },
+  {
+    "id": "cp-becherel-lavoir",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "Bécherel, vue prise du lavoir",
+    "lieu": "becherel",
+    "image": { "fichier": "cartes-postales/becherel-lavoir.webp", "largeur": 1150, "hauteur": 747 },
+    "vignette": "vignettes/cp-becherel-lavoir.webp",
+    "note": "En haut, la Communauté. À droite, la flèche de l'église.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Bécherel/11. E. Mary-Rousselière, éditeur, Rennes, n° 2975",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Bécherel/11"
+    }
+  },
+  {
+    "id": "cp-becherel-mace",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "Macé, mécanicien à Bécherel",
+    "lieu": "becherel",
+    "image": { "fichier": "cartes-postales/becherel-mace.webp", "largeur": 1150, "hauteur": 735 },
+    "vignette": "vignettes/cp-becherel-mace.webp",
+    "note": "Écrémeuses, barattes, bicyclettes, machines à coudre : ce qu'une ferme des environs venait acheter au bourg.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Bécherel/14. Éditeur non indiqué",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Bécherel/14"
+    }
+  },
+  {
+    "id": "cp-miniac-place",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "Miniac-sous-Bécherel, l’église et la mairie",
+    "lieu": "miniac",
+    "personnes": ["francois-marie-henry-1863"],
+    "image": { "fichier": "cartes-postales/miniac-place.webp", "largeur": 1150, "hauteur": 754 },
+    "vignette": "vignettes/cp-miniac-place.webp",
+    "note": "Le village où François Marie Henry est cultivateur à la fin du XIXe siècle.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Miniac-sous-Bécherel/5. E. Mary-Rousselière, éditeur, Rennes, n° 2678",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Miniac-sous-Bécherel/5"
+    }
+  },
+  {
+    "id": "cp-miniac-eglise",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "L’église de Miniac et son cimetière",
+    "lieu": "miniac",
+    "personnes": ["marie-julienne-rosty-1795"],
+    "image": { "fichier": "cartes-postales/miniac-eglise.webp", "largeur": 1150, "hauteur": 751 },
+    "vignette": "vignettes/cp-miniac-eglise.webp",
+    "note": "Marie Julienne Rosty naît dans cette commune en 1795.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Miniac-sous-Bécherel/2. E. Mary-Rousselière, éditeur, Rennes, n° 2677",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Miniac-sous-Bécherel/2"
+    }
+  },
+  {
+    "id": "cp-cardroc-route",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "Cardroc, route de Bécherel",
+    "lieu": "cardroc",
+    "image": { "fichier": "cartes-postales/cardroc-route.webp", "largeur": 1150, "hauteur": 744 },
+    "vignette": "vignettes/cp-cardroc-route.webp",
+    "note": "Une carriole bâchée, des enfants, et l'église au bout de la route.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Cardroc/3. E. Mary-Rousselière, éditeur, Rennes, n° 88",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Cardroc/3"
+    }
+  },
+  {
+    "id": "cp-longaulnay-eglise",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "L’église de Longaulnay",
+    "lieu": "longaulnay",
+    "image": { "fichier": "cartes-postales/longaulnay-eglise.webp", "largeur": 1150, "hauteur": 756 },
+    "vignette": "vignettes/cp-longaulnay-eglise.webp",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Longaulnay/1. E. Mary-Rousselière, éditeur, Rennes, n° 2660",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Longaulnay/1"
+    }
+  },
+  {
+    "id": "cp-la-baussaine-eglise",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "L’église de La Baussaine",
+    "lieu": "la-baussaine",
+    "image": { "fichier": "cartes-postales/la-baussaine-eglise.webp", "largeur": 1150, "hauteur": 747 },
+    "vignette": "vignettes/cp-la-baussaine-eglise.webp",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi La Baussaine/2. E. Mary-Rousselière, éditeur, Rennes",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi La Baussaine/2"
+    }
+  },
+  {
+    "id": "cp-chapelle-du-lou-plessis-botherel",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "Le château du Plessis-Botherel",
+    "lieu": "chapelle-du-lou",
+    "image": { "fichier": "cartes-postales/chapelle-du-lou-plessis-botherel.webp", "largeur": 1150, "hauteur": 742 },
+    "vignette": "vignettes/cp-chapelle-du-lou-plessis-botherel.webp",
+    "note": "À La Chapelle-du-Lou.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi La Chapelle-du-Lou/1. E. Mary-Rousselière, éditeur, Rennes, n° 911",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi La Chapelle-du-Lou/1"
+    }
+  },
+  {
+    "id": "cp-bedee-eglise",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "L’église de Bédée et la place",
+    "lieu": "bedee",
+    "image": { "fichier": "cartes-postales/bedee-eglise.webp", "largeur": 1150, "hauteur": 756 },
+    "vignette": "vignettes/cp-bedee-eglise.webp",
+    "note": "Une main a noté sur la carte : « Consacrée le 21 mai 1888 ». Les ancêtres de Bédée ont connu celle d'avant.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Bédée/2. E. Mary-Rousselière, éditeur, Rennes, n° 2363",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Bédée/2"
+    }
+  },
+  {
+    "id": "cp-bedee-saint-urbain",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "Une foule à la chapelle Saint-Urbain",
+    "lieu": "bedee",
+    "image": { "fichier": "cartes-postales/bedee-saint-urbain.webp", "largeur": 1150, "hauteur": 759 },
+    "vignette": "vignettes/cp-bedee-saint-urbain.webp",
+    "note": "À Bédée. Une autre carte l'appelle « chapelle du pèlerinage ».",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Bédée/6. A. Dechelette, éditeur, Rennes",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Bédée/6"
+    }
+  },
+  {
+    "id": "cp-bedee-blavon",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "Le vieux manoir de Blavon",
+    "lieu": "bedee",
+    "image": { "fichier": "cartes-postales/bedee-blavon.webp", "largeur": 1150, "hauteur": 744 },
+    "vignette": "vignettes/cp-bedee-blavon.webp",
+    "note": "À Bédée. La carte le date du XVIe siècle.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Bédée/8. J. Sorel, éditeur, Rennes, n° 6",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Bédée/8"
+    }
+  },
+  {
+    "id": "cp-montauban-place",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "Montauban, la place de l’église",
+    "lieu": "montauban",
+    "image": { "fichier": "cartes-postales/montauban-place.webp", "largeur": 1150, "hauteur": 741 },
+    "vignette": "vignettes/cp-montauban-place.webp",
+    "note": "Des enfants regardent le photographe. Au fond, l'hôtel de la Grande Maison.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Montauban-de-Bretagne/21. E. Mary-Rousselière, éditeur, Rennes, n° 3178",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Montauban-de-Bretagne/21"
+    }
+  },
+  {
+    "id": "cp-montauban-marche",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "Montauban, la place du marché",
+    "lieu": "montauban",
+    "image": { "fichier": "cartes-postales/montauban-marche.webp", "largeur": 1150, "hauteur": 747 },
+    "vignette": "vignettes/cp-montauban-marche.webp",
+    "note": "Quatre enfants posent devant une maison que la carte, annotée à la main, date de 1610.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Montauban-de-Bretagne/33. Éditeur non indiqué, n° 7",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Montauban-de-Bretagne/33"
+    }
+  },
+  {
+    "id": "cp-montfort-prison",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "début du XXe siècle",
+    "titre": "La prison de Montfort",
+    "lieu": "montfort",
+    "image": { "fichier": "cartes-postales/montfort-prison.webp", "largeur": 838, "hauteur": 1304 },
+    "vignette": "vignettes/cp-montfort-prison.webp",
+    "note": "La vieille tour servait de prison. L'abbé Tostivint passe par Montfort le 15 juillet 1794, mais rien ne dit qu'il y a été enfermé.",
+    "source": {
+      "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Montfort-sur-Meu/35. Éditeur non lu, n° 201",
+      "depot": "Archives départementales d'Ille-et-Vilaine",
+      "cote": "6 Fi Montfort-sur-Meu/35"
+    }
+  },
+  {
     "id": "ciel-aubriais",
     "genre": "vue-du-ciel",
     "annee": 1955,

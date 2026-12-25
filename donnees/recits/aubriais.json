@@ -53,6 +53,11 @@
         {
           "type": "texte",
           "texte": "En 1876, Marie est veuve. Son frère Louis Geffrouais, venu de Médréac, tient la ferme avec sa femme, Julienne Delaunay. En 1896, Julienne est veuve à son tour. Son fils Joseph lui succède, puis sa petite-fille Marie Louise avec son mari, Joseph Tostivint. Trois générations, de 1876 à 1931 au moins."
+        },
+        {
+          "type": "image",
+          "document": "cp-medreac-ancienne-eglise",
+          "legende": "L'ancienne église de Médréac, la commune d'où viennent les Geffrouais, avant 1911"
         }
       ]
     },

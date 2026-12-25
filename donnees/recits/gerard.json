@@ -122,6 +122,11 @@
           "type": "texte",
           "texte": "À l'aube, les chiens aboient. Les soldats de [[lieu:montauban|Montauban]] entourent le manoir. Alexis de Bédée saute par une fenêtre, en chemise. L'abbé court se cacher dans un carré de choux, où un soldat le trouve."
         },
+        {
+          "type": "image",
+          "document": "cp-montauban-marche",
+          "legende": "La place du marché de Montauban, au début du XXe siècle"
+        },
         { "type": "vue-du-ciel", "lieu": "moulin-tizon", "legende": "Le lieu-dit Tizon, à Landujan." },
         {
           "type": "piece",
@@ -143,6 +148,11 @@
         {
           "type": "texte",
           "texte": "On l'interroge à Montauban, à [[lieu:montfort|Montfort]], puis à Rennes. Il ne nomme personne."
+        },
+        {
+          "type": "image",
+          "document": "cp-montfort-prison",
+          "legende": "La tour de Montfort qui servait de prison, au début du XXe siècle. Rien ne dit que l'abbé y a été enfermé."
         },
         {
           "type": "piece",
