@@ -18,12 +18,65 @@
         },
         {
           "type": "texte",
-          "texte": "En 1440, on recense les nobles de Landujan. Pierre Blanchet et un certain Legrenehome sont dits « de Laubriaye ». En 1513, Olivier le Jeune Home a « le lieu et métairie de Lauberie ». C'est probablement la même terre, mais ces listes ne sont connues que par une copie."
+          "texte": "Le nom apparaît en 1440, sous la forme « Laubriaye », dans une liste des nobles de Landujan. En 1513, c'est « Lauberie ». La carte de Cassini écrit « Loubriais », au XVIIIe siècle."
         },
         { "type": "extrait", "document": "1782b", "cadre": [0, 60, 1180, 130] },
         {
           "type": "texte",
           "texte": "Le 19 août 1782, une petite fille, Marie Gabrielle Brindegeon, [[document:1782b|naît]] « au village de L'aubriais »."
+        }
+      ]
+    },
+    {
+      "titre": "Pierre Blanchet",
+      "id": "blanchet",
+      "date": "1440-1513",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "En 1440, le duc de Bretagne fait recenser les nobles. Parmi [[recit:landujan/nobles|ceux de Landujan]], on lit « Piere Blanchet de Laubriaye ». C'est, avec celui de la ligne suivante, le plus ancien nom attaché à l'Aubriais. Y habitait-il, ou en tenait-il seulement la terre ? La liste ne le dit pas."
+        },
+        {
+          "type": "texte",
+          "texte": "Le lieu est très probablement le bon. La liste ne parle que de Landujan, et le nom suit de près celui d'aujourd'hui. Deux lignes plus bas vient « Cauligas », sans doute Caulugat, le hameau voisin. Mais on ne connaît la liste que par une copie."
+        },
+        {
+          "type": "liste",
+          "points": [
+            {
+              "titre": "1440",
+              "texte": "Pierre Blanchet est à « Laubriaye ». Un certain « Fr. Legrenehome » porte le même nom de terre."
+            },
+            {
+              "titre": "5 et 6 mai 1472",
+              "texte": "Les nobles se montrent en armes. Pierre Blanchet a une brigandine, une veste doublée de plaques de fer, et une jusarme, une lame au bout d'un long manche."
+            },
+            {
+              "titre": "1480",
+              "texte": "Sa terre rapporte 25 livres par an. Le plus riche de la paroisse en a 200. Son fils Guillaume se présente à sa place, avec une brigandine et une jusarme."
+            },
+            {
+              "titre": "1513",
+              "texte": "Un Guillaume Blanchet, sans doute ce fils, a « le lieu et métairie de Mareuc ». « Lauberie » est à un autre : Olivier « le Jeune Home »."
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "texte": "Est-ce le même Pierre de 1440 à 1480 ? C'est possible : il aurait eu au moins 60 ans en 1480, un âge où l'on envoie son fils. Ce peut être aussi un père et un fils du même nom. Aucun texte lu ne tranche."
+        },
+        {
+          "type": "image",
+          "document": "cp-landujan-maroc",
+          "legende": "Le château du Maroc, début du XXe siècle, bâti à la place du manoir"
+        },
+        {
+          "type": "texte",
+          "texte": "Mareuc est [[lieu:maroc|le Maroc]], à un kilomètre au nord de l'Aubriais. Le nom n'a sans doute rien à voir avec le pays : on écrit Maret en 1427, Maroux en 1440, Mareuc en 1513, puis Maroc sur la carte de Cassini. En 1440, cette terre est à Bertrand Hay. Les Blanchet l'ont donc eue plus tard, on ne sait pas comment."
+        },
+        {
+          "type": "texte",
+          "texte": "L'Aubriais, elle, semble rester aux autres : « Legrenehome » et « le Jeune Home » sont peut-être le même nom, mal recopié. Après 1513, on perd la trace des Blanchet à Landujan. Ceux de l'arbre vivent à Médréac, au XVIIe siècle. Aucun acte ne les relie à Pierre."
         }
       ]
     },
@@ -109,14 +162,15 @@
             "Un bail, un acte de vente ou une date gravée sur la maison répondrait."
           ]
         }
-      ]
+      ],
+      "id": "henry"
     },
     {
       "titre": "D'où ça vient",
       "blocs": [
         {
           "type": "source",
-          "texte": "Archives départementales d'Ille-et-Vilaine : cadastre de Landujan, 3 P 5372, 3 P 1311, 3 P 1312 et 3 P 1314 à 1316 ; recensements, 11 NUM 35143 3 à 20. Nobles de 1440 et 1513 : copie de Des Salles, sur infobretagne.com. Sens du nom : d'après Gérard Cotto, Les lieux-dits du Verger."
+          "texte": "Archives départementales d'Ille-et-Vilaine : cadastre de Landujan, 3 P 5372, 3 P 1311, 3 P 1312 et 3 P 1314 à 1316 ; recensements, 11 NUM 35143 3 à 20. Nobles de 1427 à 1513, et propriétaires du Maroc : notice sur Landujan, infobretagne.com, d'après Des Salles. Les originaux n'ont pas été relus. Sens du nom : d'après Gérard Cotto, Les lieux-dits du Verger."
         }
       ]
     }

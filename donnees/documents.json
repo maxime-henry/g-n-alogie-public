@@ -2469,10 +2469,10 @@
     "annee": 1905,
     "date": "début du XXe siècle",
     "titre": "Le château du Maroc, à Landujan",
-    "lieu": "landujan",
+    "lieu": "maroc",
     "image": { "fichier": "cartes-postales/landujan-maroc.webp", "largeur": 1150, "hauteur": 725 },
     "vignette": "vignettes/cp-landujan-maroc.webp",
-    "note": "Un nom inattendu pour un château de Landujan.",
+    "note": "Un nom inattendu pour un château de Landujan. Au XVe et au XVIe siècle, on écrivait Maret, Maroux ou Mareuc.",
     "source": {
       "texte": "Archives départementales d'Ille-et-Vilaine, 6 Fi Landujan/8. J. Sorel, éditeur, Rennes, n° 7",
       "depot": "Archives départementales d'Ille-et-Vilaine",

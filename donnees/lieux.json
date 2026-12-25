@@ -7,7 +7,7 @@
     "lon": -1.99352,
     "maison": ["henry"],
     "familles": ["henry"],
-    "texte": "La ferme de [[personne:francois-henry-1908|François]] et [[personne:anna-lesvier-1907|Anna]] en 1936. Une terre noble nommée « Laubriaye », sans doute la même, est citée en 1440. En 1836, la ferme compte 14 hectares et appartient à Eugène Ferron, de Saint-Samson. De 1909 à 1933 au moins, elle est à Victor de Penguern, de Rennes. Les Geffrouais la cultivent de 1876 à 1931 au moins. [[document:1921|En 1921]], leur domestique est très probablement Anna. L'ancienne maison est notée démolie en 1905, une nouvelle en 1907. Le nom s'écrit Loubriais sur la carte de Cassini, L'aubriais dans un baptême de 1782, Laubriais [[document:1835|sur le plan de 1835]]. Les Henry y sont toujours."
+    "texte": "La ferme de [[personne:francois-henry-1908|François]] et [[personne:anna-lesvier-1907|Anna]] en 1936. En 1440, le noble Pierre Blanchet est dit « de Laubriaye », très probablement ici. En 1836, la ferme compte 14 hectares et appartient à Eugène Ferron, de Saint-Samson. De 1909 à 1933 au moins, elle est à Victor de Penguern, de Rennes. Les Geffrouais la cultivent de 1876 à 1931 au moins. [[document:1921|En 1921]], leur domestique est très probablement Anna. L'ancienne maison est notée démolie en 1905, une nouvelle en 1907. Le nom s'écrit Loubriais sur la carte de Cassini, L'aubriais dans un baptême de 1782, Laubriais [[document:1835|sur le plan de 1835]]. Les Henry y sont toujours."
   },
   "ville-thebault": {
     "nom": "la Ville Thébault",
@@ -846,5 +846,14 @@
     "lon": -1.8982,
     "familles": ["henry"],
     "texte": "[[personne:vincente-josse-1701|Vincente Josse]] y naît en 1701. Son père, [[personne:jean-josse-d1736|Jean Josse]], y meurt en 1736."
+  },
+  "maroc": {
+    "nom": "le Maroc",
+    "commune": "Landujan",
+    "genre": "chateau",
+    "lat": 48.24697,
+    "lon": -1.99438,
+    "familles": ["henry"],
+    "texte": "Un manoir, remplacé par un château. Le nom s'écrit Maret en 1427, Maroux en 1440, Mareuc en 1513, et Maroc sur la carte de Cassini. La terre est à Bertrand Hay en 1440, puis à Guillaume Blanchet en 1513. C'est sans doute le fils de [[recit:aubriais/blanchet|Pierre Blanchet, de l'Aubriais]]. Elle passe ensuite aux Botherel."
   }
 }

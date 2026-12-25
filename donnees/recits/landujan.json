@@ -62,15 +62,17 @@
             },
             {
               "titre": "Pierre Blanchet, 25 livres",
-              "texte": "Il a une brigandine et une jusarme, une lame au bout d'un long manche. En 1440, un Pierre Blanchet est dit « de Laubriaye », sans doute [[lieu:aubriais|l'Aubriais]]."
+              "texte": "En 1472, il vient avec une brigandine et une jusarme, une lame au bout d'un long manche. En 1480, son fils Guillaume se présente à sa place, avec les mêmes armes. En 1440, un Pierre Blanchet est dit « de Laubriaye », très probablement [[recit:aubriais/blanchet|l'Aubriais]]."
             }
           ]
         },
+        { "type": "renvoi", "recit": "aubriais/blanchet", "texte": "Pierre Blanchet et l'Aubriais" },
         {
           "type": "texte",
           "texte": "Des Blanchet figurent aussi dans l'arbre, à Médréac, au XVIIe siècle. Aucun acte ne les relie à ceux-là."
         }
-      ]
+      ],
+      "id": "nobles"
     },
     {
       "titre": "Les registres du curé",
@@ -205,7 +207,7 @@
             { "titre": "1886 : 1 123 habitants", "texte": "Le plus haut depuis les années 1830." },
             {
               "titre": "1911 : 1 036",
-              "texte": "[[personne:francois-henry-1908|François Henry]] a trois ans. Il vit à [[lieu:ville-thebault|la Ville Thébault]]."
+              "texte": "[[personne:francois-henry-1908|François Henry]] a trois ans. Il vit à [[lieu:ville-thebault|la Ville Thébault]]. Vingt-cinq ans plus tard, il tient [[recit:aubriais/henry|la ferme de l'Aubriais]]."
             },
             {
               "titre": "1921 : 922",

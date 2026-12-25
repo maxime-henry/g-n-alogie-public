@@ -17,17 +17,18 @@ export const typo = t => String(t ?? '')
 /** Un texte simple, prêt pour le HTML. */
 export const ecrit = t => protege(typo(t));
 
-const GENRES = { personne: 'p', lieu: 'l', document: 'd', lignee: 'b', vie: 'vie' };
+const GENRES = { personne: 'p', lieu: 'l', document: 'd', lignee: 'b', vie: 'vie', recit: 'recit' };
 
 /**
  * Un texte des fichiers de données, avec sa mise en forme.
- *   [[personne:jean-hery-1721|Jean Héry]]  lien vers une fiche (personne, lieu, document, lignee, ou vie pour un chapitre de la vie quotidienne)
+ *   [[personne:jean-hery-1721|Jean Héry]]  lien vers une fiche (personne, lieu, document, lignee, vie pour un chapitre de la vie quotidienne, ou recit)
+ *   [[recit:aubriais/blanchet|son histoire]] lien vers un récit, et s'il le faut vers un de ses chapitres
  *   ~~Néant~~                              mot barré
  *   \n                                     retour à la ligne
  *   \t                                     grand espace, entre les colonnes d'un recensement
  */
 export const enrichi = t => ecrit(t)
-  .replace(/\[\[(personne|lieu|document|lignee|vie):([\w-]+)\|([^\]]+)\]\]/g,
+  .replace(/\[\[(personne|lieu|document|lignee|vie|recit):([\w/-]+)\|([^\]]+)\]\]/g,
     (_, genre, id, mots) => `<a class="lien" href="#${GENRES[genre]}-${id}">${mots}</a>`)
   .replace(/~~([^~]+)~~/g, '<s>$1</s>')
   .replace(/\n/g, '<br>').replace(/\t/g, '<span class="colonne"></span>');

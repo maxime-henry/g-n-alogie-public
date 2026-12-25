@@ -1,6 +1,7 @@
 /* L'adresse de la page dit ce qui est ouvert. Chaque fiche et chaque document a donc son lien.
      #accueil  #arbre  #frise  #lieux  #documents  #recit  #vie  #branches  #curiosites      une page
-     #recit-gerard   #vie-croire                     un récit, un chapitre de la vie quotidienne
+     #recit-gerard   #recit-aubriais/blanchet         un récit, un de ses chapitres
+     #vie-croire                                      un chapitre de la vie quotidienne
      #p-jean-hery-1721   #l-gaufetiere   #b-rosty    la fiche d'une personne, d'un lieu, d'une branche
                                                      une branche s'ouvre dans l'arbre, cadré sur elle
      #d-1747                                         un document

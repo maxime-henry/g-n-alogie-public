@@ -15,6 +15,7 @@ const BLOCS = {
   'vue-du-ciel': b => `<div class="bloc-ciel">${vueDuCiel(b.lieu)}${legende(b.legende)}</div>`,
   liste: b => `<ul class="points">${b.points.map(p => `<li><h3>${ecrit(p.titre)}</h3><p>${enrichi(p.texte)}</p>${p.comparaison ? comparaison({ morceaux: p.comparaison }) : ''}</li>`).join('')}</ul>`,
   encadre: b => `<div class="encadre"><h3>${ecrit(b.titre)}</h3>${b.textes.map(t => `<p>${enrichi(t)}</p>`).join('')}</div>`,
+  renvoi: b => `<p class="renvoi"><a class="bouton" href="#recit-${b.recit}">${ecrit(b.texte)}</a></p>`,
   source: b => `<p class="source">${enrichi(b.texte)}</p>`,
 };
 
@@ -35,7 +36,7 @@ Object.assign(BLOCS, {
 });
 
 /** Un chapitre. `autres` ajoute des sortes de blocs : la page « Vie » a les siennes. */
-export const chapitre = (c, autres = {}) => `<section class="chapitre"><header><h2>${ecrit(c.titre)}</h2>${c.date ? `<p>${ecrit(c.date)}</p>` : ''}</header>${c.blocs.map(b => (BLOCS[b.type] ?? autres[b.type])?.(b) ?? '').join('')}</section>`;
+export const chapitre = (c, autres = {}) => `<section class="chapitre"${c.id ? ` id="chapitre-${c.id}"` : ''}><header><h2>${ecrit(c.titre)}</h2>${c.date ? `<p>${ecrit(c.date)}</p>` : ''}</header>${c.blocs.map(b => (BLOCS[b.type] ?? autres[b.type])?.(b) ?? '').join('')}</section>`;
 
 /** Les récits à montrer : ceux des familles, puis ceux de site.json, sur un lieu par exemple. */
 const histoires = () => [...etat.famille.simples, ...etat.donnees.site.recits ?? []].filter(x => etat.donnees.recits.get(x.id));
@@ -49,18 +50,25 @@ let montre = null;
 function dessine(section) {
   const tous = histoires(), f = tous.find(x => x.id === montre) ?? tous[0], r = f && etat.donnees.recits.get(f.id);
   section.innerHTML = r
-    ? `<article class="page recit">${sommaire(`recit-${f.id}`)}<h2 class="enseigne">${ecrit(r.court ?? f.titre)}</h2><p class="chapeau">${ecrit(r.chapeau)}</p>${r.chapitres.map(c => chapitre(c)).join('')}</article>`
+    ? `<article class="page recit">${sommaire(`recit-${f.id}`)}<h2 class="enseigne">${ecrit(r.court ?? f.titre)}</h2><p class="chapeau">${ecrit(r.chapeau)}</p>${r.chapitres.map((c, i) => chapitre({ id: i + 1, ...c })).join('')}</article>`
     : `<article class="page recit">${sommaire('')}</article>`;
+  /* Avant de passer à un autre récit, l'adresse retient le chapitre quitté : le bouton Retour y ramène. */
+  section.onclick = e => {
+    const quitte = e.target.closest('a[href^="#recit-"]')?.closest('.chapitre');
+    if (f && quitte) history.replaceState(null, '', `#recit-${f.id}/${quitte.id.replace('chapitre-', '')}`);
+  };
 }
 
 export const recit = {
   prepare: dessine,
-  /** #recit-gerard : un récit précis. */
-  va(id) {
-    if (id === montre) return;
-    montre = id;
-    const section = $('#v-recit');
-    dessine(section);
-    section.scrollTop = 0;
+  /** #recit-gerard : un récit précis. #recit-aubriais/blanchet : un de ses chapitres. */
+  va(lien) {
+    const [id, chapitre] = lien.split('/'), section = $('#v-recit');
+    if (id !== montre) {
+      montre = id;
+      dessine(section);
+      section.scrollTop = 0;
+    }
+    if (chapitre) $(`#chapitre-${CSS.escape(chapitre)}`)?.scrollIntoView();
   },
 };
