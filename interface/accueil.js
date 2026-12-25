@@ -1,6 +1,6 @@
 /* L'accueil : le titre, puis une couche par demi-siècle, de plus en plus sombre à mesure qu'on descend. Un fil suit la lignée principale.
    Les textes sont dans donnees/accueil.json. Les nombres se calculent à partir de l'arbre. */
-import { etat, image } from './outils.js';
+import { $, etat, image } from './outils.js';
 import { ecrit, enrichi, majuscule } from './texte.js';
 import { nombre, vueDuCiel } from './morceaux.js';
 
@@ -27,9 +27,10 @@ export const accueil = {
   prepare(section) {
     const { site, accueil: { image: tete, couches } } = etat.donnees, annees = naissances(), debut = Math.min(...couches.map(c => c.de)), avant = annees.filter(a => a < debut);
     section.innerHTML = `<header class="bande titre-accueil"><div><h2>${ecrit(site.titre)}</h2><p>${ecrit(site.sousTitre)}</p>
-        <div class="liens-accueil"><a class="bouton noir-plein" href="#arbre">Arbre</a><a class="bouton" href="#lieux">Carte</a><a class="bouton" href="#frise">Frise</a><a class="bouton" href="#documents">Archives</a><a class="bouton" href="#curiosites">${ecrit(etat.donnees.curiosites.titre)}</a></div></div>
-        ${photo({ ...tete, forme: '4/5' }, majuscule(etat.donnees.document.get(tete.document)?.titre ?? ''))}</header>
+        <div class="liens-accueil"><a class="bouton noir-plein" href="#arbre">Arbre</a><a class="bouton" href="#curiosites">${ecrit(etat.donnees.curiosites.titre)}</a></div></div>
+        ${photo({ ...tete, forme: '1/1' }, majuscule(etat.donnees.document.get(tete.document)?.titre ?? ''))}</header>
       ${couches.map((c, i) => couche(c, i, annees)).join('')}
       ${avant.length ? `<section class="couche" data-couche="8"><div class="bande fond-accueil"><div class="quand"><b>${Math.min(...avant)}</b><span>Avant ${debut}, ${nombre(avant.length, 'naissance')}</span></div><a class="bouton" href="#branches">Branches</a></div></section>` : ''}`;
+    new IntersectionObserver(([e]) => $('#tete').classList.toggle('efface', e.isIntersecting), { rootMargin: '-52px 0px 0px' }).observe($('.titre-accueil h2', section));
   },
 };
