@@ -1918,11 +1918,11 @@
 2 SURN Blanchet
 1 SEX F
 1 BIRT
-2 DATE 27 APR 1780
-2 PLAC Landujan, Ille-et-Vilaine, Bretagne, France
+2 DATE 27 APR 1781
+2 PLAC la Grouche, Médréac, Ille-et-Vilaine, Bretagne, France
 3 MAP
-4 LATI N48.2461
-4 LONG W2.006
+4 LATI N48.26353
+4 LONG W2.06457
 1 DEAT
 2 DATE 2 JUL 1825
 2 PLAC Irodouër, Ille-et-Vilaine, Bretagne, France
@@ -3903,18 +3903,24 @@
 1 FAMS @FG175@
 1 REFN pierre-piron-1681
 0 @IG351@ INDI
-1 NAME Anne /Poly/
+1 NAME Anne /Roty/
 2 GIVN Anne
-2 SURN Poly
+2 SURN Roty
 1 SEX F
 1 BIRT
-2 DATE 1687
+2 DATE 16 JAN 1687
+2 PLAC Le Lou-du-Lac, Ille-et-Vilaine, Bretagne, France
+3 MAP
+4 LATI N48.20922
+4 LONG W1.9907
 1 DEAT
 2 DATE 30 JAN 1765
 2 PLAC Guitté, Côtes-d'Armor, Bretagne, France
 3 MAP
 4 LATI N48.2907
 4 LONG W2.095
+1 FAMC @F902@
+2 STAT challenged
 1 FAMS @FG175@
 1 REFN anne-poly-1687
 0 @IG352@ INDI
@@ -4441,11 +4447,11 @@
 1 BIRT
 2 DATE ABT 1636
 1 BAPM
-2 DATE ABT 8 JAN 1636
-2 PLAC Plouasne, Côtes-d'Armor, Bretagne, France
+2 DATE 8 JAN 1636
+2 PLAC Médréac, Ille-et-Vilaine, Bretagne, France
 3 MAP
-4 LATI N48.3017
-4 LONG W2.008
+4 LATI N48.26353
+4 LONG W2.06457
 1 DEAT
 2 DATE 29 JUL 1708
 2 PLAC Plouasne, Côtes-d'Armor, Bretagne, France
@@ -6771,11 +6777,7 @@
 2 SURN Fauchoux
 1 SEX F
 1 BIRT
-2 DATE 8 JUL 1663
-2 PLAC La Chapelle-du-Lou, Ille-et-Vilaine, Bretagne, France
-3 MAP
-4 LATI N48.2123
-4 LONG W1.9904
+2 DATE ABT 1663
 1 DEAT
 2 DATE 12 FEB 1733
 2 PLAC La Chapelle-du-Lou, Ille-et-Vilaine, Bretagne, France
@@ -6958,12 +6960,12 @@
 1 FAMS @FL191@
 1 REFN mace-fauchoux-1631
 0 @IL383@ INDI
-1 NAME Jacquemine /Bedouin/
+1 NAME Jacquemine /Gedouin/
 2 GIVN Jacquemine
-2 SURN Bedouin
+2 SURN Gedouin
 1 SEX F
 1 BIRT
-2 DATE 1643
+2 DATE ABT 1643
 1 DEAT
 2 DATE 22 APR 1683
 2 PLAC La Chapelle-du-Lou, Ille-et-Vilaine, Bretagne, France
@@ -9884,6 +9886,35 @@
 1 OCCU Sieur de la Gandonnaie
 1 FAMS @F901@
 1 REFN jan-barbou
+0 @I902@ INDI
+1 NAME Julien /Roty/
+2 GIVN Julien
+2 SURN Roty
+1 SEX M
+1 BIRT
+2 DATE ABT 1657
+1 RESI
+2 DATE 10 APR 1683
+2 PLAC Salèdre, Le Lou-du-Lac, Ille-et-Vilaine, Bretagne, France
+3 MAP
+4 LATI N48.19578
+4 LONG W1.98326
+1 DEAT
+2 DATE ABT APR 1697
+2 PLAC Salèdre, Le Lou-du-Lac, Ille-et-Vilaine, Bretagne, France
+3 MAP
+4 LATI N48.19578
+4 LONG W1.98326
+1 FAMS @F902@
+1 REFN julien-roty-1657
+0 @I903@ INDI
+1 NAME Jeanne /Aubry/
+2 GIVN Jeanne
+2 SURN Aubry
+1 SEX F
+1 DEAT Y
+1 FAMS @F902@
+1 REFN jeanne-aubry
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I0@
@@ -12100,4 +12131,8 @@
 0 @F901@ FAM
 1 HUSB @I901@
 1 CHIL @I159@
+0 @F902@ FAM
+1 HUSB @I902@
+1 WIFE @I903@
+1 CHIL @IG351@
 0 TRLR
