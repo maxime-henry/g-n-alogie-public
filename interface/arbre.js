@@ -7,6 +7,7 @@ import { geste } from './geste.js';
 import { fermeGuide, ouvreGuide, guideOuvert } from './guide.js';
 import { extrait, rangPersonne, rangs } from './morceaux.js';
 import { points } from './points.js';
+import { anneau, couleurs, enPassage, passe as glisse } from './passage.js';
 
 const COEUR = 80, ANNEAU = 47;
 const rayon = g => (g < 1 ? 0 : COEUR + (g - 1) * ANNEAU);
@@ -342,25 +343,67 @@ function liste() {
 
 /* Quatre façons de voir les mêmes personnes. Chacune a son adresse : #arbre-points, par exemple. */
 const FORMES = { cercle: 'Cercle', points: 'Points', arbre: 'Arbre', liste: 'Liste' };
-let forme = 'cercle';
+let forme = 'cercle', prete = 0;
 const enListe = () => forme === 'liste', enPoints = () => ['points', 'arbre'].includes(forme);
 
-/** Change de forme. Les couleurs au choix et « Remonter la lignée » n'existent que dans le cercle. */
-function prends(nouvelle) {
-  const vue = $('#v-arbre'), avant = forme;
-  if (guideOuvert()) fermeGuide();
-  forme = nouvelle;
-  $('.liste-arbre', vue).hidden = !enListe();
+/** L'élément qui dessine une forme. */
+const dessinDe = f => $(f === 'liste' ? '#v-arbre .liste-arbre' : ['points', 'arbre'].includes(f) ? '#v-arbre .nuage' : '#v-arbre .scene');
+
+/** Où est chacun à l'écran, dans cette forme : de quoi glisser vers une autre. */
+function releve(f) {
+  if (f === 'points' || f === 'arbre') return points.releve();
+  const lit = couleurs(), carte = new Map();
+  if (f === 'liste') {
+    const bord = $('#v-arbre').getBoundingClientRect(), css = getComputedStyle(document.documentElement), pale = +css.getPropertyValue('--pale'), lignes = new Map();
+    for (const m of $$('.liste-arbre .rang .medaillon', $('#v-arbre'))) {
+      const c = m.getBoundingClientRect(), y = c.top + c.height / 2 - bord.top, hors = y > bord.height + 60;
+      /* Les lignes plus bas que l'écran attendent toutes juste dessous : personne ne traverse la page en un éclair. */
+      lignes.set(m.closest('.rang').hash.slice(3), { x: c.left + c.width / 2 - bord.left, y: hors ? bord.height + 60 : Math.max(-60, y), r: hors ? 3 : c.width / 2, couleur: lit(m.dataset.teinte), voile: m.dataset.preuve === 'arbre-en-ligne' ? pale : 1 });
+    }
+    for (const [n, p] of famille.cases) if (lignes.has(p.id)) carte.set(n, lignes.get(p.id));
+    return carte;
+  }
+  const { x, y, s } = main.vue;
+  if (famille.parties.length) carte.set(1, { x, y, r: R * s, couleur: lit('coeur'), voile: 1 });
+  else for (const n of couple()) { const [a, b] = centreDe(n); carte.set(n, { x: x + a * s, y: y + b * s, r: R * s / 2, couleur: lit(famille.cases.has(n) ? cleDe(n) : 'reste'), voile: 1 }); }
+  for (const [n, [a0, a1]] of angles) {
+    const g = generation(n);
+    if (g < 1 || (!famille.cases.has(n) && !famille.anonymes.has(n))) continue;
+    const r0 = rayon(g) + 1.4, r1 = rayon(g + 1) - 1.4, jeu = Math.min(1.6 / r0, (a1 - a0) / 3);
+    carte.set(n, anneau(x, y, r0 * s, r1 * s, a0 + jeu, a1 - jeu, { couleur: lit(famille.cases.has(n) ? cleDe(n) : 'reste'), voile: 1 }));
+  }
+  return carte;
+}
+
+/** Ne laisse voir que la forme choisie, et les réglages qui vont avec. Les couleurs au choix et « Remonter la lignée » n'existent que dans le cercle. */
+function montreForme() {
+  const vue = $('#v-arbre');
+  for (const f of ['cercle', 'points', 'liste']) dessinDe(f).hidden = dessinDe(f) !== dessinDe(forme);
   $('.bas-de-vue', vue).hidden = enListe();
-  $('.nuage', vue).hidden = !enPoints();
   $('.modes', vue).hidden = $('[data-remonte]', vue).hidden = forme !== 'cercle';
-  scene().hidden = enPoints();
-  scene().inert = enListe();
   $$('[data-forme]', vue).forEach(a => a.dataset.forme === forme ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
-  if (avant === forme) return;
-  $('.cles-arbre', vue).innerHTML = enPoints() ? points.cles() : cles();
-  if (enPoints()) points.dispose(forme, avant);
-  else if (forme === 'cercle') { souligne(null); depart(); }
+}
+
+/** Change de forme. Chacun glisse de sa place dans l'ancienne à sa place dans la nouvelle. */
+function prends(nouvelle) {
+  const vue = $('#v-arbre'), avant = forme, neuve = performance.now() - prete < 400;
+  if (guideOuvert()) fermeGuide();
+  if (avant === nouvelle) return montreForme();
+  const change = depuis => {
+    forme = nouvelle;
+    montreForme();
+    $('.cles-arbre', vue).innerHTML = enPoints() ? points.cles() : cles();
+    if (enPoints()) points.dispose(forme, depuis);
+    else if (forme === 'cercle') { souligne(null); depart(); }
+  };
+  /* Quand la page s'ouvre sur cette forme, il n'y a rien à quitter. Entre « Points » et « Arbre », les points savent glisser seuls. */
+  if (neuve) return change('graine');
+  $('.scene > svg', vue).classList.remove('ouverture');
+  const ensemble = ['points', 'arbre'].includes(avant) && ['points', 'arbre'].includes(nouvelle);
+  if (ensemble && !enPassage()) return change(avant);
+  glisse({
+    section: vue, ancien: dessinDe(avant), nouveau: dessinDe(nouvelle), avant: () => releve(avant), apres: () => releve(nouvelle), change: () => change(null), fin: montreForme,
+  });
 }
 
 /** Change ce que disent les couleurs du cercle. */
@@ -440,9 +483,10 @@ export const arbre = {
       },
     });
     depart();
-    points.prepare($('.nuage', section));
+    points.prepare($('.nuage', section), n => { const [a0, a1] = angles.get(n) ?? [0, 0]; return (a0 + a1) / 2; });
     const voulue = forme;
     forme = 'cercle';
+    prete = performance.now();
     prends(voulue);
     setTimeout(() => $('.scene > svg', section)?.classList.remove('ouverture'), 1800);
     section.onclick = e => {

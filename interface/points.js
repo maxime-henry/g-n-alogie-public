@@ -4,6 +4,7 @@
 import { $, calme, etat, grand, largeur, placeLibre } from './outils.js';
 import { ecrit } from './texte.js';
 import { geste } from './geste.js';
+import { couleurs as nuancier } from './passage.js';
 
 const LIVRE = '"Garamond du livre", Garamond, Georgia, serif', POLICE = `600 100px ${LIVRE}`;
 const RESERVE = ['canard', 'rose', 'orange', 'olive', 'violet', 'brun', 'ardoise'];
@@ -17,7 +18,7 @@ const etage = n => 31 - Math.clz32(n);
 const doux = x => x < 0.5 ? 4 * x ** 3 : 1 - (-2 * x + 2) ** 3 / 2;
 const borne = x => Math.max(0, Math.min(1, x));
 
-let famille, noeuds, hauteur, scene, toile, main, disposition = 'points', avant = null, debut = 0, trame = 0, elus = null, vises = [], survol = 0, boites = [], teintes = new Map();
+let famille, axeDe, noeuds, hauteur, scene, toile, main, disposition = 'points', avant = null, debut = 0, trame = 0, elus = null, vises = [], survol = 0, boites = [], teintes = new Map();
 
 /* ------------------------------------------------------------------ les places */
 
@@ -39,7 +40,8 @@ function place() {
     const poids = k => g < rang() ? 1 : bouts.get(k), total = parents.reduce((s, k) => s + poids(k), 0);
     let a = a0;
     const xs = parents.map(k => { const b = a + (a1 - a0) * poids(k) / total, x = pose(k, a, b); a = b; return x; });
-    const x = xs.length ? (Math.min(...xs) + Math.max(...xs)) / 2 : (a0 + a1) / 2, angle = (x - 0.5) * 2 * Math.PI, r = somme(CERCLES, g);
+    /* Tout autour du centre, chacun est dans l'axe de sa case du cercle : de l'un à l'autre, il ne fait que glisser le long de son rayon. */
+    const x = xs.length ? (Math.min(...xs) + Math.max(...xs)) / 2 : (a0 + a1) / 2, angle = axeDe(n), r = somme(CERCLES, g);
     noeuds.set(n, {
       n, g, p: famille.cases.get(n), incertain: famille.incertaine(n), part: (a1 - a0) * large,
       /* x, y, puis la direction dans laquelle partent les parents */
@@ -117,6 +119,9 @@ function ecris(c, b, couleurs) {
   }
 }
 
+const rayon = (k, grossi) => (k.g === 0 ? 6 : k.g < 3 ? 5 : k.g === 3 ? 4.2 : k.g < 6 ? 2.9 : 2.3) * grossi;
+const grossissement = s => Math.max(0.8, Math.min(2.6, s ** 0.6));
+
 function peint({ x: ox, y: oy, s }) {
   const W = scene.clientWidth, H = scene.clientHeight, ratio = Math.min(3, devicePixelRatio || 1);
   if (!W) return;
@@ -127,8 +132,8 @@ function peint({ x: ox, y: oy, s }) {
   c.setTransform(ratio, 0, 0, ratio, 0, 0);
   c.clearRect(0, 0, W, H);
 
-  const t = avance(), grossi = Math.max(0.8, Math.min(2.6, s ** 0.6)), places = new Map();
-  for (const k of noeuds.values()) { const [x, y, dx, dy] = ici(k, t); places.set(k.n, { k, x: x * s + ox, y: y * s + oy, dx, dy, r: (k.g === 0 ? 6 : k.g < 3 ? 5 : k.g === 3 ? 4.2 : k.g < 6 ? 2.9 : 2.3) * grossi }); }
+  const t = avance(), grossi = grossissement(s), places = new Map();
+  for (const k of noeuds.values()) { const [x, y, dx, dy] = ici(k, t); places.set(k.n, { k, x: x * s + ox, y: y * s + oy, dx, dy, r: rayon(k, grossi) }); }
   const pale = n => elus && !elus.has(n);
 
   c.lineWidth = Math.min(1.6, 0.9 * grossi);
@@ -194,7 +199,9 @@ const tout = (glisse = true) => main.cadre(mesure(), degage(), grand.matches ? 2
 const racines = () => [...noeuds.keys()].filter(n => etage(n) === rang() && famille.cases.has(n));
 
 export const points = {
-  prepare(element) {
+  /** `axe(n)` : la direction de cette case dans le cercle, en radians depuis le haut. */
+  prepare(element, axe) {
+    axeDe = axe;
     famille = etat.famille;
     scene = element;
     scene.innerHTML = '<canvas aria-hidden="true"></canvas>';
@@ -223,15 +230,22 @@ export const points = {
     };
     document.fonts?.load(`600 20px ${LIVRE}`).then(() => main.peint());
   },
-  /** Passe à une disposition : les points y glissent depuis celle d'avant, ou sortent du centre. */
-  dispose(nouvelle, depuis) {
-    const change = depuis !== nouvelle;
+  /** Passe à une disposition : les points y glissent depuis `depuis`, sortent du centre (« graine »), ou y sont tout de suite. */
+  dispose(nouvelle, depuis = null) {
     disposition = nouvelle;
-    avant = change && !calme.matches ? (['points', 'arbre'].includes(depuis) ? depuis : 'graine') : null;
+    avant = calme.matches ? null : depuis;
     debut = performance.now();
     elus = null;
     vises = [];
     tout(avant && avant !== 'graine');
+  },
+  /** Où est chaque point à l'écran, pour passer à une autre forme. */
+  releve() {
+    const { x, y, s } = main.vue, t = avance(), grossi = grossissement(s), lit = nuancier();
+    return new Map([...noeuds.values()].map(k => {
+      const [a, b, dx, dy] = ici(k, t), teinte = k.g < 2 ? 'encre' : teintes.get(racine(k.n)) ?? teintes.get(2 * k.n) ?? 'encre-2';
+      return [k.n, { x: a * s + x, y: b * s + y, r: rayon(k, grossi), couleur: lit(teinte), voile: k.incertain ? 0.6 : 1, dx, dy, tirets: k.incertain }];
+    }));
   },
   /** La légende : une couleur par branche. */
   cles: () => racines().map(n => {
