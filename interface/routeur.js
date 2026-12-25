@@ -1,5 +1,5 @@
 /* L'adresse de la page dit ce qui est ouvert. Chaque fiche et chaque document a donc son lien.
-     #accueil  #arbre  #frise  #lieux  #documents  #recit  #vie  #branches  #curiosites      une page
+     #accueil  #arbre  #frise  #lieux  #documents  #recit  #vie  #branches  #curiosites  #chiffres      une page
      #recit-gerard   #recit-aubriais/blanchet         un récit, un de ses chapitres
      #vie-croire                                      un chapitre de la vie quotidienne
      #p-jean-hery-1721   #l-gaufetiere   #b-rosty    la fiche d'une personne, d'un lieu, d'une branche
@@ -20,6 +20,7 @@ import { explore } from './enseigne.js';
 import { accueil } from './accueil.js';
 import { arbre } from './arbre.js';
 import { branches } from './branches.js';
+import { chiffres } from './chiffres.js';
 import { curiosites } from './curiosites.js';
 import { documents } from './documents.js';
 import { frise } from './frise.js';
@@ -31,9 +32,9 @@ import { ouvreDocument, fermeDocument, documentOuvert, recadre, tourne } from '.
 import { fermeRecherche, rechercheOuverte } from './recherche.js';
 import { fermeGuide, guideOuvert } from './guide.js';
 
-const VUES = { accueil, arbre, documents, frise, lieux, vie, recit, branches, curiosites };
-/* La vie quotidienne et les curiosités n'ont pas d'onglet : on y va par les récits. */
-const ONGLET = { vie: 'recit', curiosites: 'recit' };
+const VUES = { accueil, arbre, documents, frise, lieux, vie, recit, branches, curiosites, chiffres };
+/* La vie quotidienne, les curiosités et les chiffres n'ont pas d'onglet : on y va par les récits. */
+const ONGLET = { vie: 'recit', curiosites: 'recit', chiffres: 'recit' };
 const pretes = new Set();
 let pile = [];
 

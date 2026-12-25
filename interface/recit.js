@@ -42,7 +42,7 @@ export const chapitre = (c, autres = {}) => `<section class="chapitre"${c.id ? `
 const histoires = () => [...etat.famille.simples, ...etat.donnees.site.recits ?? []].filter(x => etat.donnees.recits.get(x.id));
 
 /** Les boutons en tête des récits : un par histoire, la vie quotidienne, les curiosités. */
-export const sommaire = actif => `<div class="puces" role="group" aria-label="Choisir un récit">${[...histoires().map(f => [`recit-${f.id}`, etat.donnees.recits.get(f.id).court ?? f.titre]), ['vie', etat.donnees.vie.titre], ['curiosites', etat.donnees.curiosites.titre]]
+export const sommaire = actif => `<div class="puces" role="group" aria-label="Choisir un récit">${[...histoires().map(f => [`recit-${f.id}`, etat.donnees.recits.get(f.id).court ?? f.titre]), ['vie', etat.donnees.vie.titre], ['curiosites', etat.donnees.curiosites.titre], ['chiffres', 'En chiffres']]
   .map(([lien, nom]) => `<a class="puce" href="#${lien}" ${lien === actif ? 'aria-current="true"' : ''}>${ecrit(nom)}</a>`).join('')}</div>`;
 
 let montre = null;

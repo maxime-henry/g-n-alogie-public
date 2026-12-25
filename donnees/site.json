@@ -9,6 +9,23 @@
     "lesvier": "Naissance de 1555 : date à vérifier.",
     "eugenie-marie-dubois-1885": "Mariage Dubois et Rolland, Plouasne, 1796 : acte à lire."
   },
+  "prenoms": {
+    "Jan": "Jean",
+    "Janne": "Jeanne",
+    "Francois": "François",
+    "Ollive": "Olive",
+    "Perrinne": "Perrine",
+    "Perinne": "Perrine",
+    "Périnne": "Perrine",
+    "Margerite": "Marguerite",
+    "Maturine": "Mathurine",
+    "Simonne": "Simone",
+    "Gilette": "Gillette",
+    "Perronelle": "Peronnelle",
+    "Therese": "Thérèse",
+    "Helene": "Hélène",
+    "Hélaine": "Hélène"
+  },
   "recits": [
     { "id": "aubriais", "recit": "recits/aubriais.json" },
     { "id": "landujan", "recit": "recits/landujan.json" }
