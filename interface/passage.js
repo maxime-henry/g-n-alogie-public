@@ -2,7 +2,8 @@
    Une forme se décrit par une carte : numéro de case → { x, y, couleur, voile } à l'écran, avec
      r                   un rond ;
      trace, axe          une part d'anneau : 24 points autour de (x, y), et la direction qu'elle regarde ;
-     dx, dy, tirets      la direction du trait qui part vers ses parents, quand la forme en dessine. */
+     dx, dy, tirets      la direction du trait qui part vers ses parents, quand la forme en dessine ;
+     plat                1 pour un long trait couché entre deux générations, 0 pour les autres. */
 import { calme } from './outils.js';
 
 const DUREE = 1350, DECALAGE = 0.45, DEMI = 12;
@@ -12,6 +13,10 @@ const EFFACE = 220, PARAIT = 320;
 const borne = x => Math.max(0, Math.min(1, x));
 const doux = x => x < 0.5 ? 4 * x ** 3 : 1 - (-2 * x + 2) ** 3 / 2;
 const entre = (a, b, e) => a + (b - a) * e;
+/** De combien un trait s'élance dans l'axe de ses bouts. Un long trait de l'arbre se couche entre deux générations au lieu de faire un grand S. */
+export const tension = (x, y, plat = 0) => entre(Math.hypot(x, y) * 0.5, Math.min(Math.hypot(x, y) * 0.5, Math.abs(y) * 0.9), plat);
+/** L'arc qui relie deux places d'une même personne : son point de contrôle, tiré vers le centre du cercle. */
+export const arc = ([x0, y0], [x1, y1], [cx, cy] = [0, 0]) => [entre((x0 + x1) / 2, cx, 0.45), entre((y0 + y1) / 2, cy, 0.45)];
 const etage = n => 31 - Math.clz32(n);
 
 /** Une couleur de la feuille de style, « #1f4e79 » ou « #fff », en trois nombres. */
@@ -53,6 +58,7 @@ function maintenant() {
       const [u, v] = [a.dx === undefined ? b : a, b.dx === undefined ? a : b];
       p.dx = entre(u.dx, v.dx, e);
       p.dy = entre(u.dy, v.dy, e);
+      p.plat = entre(u.plat ?? 0, v.plat ?? 0, e);
       p.trait = entre(a.trait ?? (a.dx === undefined ? 0 : 1), b.dx === undefined ? 0 : 1, borne(b.dx === undefined ? e * 3 : e * 2 - 1));
     }
     carte.set(n, p);
@@ -69,7 +75,7 @@ function peint(toile) {
   for (const [n, p] of carte) {
     const enfant = carte.get(n >> 1);
     if (!p.trait || !enfant || enfant.dx === undefined) continue;
-    const d = Math.hypot(p.x - enfant.x, p.y - enfant.y) * 0.5;
+    const d = tension(p.x - enfant.x, p.y - enfant.y, p.plat);
     c.globalAlpha = 0.5 * p.trait;
     c.strokeStyle = `rgb(${p.couleur})`;
     c.setLineDash(p.tirets ? [2, 3.5] : []);

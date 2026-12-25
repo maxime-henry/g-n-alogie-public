@@ -7,7 +7,7 @@ import { geste } from './geste.js';
 import { fermeGuide, ouvreGuide, guideOuvert } from './guide.js';
 import { extrait, rangPersonne, rangs } from './morceaux.js';
 import { points } from './points.js';
-import { anneau, couleurs, enPassage, passe as glisse } from './passage.js';
+import { anneau, arc, couleurs, enPassage, passe as glisse } from './passage.js';
 
 const COEUR = 80, ANNEAU = 47;
 const rayon = g => (g < 1 ? 0 : COEUR + (g - 1) * ANNEAU);
@@ -175,7 +175,7 @@ function dessine() {
     if (!angles.has(2 * n) && !angles.has(2 * n + 1)) vides += dessineVide(g + 1, a0, (a0 + a1) / 2) + dessineVide(g + 1, (a0 + a1) / 2, a1);
   }
   fond.innerHTML = `<defs><pattern id="hachures" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6"/></pattern><g id="arcs"></g></defs>`
-    + `<g id="camera"><g class="cercles">${cercles}</g><g class="vides">${vides}</g><g class="cases">${cases}</g><g class="noms"></g><g class="grands"></g></g>`;
+    + `<g id="camera"><g class="cercles">${cercles}</g><g class="vides">${vides}</g><g class="cases">${cases}</g><path class="double"/><g class="noms"></g><g class="grands"></g></g>`;
   ecritNoms();
 }
 
@@ -297,6 +297,12 @@ function peint(vue) {
 
 const scene = () => $('#v-arbre .scene');
 
+/** La place qui reste entre les réglages du haut et ceux du bas. */
+function entreReglages() {
+  const place = placeLibre(scene()), haut = $('#v-arbre .haut-de-vue'), bas = $('#v-arbre .bas-de-vue').offsetTop;
+  return { ...place, haut: Math.max(place.haut, haut.offsetTop + haut.offsetHeight), bas: Math.min(place.bas, bas || place.bas) };
+}
+
 /** La vue d'ouverture : toute la rosace. Sur un téléphone, une seule famille s'ouvre de plus près, sur la lignée qui monte. */
 function depart(doux = false) {
   const place = placeLibre(scene());
@@ -316,6 +322,9 @@ function souligne(cases, elues = []) {
     elle.classList.add('choisie');
     elle.parentNode.append(elle);
   }
+  /* Un arc relie les cases d'une même personne. */
+  const centres = elues.map(centreDe);
+  $('.double', dessin).setAttribute('d', centres.slice(1).map((b, i) => `M${centres[i].map(fixe).join(' ')}Q${arc(centres[i], b).map(fixe).join(' ')} ${b.map(fixe).join(' ')}`).join(''));
 }
 
 /** Met en avant une personne et le chemin qui la relie au centre. Tous ses chemins, si l'on descend d'elle plusieurs fois. */
@@ -525,7 +534,7 @@ export const arbre = {
     choisis(n ?? null);
     /* Qui a plusieurs cases se montre avec toutes, et le centre où ses chemins se rejoignent. */
     const cases = p ? famille.casesDe(p.id) : [];
-    if (cases.length > 1 && !enListe()) main.cadre(mesure(k => cases.includes(k)), placeLibre(scene()), 24, true, 1.35);
+    if (cases.length > 1 && !enListe()) main.cadre(mesure(k => cases.includes(k)), entreReglages(), 16, true, 1.35);
     else if (cases.length && !enListe()) approche(n);
   },
   /** La fiche d'une branche : toute la branche ressort, et l'arbre se cadre sur elle. */
