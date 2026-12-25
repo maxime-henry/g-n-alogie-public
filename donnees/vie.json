@@ -132,7 +132,7 @@
       "blocs": [
         {
           "type": "texte",
-          "texte": "Presque tous travaillent la terre. Mais l'arbre garde aussi un cabaretier, des meuniers, un marchand de beurre et une filandière."
+          "texte": "Presque tous travaillent la terre. Mais l'arbre garde aussi des meuniers, un marchand de beurre et une filandière."
         },
         { "type": "calcul", "quoi": "metiers" },
         {

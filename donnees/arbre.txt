@@ -2246,18 +2246,13 @@
 2 SURN Gérard
 1 SEX M
 1 BIRT
-2 DATE ABT 1685
+2 DATE AFT JUL 1700
 2 PLAC Landujan, Ille-et-Vilaine, Bretagne, France
 3 MAP
 4 LATI N48.2461
 4 LONG W2.006
 1 DEAT
-2 DATE 25 APR 1740
-2 PLAC Landujan, Ille-et-Vilaine, Bretagne, France
-3 MAP
-4 LATI N48.2461
-4 LONG W2.006
-1 OCCU Cabaretier
+2 DATE BEF 25 NOV 1762
 1 FAMC @FG64@
 1 FAMS @FG32@
 1 REFN francois-gerard-1685
