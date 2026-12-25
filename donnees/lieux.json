@@ -792,5 +792,14 @@
     "lon": -1.9402,
     "familles": ["gerard"],
     "texte": "Les registres écrivent « aux haultes Chappelles » (1683). C'est sans doute ce lieu, d'après le nom."
+  },
+  "naudieres-irodouer": {
+    "nom": "les Naudières",
+    "commune": "Irodouër",
+    "genre": "hameau",
+    "lat": 48.23526,
+    "lon": -1.96717,
+    "familles": ["gerard"],
+    "texte": "[[personne:jean-mauny-1645|Jean Mauny]] vit sans doute ici à sa mort, le 27 mars 1683. L'acte de sépulture écrit « Lesnaudiere ». La carte de Cassini écrit « les Naudières », comme le cadastre d'aujourd'hui. En 1670, il habitait [[lieu:clachet|au Clachet]], à 500 mètres environ."
   }
 }
