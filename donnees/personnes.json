@@ -145,7 +145,7 @@
   "mathurin-rosty-1696": { "preuve": "arbre-en-ligne" },
   "guillemette-nouyou": { "preuve": "arbre-en-ligne" },
   "mathurin-delion-1701": { "preuve": "arbre-en-ligne" },
-  "vincente-josse-1701": { "preuve": "arbre-en-ligne" },
+  "vincente-josse-1701": { "preuve": "acte" },
   "mathurin-alix-1695": { "preuve": "arbre-en-ligne" },
   "perinne-savin": { "preuve": "arbre-en-ligne" },
   "guillaume-henry-1658": {
@@ -186,8 +186,10 @@
   "fiacrine-hamelin": { "preuve": "arbre-en-ligne" },
   "francois-deleon-1670": { "preuve": "arbre-en-ligne" },
   "janne-deleon-1675": { "preuve": "arbre-en-ligne" },
-  "jean-josse-d1736": { "preuve": "arbre-en-ligne" },
-  "marie-barbou-1676": { "preuve": "arbre-en-ligne" },
+  "jean-josse-d1736": { "preuve": "acte" },
+  "marie-barbou-1676": { "preuve": "acte" },
+  "geffroy-josse-1636": { "preuve": "acte" },
+  "jan-barbou": { "preuve": "acte" },
   "jan-alix-1665": { "preuve": "arbre-en-ligne" },
   "perrinne-baril-1663": { "preuve": "arbre-en-ligne" },
   "guillaume-henry-1609": {

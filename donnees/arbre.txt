@@ -894,13 +894,16 @@
 2 GIVN Jean
 2 SURN Josse
 1 SEX M
+1 BIRT
+2 DATE ABT 1674
 1 DEAT
 2 DATE 19 JAN 1736
 2 PLAC La Baussaine, Ille-et-Vilaine, Bretagne, France
 3 MAP
 4 LATI N48.3129
 4 LONG W1.8967
-1 OCCU Sieur de Champriar
+1 OCCU Sieur de Champ-Richard
+1 FAMC @F900@
 1 FAMS @F158@
 1 REFN jean-josse-d1736
 0 @I159@ INDI
@@ -920,6 +923,7 @@
 3 MAP
 4 LATI N48.3129
 4 LONG W1.8967
+1 FAMC @F901@
 1 FAMS @F158@
 1 REFN marie-barbou-1676
 0 @I176@ INDI
@@ -9856,6 +9860,30 @@
 1 SEX F
 1 FAMS @FG256@
 1 REFN jacquemine-maudet
+0 @I900@ INDI
+1 NAME Geffroy /Josse/
+2 GIVN Geffroy
+2 SURN Josse
+1 SEX M
+1 BIRT
+2 DATE ABT 1636
+1 DEAT
+2 DATE 3 NOV 1686
+2 PLAC La Baussaine, Ille-et-Vilaine, Bretagne, France
+3 MAP
+4 LATI N48.3129
+4 LONG W1.8967
+1 OCCU Sieur de la Villoutre
+1 FAMS @F900@
+1 REFN geffroy-josse-1636
+0 @I901@ INDI
+1 NAME Jan /Barbou/
+2 GIVN Jan
+2 SURN Barbou
+1 SEX M
+1 OCCU Sieur de la Gandonnaie
+1 FAMS @F901@
+1 REFN jan-barbou
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I0@
@@ -12066,4 +12094,10 @@
 3 MAP
 4 LATI N48.2461
 4 LONG W2.006
+0 @F900@ FAM
+1 HUSB @I900@
+1 CHIL @I158@
+0 @F901@ FAM
+1 HUSB @I901@
+1 CHIL @I159@
 0 TRLR
