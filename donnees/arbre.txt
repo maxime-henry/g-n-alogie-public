@@ -9892,7 +9892,7 @@
 2 SURN Roty
 1 SEX M
 1 BIRT
-2 DATE ABT 1657
+2 DATE ABT 1655
 1 RESI
 2 DATE 10 APR 1683
 2 PLAC Salèdre, Le Lou-du-Lac, Ille-et-Vilaine, Bretagne, France
@@ -9905,6 +9905,8 @@
 3 MAP
 4 LATI N48.19578
 4 LONG W1.98326
+1 FAMC @F903@
+2 STAT challenged
 1 FAMS @F902@
 1 REFN julien-roty-1657
 0 @I903@ INDI
@@ -9915,6 +9917,52 @@
 1 DEAT Y
 1 FAMS @F902@
 1 REFN jeanne-aubry
+0 @I904@ INDI
+1 NAME François /Roty/
+2 GIVN François
+2 SURN Roty
+1 SEX M
+1 BIRT
+2 DATE 16 AUG 1627
+2 PLAC La Chapelle-du-Lou, Ille-et-Vilaine, Bretagne, France
+3 MAP
+4 LATI N48.2123
+4 LONG W1.9904
+1 DEAT
+2 DATE 4 FEB 1702
+2 PLAC Le Lou-du-Lac, Ille-et-Vilaine, Bretagne, France
+3 MAP
+4 LATI N48.20922
+4 LONG W1.9907
+1 FAMC @F904@
+2 STAT challenged
+1 FAMS @F903@
+1 REFN francois-roty-1627
+0 @I905@ INDI
+1 NAME Perrine /Gillouays/
+2 GIVN Perrine
+2 SURN Gillouays
+1 SEX F
+1 DEAT
+2 DATE BET 1683 AND 1697
+1 FAMS @F903@
+1 REFN perrine-gillouays
+0 @I906@ INDI
+1 NAME Geffroy /Roty/
+2 GIVN Geffroy
+2 SURN Roty
+1 SEX M
+1 DEAT Y
+1 FAMS @F904@
+1 REFN geffroy-roty
+0 @I907@ INDI
+1 NAME Jeanne /Dolivet/
+2 GIVN Jeanne
+2 SURN Dolivet
+1 SEX F
+1 DEAT Y
+1 FAMS @F904@
+1 REFN jeanne-dolivet
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I0@
@@ -12135,4 +12183,24 @@
 1 HUSB @I902@
 1 WIFE @I903@
 1 CHIL @IG351@
+0 @F903@ FAM
+1 HUSB @I904@
+1 WIFE @I905@
+1 CHIL @I902@
+1 MARR
+2 DATE 26 JUN 1653
+2 PLAC La Chapelle-du-Lou, Ille-et-Vilaine, Bretagne, France
+3 MAP
+4 LATI N48.2123
+4 LONG W1.9904
+0 @F904@ FAM
+1 HUSB @I906@
+1 WIFE @I907@
+1 CHIL @I904@
+1 MARR
+2 DATE 26 JAN 1617
+2 PLAC La Chapelle-du-Lou, Ille-et-Vilaine, Bretagne, France
+3 MAP
+4 LATI N48.2123
+4 LONG W1.9904
 0 TRLR
