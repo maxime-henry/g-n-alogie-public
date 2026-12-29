@@ -97,13 +97,13 @@
       "cadre": [590, 84, 505, 62],
       "legende": "Son nom, le jour de son mariage : « jan hery »"
     },
-    "texte": "Jean est le personnage clé de l'histoire. C'est sans doute le petit Jean [[document:1721|baptisé à Plouasne]] le 26 mars 1721. Le 26 octobre 1747, il épouse [[personne:perrine-le-sage-1716|Perrine Le Sage]] à Saint-Pern. Le curé écrit son nom « hery ». En juin 1757, la famille est à [[lieu:gaufetiere|la Gaufetière]], à Landujan. Veuf en 1767, il se remarie la même année avec [[personne:mathurine-charnal|Mathurine Charnal]], d'Évran. On lui connaît douze enfants : cinq avec Perrine, sept avec Mathurine. Il ne sait pas signer. Il meurt le 15 août 1799, « âgé d'environ 80 ans ». Ses fils Olivier et Jean signent l'acte.",
+    "texte": "Jean est le personnage clé de l'histoire. C'est sans doute le petit Jean [[document:1721|baptisé à Plouasne]] le 26 mars 1721. Le 26 octobre 1747, il épouse [[personne:perrine-le-sage-1716|Perrine Le Sage]] à Saint-Pern. Le curé écrit son nom « hery ». En juin 1757, la famille est à [[lieu:gaufetiere|la Gaufetière]], à Landujan. Veuf en 1767, il se remarie la même année avec [[personne:mathurine-charnal|Mathurine Charnal]], d'Évran. On lui connaît quatorze enfants : sept avec Perrine, sept avec Mathurine. Il ne sait pas signer. Il meurt le 15 août 1799, « âgé d'environ 80 ans ». Ses fils Olivier et Jean signent l'acte.",
     "aChercher": "Un acte qui nomme ses parents. Tout mène au petit Jean de Plouasne, mais rien ne le dit encore noir sur blanc. Les papiers faits à la mort de son père, en 1744, pourraient le dire."
   },
   "perrine-le-sage-1716": {
     "preuve": "acte",
     "ecriture": { "document": "1747f", "cadre": [755, 58, 340, 66], "legende": "Son nom, le jour de ses fiançailles" },
-    "texte": "Perrine est la fille de Léon Le Sage et d'[[personne:helene-giclais-1683|Hélène Giclais]]. Sa mère assiste à ses fiançailles, en septembre 1747. Elle a cinq enfants entre 1748 et 1761 environ. Elle meurt en 1767."
+    "texte": "Perrine est la fille de Léon Le Sage et d'[[personne:helene-giclais-1683|Hélène Giclais]]. Sa mère assiste à ses fiançailles, en septembre 1747. Elle a au moins sept enfants entre 1748 et 1762. Deux filles, Marie et Jeanne, sont enterrées à trois mois d'écart, en décembre 1760 et en mars 1761. Perrine meurt en 1767."
   },
   "julien-guerro-1729": {
     "preuve": "acte",
@@ -115,8 +115,8 @@
   },
   "mathurin-rosty-1722": { "preuve": "arbre-en-ligne" },
   "magdeleine-maudet-1730": { "preuve": "arbre-en-ligne" },
-  "pierre-dinge-1729": { "preuve": "arbre-en-ligne" },
-  "perrine-delion-1726": { "preuve": "arbre-en-ligne" },
+  "pierre-dinge-1729": { "preuve": "acte" },
+  "perrine-delion-1726": { "preuve": "acte" },
   "julien-gernigon": { "preuve": "arbre-en-ligne" },
   "guillemette-troisdeniers": { "preuve": "arbre-en-ligne" },
   "pierre-queslavoine-1722": { "preuve": "arbre-en-ligne" },
@@ -290,10 +290,13 @@
     "ecriture": { "document": "1757", "cadre": [38, 12, 300, 66], "legende": "Son nom, le jour de son baptême" },
     "texte": "Julienne naît à [[lieu:gaufetiere|la Gaufetière]] le 3 juin 1757. C'est [[document:1757|le premier acte]] qui montre la famille à Landujan. Le 8 mai 1787, à 29 ans, elle épouse un veuf, Julien Duval, de la Chapelle-Chaussée."
   },
+  "jeanne-gerard-1732": { "preuve": "acte" },
+  "pierre-gerard-1734": { "preuve": "acte" },
+  "marie-henry-1751": { "preuve": "acte" },
+  "jeanne-henry-d1761": { "preuve": "acte" },
   "marie-henry-1761": {
     "ecriture": { "document": "1788", "cadre": [742, 114, 190, 60], "legende": "Son nom, le jour de son mariage" },
-    "texte": "Marie [[document:1788|épouse]] François Quelavoine à Landujan le 31 janvier 1788. Elle meurt à Treglodé, dans la même commune, le 25 novembre 1816, à environ 55 ans. Sa demi-sœur [[personne:anne-henry-1768|Anne]] est morte trois semaines plus tôt : c'est [[document:1816t|l'automne terrible]]. Son mari est couvreur en paille.",
-    "aChercher": "Son baptême, vers 1761."
+    "texte": "Marie est très probablement la petite Marie Jeanne baptisée à Landujan le 24 janvier 1762. Elle [[document:1788|épouse]] François Quelavoine à Landujan le 31 janvier 1788. Elle meurt à Treglodé, dans la même commune, le 25 novembre 1816, à environ 55 ans. Sa demi-sœur [[personne:anne-henry-1768|Anne]] est morte trois semaines plus tôt : c'est [[document:1816t|l'automne terrible]]. Son mari est couvreur en paille."
   },
   "joseph-henry-1769": {
     "ecriture": { "document": "1769", "cadre": [28, 16, 222, 56], "legende": "Son nom, le jour de son baptême" },
