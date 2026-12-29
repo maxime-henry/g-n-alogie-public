@@ -318,7 +318,7 @@
 2 SURN Dingé
 1 SEX F
 1 BIRT
-2 DATE 22 SEP 1759
+2 DATE 2 SEP 1759
 2 PLAC Cardroc, Ille-et-Vilaine, Bretagne, France
 3 MAP
 4 LATI N48.2847
@@ -511,7 +511,6 @@
 3 MAP
 4 LATI N48.2847
 4 LONG W1.8936
-1 FAMC @F905@
 1 FAMS @F38@
 1 REFN pierre-dinge-1729
 0 @I39@ INDI
@@ -9915,6 +9914,7 @@
 4 LATI N48.19578
 4 LONG W1.98326
 1 FAMC @F903@
+2 STAT challenged
 1 FAMS @F902@
 1 REFN julien-roty-1657
 0 @I903@ INDI
@@ -9922,19 +9922,7 @@
 2 GIVN Jeanne
 2 SURN Aubry
 1 SEX F
-1 BIRT
-2 DATE 28 APR 1661
-2 PLAC Le Lou-du-Lac, Ille-et-Vilaine, Bretagne, France
-3 MAP
-4 LATI N48.20922
-4 LONG W1.9907
-1 DEAT
-2 DATE 28 JAN 1709
-2 PLAC Le Lou-du-Lac, Ille-et-Vilaine, Bretagne, France
-3 MAP
-4 LATI N48.20922
-4 LONG W1.9907
-1 FAMC @F906@
+1 DEAT Y
 1 FAMS @F902@
 1 REFN jeanne-aubry
 0 @I904@ INDI
@@ -9983,38 +9971,6 @@
 1 DEAT Y
 1 FAMS @F904@
 1 REFN jeanne-dolivet
-0 @I908@ INDI
-1 NAME Charles /Dingé/
-2 GIVN Charles
-2 SURN Dingé
-1 SEX M
-1 DEAT Y
-1 FAMS @F905@
-1 REFN charles-dinge
-0 @I909@ INDI
-1 NAME Renée /Angot/
-2 GIVN Renée
-2 SURN Angot
-1 SEX F
-1 DEAT Y
-1 FAMS @F905@
-1 REFN renee-angot
-0 @I910@ INDI
-1 NAME Jean /Aubry/
-2 GIVN Jean
-2 SURN Aubry
-1 SEX M
-1 DEAT Y
-1 FAMS @F906@
-1 REFN jean-aubry-le-jeune
-0 @I911@ INDI
-1 NAME Guillemette /Gaultier/
-2 GIVN Guillemette
-2 SURN Gaultier
-1 SEX F
-1 DEAT Y
-1 FAMS @F906@
-1 REFN guillemette-gaultier
 0 @IG901@ INDI
 1 NAME Jeanne /Gérard/
 2 GIVN Jeanne
@@ -12319,12 +12275,4 @@
 3 MAP
 4 LATI N48.2123
 4 LONG W1.9904
-0 @F905@ FAM
-1 HUSB @I908@
-1 WIFE @I909@
-1 CHIL @I38@
-0 @F906@ FAM
-1 HUSB @I910@
-1 WIFE @I911@
-1 CHIL @I903@
 0 TRLR
